@@ -859,7 +859,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/blog/</loc>
@@ -923,7 +923,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/en/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/en/blog/</loc>
@@ -951,7 +951,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/en/privacy</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/en/terms</loc>
@@ -1139,7 +1139,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/privacy</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/pt-BR/</loc>
@@ -1219,7 +1219,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/th/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/th/blog/</loc>
@@ -1239,7 +1239,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/th/privacy</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/th/terms</loc>
@@ -1247,7 +1247,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/zh-Hant/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/zh-Hant/blog/</loc>
@@ -1267,7 +1267,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/zh-Hant/privacy</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/zh-Hant/terms</loc>
@@ -4576,7 +4576,7 @@
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/manual/en/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/manual/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/manual/ja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://hakaru.net/ChatArchive-support/manual/de/" />
@@ -4588,11 +4588,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/manual/ja/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/manual/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/manual/ja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://hakaru.net/ChatArchive-support/manual/de/" />
@@ -4604,6 +4605,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4620,6 +4622,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4636,6 +4639,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4652,6 +4656,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4668,6 +4673,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4684,6 +4690,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4700,6 +4707,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4716,6 +4724,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
@@ -4732,11 +4741,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
   <url>
     <loc>https://hakaru.net/ChatArchive-support/manual/zh-Hant/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/manual/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/manual/ja/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://hakaru.net/ChatArchive-support/manual/de/" />
@@ -4748,6 +4758,24 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
+  </url>
+  <url>
+    <loc>https://hakaru.net/ChatArchive-support/manual/th/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/manual/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/manual/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://hakaru.net/ChatArchive-support/manual/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://hakaru.net/ChatArchive-support/manual/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hakaru.net/ChatArchive-support/manual/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://hakaru.net/ChatArchive-support/manual/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hakaru.net/ChatArchive-support/manual/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hakaru.net/ChatArchive-support/manual/nl/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
 </urlset>

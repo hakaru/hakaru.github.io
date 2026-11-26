@@ -1865,6 +1865,10 @@
           "href": "/ChatArchive-support/th/"
         },
         {
+          "label": "คู่มือ",
+          "href": "/ChatArchive-support/manual/th/"
+        },
+        {
           "label": "Blog",
           "href": "/ChatArchive-support/th/blog/"
         },
@@ -1879,7 +1883,7 @@
       ],
       "zh-Hant": [
         {
-          "label": "支援（英文）",
+          "label": "支援",
           "href": "/ChatArchive-support/zh-Hant/"
         },
         {
@@ -1891,7 +1895,7 @@
           "href": "/ChatArchive-support/zh-Hant/blog/"
         },
         {
-          "label": "隱私權（英文）",
+          "label": "隱私權",
           "href": "/ChatArchive-support/zh-Hant/privacy"
         },
         {
@@ -2088,6 +2092,7 @@
         "nl",
         "pt-BR",
         "sv",
+        "th",
         "zh-Hant"
       ]
     }

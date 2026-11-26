@@ -3,8 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ChatArchive - 聊天記錄備份與瀏覽應用程式</title>
-    <meta name="description" content="Mac 版 ChatArchive 實用指南：LINE 與 iCloud 匯入、紀錄取代、瀏覽、搜尋、文字匯出、本機備份、隱私及 2.0 專屬功能。">
+    <title>ChatArchive — 在 Mac 上用 AI 查詢 LINE 聊天記錄 | Claude、ChatGPT Codex、MCP</title>
+    <meta name="description" content="把 LINE 聊天記錄保存在 Mac 上，直接問 Claude 或 ChatGPT Codex。透過 MCP 讓 AI 摘要與搜尋，每天自動從 iCloud 備份匯入，資料只留在你的 Mac。也能閱讀、搜尋，並匯出為 HTML 或 Markdown。">
+    <meta name="keywords" content="LINE 聊天記錄, LINE AI 摘要, LINE 聊天搜尋, Claude, ChatGPT Codex, MCP, MCP 伺服器, LINE Mac 備份, iCloud 備份, LINE 匯出, Markdown, Obsidian, ChatArchive">
+    <meta property="og:title" content="ChatArchive — LINE 聊天記錄，直接問 AI">
+    <meta property="og:description" content="把 LINE 聊天記錄保存在 Mac 上，直接問 Claude 或 ChatGPT Codex。透過 MCP 讓 AI 摘要與搜尋，每天自動從 iCloud 備份匯入，資料只留在你的 Mac。也能閱讀、搜尋，並匯出為 HTML 或 Markdown。">
+    <meta property="og:image" content="https://hakaru.net/assets/chatarchive-icon.png">
     <meta property="og:type" content="website">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -702,10 +706,10 @@ body {
       <span class="arrow">&#9654;</span>
     </button>
     <div class="sidebar-app-links show">
-      <a href="/ChatArchive-support/zh-Hant/">支援（英文）</a>
+      <a href="/ChatArchive-support/zh-Hant/" class="active">支援</a>
       <a href="/ChatArchive-support/manual/zh-Hant/">手冊</a>
       <a href="/ChatArchive-support/zh-Hant/blog/">部落格</a>
-      <a href="/ChatArchive-support/zh-Hant/privacy">隱私權（英文）</a>
+      <a href="/ChatArchive-support/zh-Hant/privacy">隱私權</a>
       <a href="/ChatArchive-support/zh-Hant/terms">條款</a>
     </div>
   </div>
@@ -1050,7 +1054,7 @@ body {
         <div class="hero">
             <img src="/ChatArchive-support/assets/app-icon.png" alt="ChatArchive" class="hero-icon">
             <h1>ChatArchive</h1>
-            <p class="tagline">安全備份與瀏覽您的聊天記錄</p>
+            <p class="tagline">把 LINE 聊天記錄保存在 Mac 上，直接問 Claude 或 ChatGPT Codex。每天自動匯入，資料只留在你的 Mac。</p>
             <div class="hero-badge">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 macOS 14.0+
@@ -1064,6 +1068,32 @@ body {
             </div>
         </div>
 
+
+
+        
+
+        <div class="content">
+<section id="ai" aria-labelledby="ai-title">
+<h2 id="ai-title" class="section-title">LINE 聊天記錄，直接問 AI</h2>
+<p>ChatArchive 把 iPhone 上的 LINE 聊天記錄保存在你的 Mac 裡，<strong>讓 Claude 或 ChatGPT Codex 回答你關於聊天內容的任何問題</strong>。新訊息每天自動匯入，資料始終留在你的 Mac 上。聊天記錄只會以唯讀方式，提供給你自己設定的 AI App。</p>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4DD;</div><h3>「幫我摘要昨天的 LINE 對話」</h3><p>AI 會讀完當天的對話，幫你整理出重點。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F465;</div><h3>「上個月我和小明聊了什麼？」</h3><p>依對象和期間，回顧過去的對話。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50D;</div><h3>「找出聊到『旅行』的對話」</h3><p>全文搜尋，一次找出所有聊過這個話題的對話。</p></div>
+</div>
+<p>支援的 AI App：<strong>Claude Desktop</strong>、<strong>Claude Code</strong> 與 <strong>Codex</strong>（Codex CLI 及 ChatGPT 的 Codex App），透過 MCP（Model Context Protocol）連接。AI 只能查看聊天列表、讀取訊息、全文搜尋、讀取單日對話及確認同步狀態，絕不會修改你的資料。</p>
+<p>不想讓 AI 看到的聊天，可以設為<strong>不提供給 AI</strong>。設定後 AI 將看不到該聊天，也不會輸出到每日 Markdown。官方帳號預設為不提供給 AI。</p>
+<h3>一行指令完成設定</h3>
+<p>在終端機執行以下其中一行指令（假設 ChatArchive 位於「應用程式」資料夾）。</p>
+<p><strong>Claude Code</strong></p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>claude mcp add -s user chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p><strong>Codex</strong>（Codex CLI 與 ChatGPT 的 Codex App 皆可使用）</p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p>Claude Desktop 需要在設定檔中加入幾行內容，請參閱使用手冊的〈<a href="/ChatArchive-support/manual/zh-Hant/#ai-mcp">AI 助理連動（MCP）設定方法</a>〉。在 App 中開啟「設定」（⌘,）→「自動化與 AI」→<strong>「詳細設定方法…」</strong>，也能看到相同的步驟，並附上你實際的路徑與複製按鈕。</p>
+<p>AI 連動為付費版功能。向 AI 提問時，AI 讀取的對話內容會傳送給該 AI 的提供者（例如 Anthropic 或 OpenAI）。ChatArchive 本身不會傳送任何資料給這些公司。</p>
+</section>
+</div>
+
         <section class="affiliate-callout" id="affiliates" aria-labelledby="affiliates-title">
             <h2 id="affiliates-title">招募 ChatArchive 推薦夥伴</h2>
             <p>歡迎透過部落格、影片或社群貼文，分享如何在 Mac 上重溫 LINE 對話。</p>
@@ -1076,12 +1106,71 @@ body {
             </div>
         </section>
 
-
-        
-
         <div class="content">
-<p><a href="/ChatArchive-support/manual/zh-Hant/"><strong>閱讀完整 ChatArchive 手冊</strong></a></p><section class="card"><h2>開始前請先確認：版本與用途</h2><p>ChatArchive 是將 LINE 對話保存為可閱讀副本的 Mac App。它把來源中仍可取得的紀錄匯入自己的本機資料庫，顯示對話並搜尋訊息文字。它不能將對話還原至 LINE、轉移 LINE 帳號、傳送訊息，或復原來源中不存在的內容。</p><p>本指南於 2026 年 11 月 15 日確認。已驗證的發行下載為 <strong>1.0.0（build 1），需要 macOS 14.0 以上版本</strong>。本次檢視了磁碟映像檔內的版本資訊及對應原始碼。目前的 <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad 商品頁</a>未標明交付的執行檔版本，因此尚未確認其下載內容與此發行版本相同。</p><p>另一份 <strong>2.0.0（build 2）</strong> 原始碼新增的功能，僅在下文標示<strong>「若您的 App 有 2.0 介面」</strong>時說明。開發版本號不代表購買時一定取得那些功能。請在 Finder 的「取得資訊」確認已安裝版本，並依實際可見的控制項操作。</p><p>App 介面提供英文、日文、繁體中文與泰文，與本手冊的提供語言不同。本指南對原始碼的說明來自開發者對私人儲存庫的檢視，並非公開程式碼下載連結。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#overview">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>安裝與選擇來源</h2><ol><li>從官方購買或下載管道取得 ChatArchive。若以 DMG 提供，請開啟並將 ChatArchive 複製到「應用程式」後再執行。</li><li>為匯入的資料庫、暫存解壓縮檔及匯出檔預留足夠的 Mac 空間。不同紀錄需要的容量不同，沒有適用所有情況的固定值。</li><li>選擇 Mac 版 LINE 本機資料庫，或相容的 iPhone 版 LINE iCloud 備份。兩者可能包含不同期間與不同數量的訊息。</li><li>取代現有 ChatArchive 資料庫前，請先依<a href="/ChatArchive-support/manual/zh-Hant/#backup-delete">備份與移除資料</a>的步驟處理。</li></ol><p>從 Mac 匯入時，請安裝 Mac 版 LINE、在 LINE 登入並保持執行。從 iCloud 匯入時，必須能透過 Mac 的 iCloud Drive 帳號存取該備份。ChatArchive 本身不提供 LINE 或 Apple 帳號登入表單。</p><p>本次檢視的 App 僅適用 macOS，不讀取 Android／Google Drive 備份、一般 Finder iPhone 裝置備份或任意 ZIP 檔。無法保證支援日後每一種 LINE 資料庫或備份格式。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#setup">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>在 1.0.0 從 Mac 版 LINE 匯入</h2><ol><li>開啟 Mac 版 LINE 並完成登入。確認使用的是目標帳號，然後保持 LINE 開啟。</li><li>若要求權限，請在 macOS「系統設定」→「隱私權與安全性」→「開發者工具」允許 ChatArchive。此權限用於存取執行中的 LINE 程序。</li><li>在 ChatArchive 選擇 <strong>Import from LINE</strong>，再選擇 <strong>Import from LINE for Mac</strong>。</li><li>等待偵測、取得金鑰、讀取資料庫及匯入完成。期間請勿切換帳號或結束 LINE。</li><li>檢查完成筆數、關閉操作視窗，再查看數個對話與日期。</li></ol><p>App 使用從執行中程序取得的金鑰，讀取 LINE 的本機加密資料庫。來源資料庫以唯讀方式開啟，不會向 LINE 伺服器要求所有歷史對話。若有多個候選資料庫，自動偵測會優先選較大的資料庫；此處沒有一般帳號選擇器。</p><p>「完整磁碟存取」不能取代「開發者工具」權限。依說明允許後仍無法存取或解密時，請聯絡支援，不要停用系統保護。<strong>2.0 介面的 Mac 匯入是隱藏的開發者功能。</strong>該版本請使用一般 iCloud 路徑。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#mac-import">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>匯入 iPhone LINE 的 iCloud 備份</h2><p>本次檢視的 1.0.0 介面提供此路徑，2.0 介面則以此為一般匯入方式。它讀取 LINE 專用的 <code>archive.zip</code>，不是整部裝置的 iCloud 備份。</p><ol><li>確認 iPhone 上的 LINE 已完成適合用途的標準備份。手機端目前的操作請參閱 <a href="https://help.line.me/line/ios/?contentId=20023473&amp;lang=en">LINE 官方備份說明</a>。</li><li>Mac 使用可存取該備份的 Apple 帳號，並啟用 iCloud Drive。保持網路連線，等待檔案可供使用。</li><li>選擇 <strong>Import from LINE → Import from iCloud Backup</strong>。</li><li>等待下載、解壓縮與匯入完成，檢查筆數、名稱及日期。較新的介面也會顯示 <strong>Imported from</strong>。</li></ol><p>偵測位置為 <code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/archive.zip</code>。程式採用第一個符合的備份，沒有日期或帳號選擇畫面，也不保證選到最新一份。此路徑不需要執行 Mac 版 LINE，iCloud 讀取也不使用開發者工具權限。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#icloud-import">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>更新紀錄：取代而非累加</h2><p><strong>每次從 Mac／iCloud 匯入，都會取代 ChatArchive 內全部聯絡人、聊天與訊息資料。</strong>本次檢視的兩個版本皆如此。匯入較新、較舊或不同來源前，請先保存獨立副本。沒有合併模式、增量下載或自動排程同步。</p><p>匯入在單一資料庫交易中執行；交易內若發生資料庫錯誤，會回復該次變更。這是有用的保護，但不能取代自行備份。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#refresh">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>購買與啟用匯出授權</h2><p>檢視的程式碼允許在未啟用匯出授權時閱讀、搜尋，以及將單一聊天儲存為文字。批次文字匯出需要啟用。2.0 新增格式的規則見前表。購買與成功啟用是不同步驟。</p><ol><li>在<a href="https://hakaru.gumroad.com/l/chatarchive">目前的商品頁</a>確認購買與交付內容。</li><li>開啟 ChatArchive 的 <strong>Activate License</strong>，輸入該產品提供的相容授權金鑰。</li><li>連線啟用並檢查結果狀態。購買收據請私下保管。</li></ol><p>本次檢視的兩個版本都使用 Lemon Squeezy 授權服務，即使較新購買連結指向 Gumroad 也一樣。僅有 Gumroad 收據不能確認金鑰相容。若沒有收到金鑰或被拒絕，請附訂單參考資料聯絡支援，不要只為排除問題而再次購買。</p><p>License Management 可解除這次安裝的啟用狀態，不會刪除對話或辦理退款。停用需要服務回傳成功回應。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#license">閱讀完整 ChatArchive 手冊</a></p></section><section class="card"><h2>本機儲存與網路活動</h2><p><strong>在本機處理聊天，不表示 App 完全不會通訊。</strong>檢視的實作有以下行為。</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">可能發生通訊的情況</caption><thead><tr><th scope="col">操作</th><th scope="col">行為</th></tr></thead><tbody><tr><th scope="row">閱讀與搜尋聊天</th><td>已儲存對話在 Mac 上處理；檢視的路徑中未發現上傳聊天的端點。</td></tr><tr><th scope="row">iCloud 匯入</th><td>macOS 可能從 iCloud 下載 LINE 備份。Apple 帳號與 iCloud 活動由 Apple 服務處理。</td></tr><tr><th scope="row">授權服務</th><td>啟用時將金鑰與 Mac 電腦名稱傳給 Lemon Squeezy；驗證及停用時傳送金鑰與啟用執行個體識別碼。</td></tr><tr><th scope="row">2.0 貼圖載入</th><td>對 LINE CDN 的請求會識別貼圖；伺服器也會收到 IP 位址等一般連線資訊。</td></tr><tr><th scope="row">連結與儲存檔案</th><td>開啟網站、購買 App 或存入同步資料夾可能涉及其他服務。</td></tr></tbody></table></div><p>已啟用的安裝在啟用或上次驗證成功後經過 <strong>7</strong> 天，可能於啟動時再次驗證。檢視的實作在網路失敗時保留先前狀態，但無效授權回應可能停用付費匯出。這不代表永久離線啟用的承諾。</p><p>授權憑證保存在 macOS 鑰匙圈，對話資料庫則是另一個本機檔案。已匯入文字不必再次取得來源即可閱讀，但首次 iCloud 下載、啟用，以及未快取的 2.0 貼圖可能需要連線。</p><p><a href="/ChatArchive-support/manual/zh-Hant/#privacy">閱讀完整 ChatArchive 手冊</a></p></section><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p>
-
+<section id="daily-sync" aria-labelledby="daily-sync-title">
+<h2 id="daily-sync-title" class="section-title">每天自動匯入，像日記一樣保存</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F504;</div><h3>每日自動匯入</h3><p>在設定中選好時間，ChatArchive 每天會從 iPhone 的 LINE 存到 iCloud 的備份中，只匯入新的訊息。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>每日 Markdown</h3><p>每天一個檔案，以 <code>YYYY/MM/YYYY-MM-DD.md</code> 的形式寫入你選擇的資料夾，可直接用 Obsidian 等 App 閱讀。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>聊天記錄絕不刪除</h3><p>之後的匯入只會新增。從備份中消失的訊息，以及舊版本匯入的記錄，都會保留下來。</p></div>
+</div>
+<p>小型背景輔助程式每小時檢查一次，超過設定時間後便執行匯入，因此最多可能比設定時間晚約一小時。若 iCloud 備份自上次執行後沒有變化，則不會進行任何動作。第一次使用時，macOS 可能會要求你在「登入項目」中允許。每日自動匯入與每日 Markdown 為付費版功能。</p>
+</section>
+<section id="howto" aria-labelledby="howto-title">
+<h2 id="howto-title" class="section-title">開始使用</h2>
+<div class="steps">
+<div class="step"><div class="step-number">1</div><div class="step-content"><h3>在 iPhone 的 LINE 備份聊天記錄</h3><p>在 LINE 中點選「主頁」→ 設定（齒輪）→「聊天備份」→「立即備份」。同時開啟「自動備份」，隨時都能匯入最新的記錄。需要在 iPhone 的「設定」→（你的名稱）→ iCloud → iCloud 雲碟 中開啟 LINE。</p></div></div>
+<div class="step"><div class="step-number">2</div><div class="step-content"><h3>在 Mac 上開啟 iCloud 雲碟</h3><p>使用與 iPhone 相同的 Apple ID 登入，並在「系統設定」→（你的名稱）→ iCloud 中開啟 iCloud 雲碟。即使開啟了「最佳化 Mac 儲存空間」，ChatArchive 也會下載所需的檔案。</p></div></div>
+<div class="step"><div class="step-number">3</div><div class="step-content"><h3>匯入</h3><p>開啟側邊欄的「從 LINE 匯入」，按下「開始匯入」，ChatArchive 會自動找到 iCloud 備份並匯入。第一次可能需要幾分鐘，之後只會加入新的訊息。</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>每日自動同步與 AI 連動（選用）</h3><p>在「設定」（⌘,）→「自動化與 AI」中，可以開啟每天在固定時間匯入新訊息的自動同步，也可以設定讓 Claude、Codex 等 AI 搜尋與查閱聊天記錄（MCP）。此為付費版功能。</p></div></div>
+</div>
+<p>1.0 版直接從 Mac 版 LINE 匯入的功能，已不再出現於一般介面中。若你使用過 1.0 版，請依照上方的 iCloud 步驟匯入。</p>
+</section>
+<section id="features" aria-labelledby="features-title">
+<h2 id="features-title" class="section-title">閱讀、搜尋與匯出</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4AC;</div><h3>熟悉的聊天畫面</h3><p>從聊天列表開啟對話，依日期閱讀。較舊的訊息每次載入 200 則。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50E;</div><h3>全文搜尋</h3><p>跨所有聊天搜尋訊息內容與傳送者名稱。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F43B;</div><h3>貼圖與回應</h3><p>貼圖以圖片顯示，回應則以表情符號標記顯示。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4E4;</div><h3>匯出</h3><p>可匯出為文字、HTML 或 Markdown（ZIP）。</p></div>
+</div>
+</section>
+<section id="pricing" aria-labelledby="pricing-title">
+<h2 id="pricing-title" class="section-title">免費功能與付費功能</h2>
+<ul>
+<li><strong>免費：</strong>從 iCloud 備份匯入（包含新增訊息）、閱讀、全文搜尋、將單一聊天儲存為文字或 HTML</li>
+<li><strong>付費版：</strong>AI 連動（MCP）、每日自動匯入、每日 Markdown、匯出所有聊天（文字與 HTML）、Markdown（ZIP）匯出</li>
+</ul>
+<p>請在 <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad 商品頁面</a>購買，再於 ChatArchive 的「授權啟用」畫面輸入收到的授權碼。請參閱〈<a href="/ChatArchive-support/manual/zh-Hant/#license">購買與授權啟用</a>〉。需要 macOS 14.0 或以上版本。</p>
+</section>
+<section id="privacy" aria-labelledby="privacy-title">
+<h2 id="privacy-title" class="section-title">本機儲存與網路連線</h2>
+<p>聊天記錄儲存在你的 Mac 上（<code>~/Library/Application Support/ChatArchive/</code>），ChatArchive 絕不會將其上傳到任何地方。但這並不代表 App 完全不連線：</p>
+<ul>
+<li><strong>iCloud：</strong>macOS 會從 iCloud 下載 LINE 的備份。</li>
+<li><strong>貼圖圖片：</strong>ChatArchive 會向 LINE 的貼圖 CDN 請求圖片（請求中包含貼圖 ID），並快取在你的 Mac 上。</li>
+<li><strong>授權：</strong>啟用、驗證或停用授權時，會將授權碼及相關資料傳送至授權伺服器。</li>
+<li><strong>AI 連動（MCP）：</strong>MCP 伺服器在你的 Mac 上執行，只回應你設定的 AI App。向該 AI 提問時，AI 讀取的對話內容會依該提供者的條款傳送給 AI 提供者（Anthropic、OpenAI 等）。ChatArchive 本身不會傳送任何資料給它們。</li>
+</ul>
+<p>詳情請參閱<a href="/ChatArchive-support/zh-Hant/privacy">隱私權政策</a>與<a href="/ChatArchive-support/manual/zh-Hant/#privacy">使用手冊</a>。</p>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+<h2 id="faq-title" class="section-title">常見問題</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>支援 Android 版 LINE 嗎？</summary><div class="faq-answer"><p>不支援。ChatArchive 讀取的是 iPhone 版 LINE 存到 iCloud 的聊天備份。不支援 Android（Google 雲端硬碟）備份，以及用 Finder 製作的 iPhone 整機備份。</p></div></details>
+<details class="faq-item"><summary>再次匯入會清除目前的聊天記錄嗎？</summary><div class="faq-answer"><p>不會。從 2.1 版起，匯入只會加入新訊息，也不會產生重複。在 iPhone 上刪除的訊息或備份中沒有的訊息，都會保留在 ChatArchive 中。以 2.0 版匯入的記錄也會被比對並保留。</p></div></details>
+<details class="faq-item"><summary>AI App 中沒有出現 chatarchive</summary><div class="faq-answer"><p>請完全結束 AI App 再重新開啟，並確認設定的路徑與 ChatArchive 實際所在的位置相同。若 ChatArchive 不在「應用程式」資料夾中，或你移動、重新命名了它，路徑就會不同。請先移除伺服器，再重新設定。</p></div></details>
+<details class="faq-item"><summary>AI 回覆「這是付費功能」</summary><div class="faq-answer"><p>請在 ChatArchive 的「授權管理」中啟用授權，然後開啟 ChatArchive 一次。若出現「ChatArchive database not found」，請先匯入聊天記錄。</p></div></details>
+<details class="faq-item"><summary>不想讓 AI 看到某個聊天</summary><div class="faq-answer"><p>在聊天列表中將該聊天設為「不提供給 AI」。它會從所有 MCP 工具（包含搜尋）以及每日 Markdown 中排除。</p></div></details>
+<details class="faq-item"><summary>照片和影片會被保存嗎？</summary><div class="faq-answer"><p>不會。照片、影片、語音與檔案只會顯示類型標籤，檔案本身不會保存。ChatArchive 的用途是閱讀、搜尋聊天文字，以及向 AI 詢問聊天內容。</p></div></details>
+</div>
+</section>
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title" class="section-title">聯絡我們</h2>
+<p><a href="/ChatArchive-support/manual/zh-Hant/"><strong>閱讀完整的 ChatArchive 使用手冊</strong></a></p>
+<p>請來信 <a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a>，並附上 ChatArchive 與 macOS 的版本、症狀，以及完整的錯誤訊息。請勿傳送聊天資料庫或授權碼。</p>
+<p style="font-size:0.85em;opacity:0.8">LINE 是 LY Corporation 的商標或註冊商標。ChatArchive 是與 LY Corporation 無關的獨立 App。Claude 是 Anthropic 的商標，ChatGPT 與 Codex 是 OpenAI 的商標。</p>
+</section>
 </div>
 
 

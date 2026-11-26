@@ -3,10 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ChatArchive サポート | LINE チャット履歴バックアップ</title>
-    <meta name="description" content="Mac 用 ChatArchive の実用ガイド。LINE・iCloud の読み込み、履歴の置き換え、閲覧・検索、テキスト書き出し、バックアップと通信を説明し、2.0 固有の機能を区別します。">
-    <meta property="og:title" content="ChatArchive サポート">
-    <meta property="og:description" content="Mac 用 ChatArchive の実用ガイド。LINE・iCloud の読み込み、履歴の置き換え、閲覧・検索、テキスト書き出し、バックアップと通信を説明し、2.0 固有の機能を区別します。">
+    <title>ChatArchive — LINE のトーク履歴に AI で質問できる Mac アプリ | Claude・ChatGPT Codex 対応</title>
+    <meta name="description" content="LINE のトーク履歴を Mac に保存して、Claude や ChatGPT Codex に聞ける。MCP で AI が要約・検索、iCloud バックアップから毎日自動で取り込み、データはローカルのまま。閲覧・全文検索・HTML／Markdown 書き出しにも対応。">
+    <meta name="keywords" content="LINE トーク履歴, LINE AI 要約, LINE 履歴 検索, Claude, ChatGPT Codex, MCP, MCP サーバー, LINE Mac バックアップ, iCloud バックアップ, LINE 書き出し, Markdown, Obsidian, ChatArchive">
+    <meta property="og:title" content="ChatArchive — LINE のトーク履歴に、AI で質問できる">
+    <meta property="og:description" content="LINE のトーク履歴を Mac に保存して、Claude や ChatGPT Codex に聞ける。MCP で AI が要約・検索、iCloud バックアップから毎日自動で取り込み、データはローカルのまま。閲覧・全文検索・HTML／Markdown 書き出しにも対応。">
+    <meta property="og:image" content="https://hakaru.net/assets/chatarchive-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://hakaru.net/ChatArchive-support/">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
@@ -1058,7 +1060,7 @@ body {
         <div class="hero">
             <img src="/ChatArchive-support/assets/app-icon.png" alt="ChatArchive" class="hero-icon">
             <h1>ChatArchive</h1>
-            <p>LINE Chat Backup &amp; Archive Tool for Mac</p>
+            <p>LINE のトーク履歴を Mac に保存して、Claude や ChatGPT Codex に聞ける。毎日自動で取り込み、データはローカルのまま。</p>
             <div class="hero-badge">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 macOS 14.0+
@@ -1072,6 +1074,30 @@ body {
             </div>
         </div>
 
+
+        
+        <div class="content">
+<section id="ai" aria-labelledby="ai-title">
+<h2 id="ai-title" class="section-title">LINE のトーク履歴に、AI で質問できる</h2>
+<p>ChatArchive は、iPhone の LINE のトーク履歴を Mac に保存して、<strong>Claude や ChatGPT Codex から質問できるようにする</strong> Mac アプリです。毎日自動で取り込み、データは Mac のローカルに置いたまま。AI には、あなたが設定した AI アプリから読み取り専用でトーク履歴を渡します。</p>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4DD;</div><h3>「昨日の LINE の会話を要約して」</h3><p>その日のトークをまとめて読み、要点を整理します。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F465;</div><h3>「○○さんと先月どんな話をした？」</h3><p>相手と期間を指定して、会話を振り返れます。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50D;</div><h3>「“旅行” について話したトークを探して」</h3><p>全文検索で、話題が出てきたトークを見つけます。</p></div>
+</div>
+<p>使える AI アプリは <strong>Claude Desktop</strong>、<strong>Claude Code</strong>、<strong>Codex</strong>（Codex CLI と ChatGPT の Codex アプリ）です。接続には MCP（Model Context Protocol）を使います。AI が使えるのはチャット一覧・メッセージの取得・全文検索・日別のまとめ・同期状態の 5 つの機能だけで、データを書き換えることはありません。</p>
+<p>見せたくないトークは、チャットごとに<strong>「AI に渡さない」</strong>にできます。AI からは存在しないものとして扱われ、日別 Markdown にも書き出されません。公式アカウントは最初から「AI に渡さない」になっています。</p>
+<h3>設定は 1 行のコマンドから</h3>
+<p>ターミナルで次のどちらかを実行します（ChatArchive を「アプリケーション」フォルダに置いた場合）。</p>
+<p><strong>Claude Code</strong></p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>claude mcp add -s user chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p><strong>Codex</strong>（Codex CLI と ChatGPT の Codex アプリの両方で使えます）</p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p>Claude Desktop は設定ファイルに数行を追加します。手順はマニュアルの<a href="/ChatArchive-support/manual/ja/#ai-mcp">AI アシスタント連携（MCP）の設定方法</a>を見てください。アプリの設定（⌘,）→「自動化と AI」→<strong>「詳しい設定方法…」</strong>でも、実際のパス入りの手順をコピーできます。</p>
+<p>AI 連携は有料版の機能です。AI に質問したとき、AI が読み取った会話の内容はその AI の提供元（Anthropic や OpenAI など）に送られます。ChatArchive 自体がそれらの会社へデータを送ることはありません。</p>
+</section>
+</div>
+
         <section class="affiliate-callout" id="affiliates" aria-labelledby="affiliates-title">
             <h2 id="affiliates-title">ChatArchiveを紹介してくれる方を募集しています</h2>
             <p>ブログや動画、SNSで、LINEの会話をMacで読み返す使い方を紹介してみませんか。</p>
@@ -1084,17 +1110,72 @@ body {
             </div>
         </section>
 
-        
         <div class="content">
-<p><a href="/ChatArchive-support/manual/ja/"><strong>ChatArchive の詳しいマニュアルを読む</strong></a></p><section class="card"><h2>最初に確認すること：対象版と用途</h2><p>ChatArchive は、LINE の会話を読み返せる形で保存する Mac アプリです。取得元に残っている履歴を独自のローカルデータベースへ読み込み、会話の表示とメッセージ本文の検索を行います。LINE への復元、LINE アカウントの移行、メッセージ送信、取得元に存在しない内容の復旧を行うツールではありません。</p><p>このマニュアルは 2026年11月15日に確認しました。配布ファイルを確認できたリリースは <strong>1.0.0（build 1）、macOS 14.0 以降</strong>です。ディスクイメージ内の版情報と対応するソースを確認しています。現在の <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad 販売ページ</a>には納品されるアプリの版番号がなく、このリリースとの同一性は確認できていません。</p><p>別に存在する <strong>2.0.0（build 2）</strong> のソースで追加された機能は、以下で<strong>「2.0 の画面が表示される場合」</strong>と明記します。開発版の番号だけでは、購入時にその機能が提供されることを確認できません。Finder の「情報を見る」で手元のアプリの版を確認し、実際にある操作項目に合わせて進めてください。</p><p>アプリの表示言語は英語、日本語、繁体字中国語、タイ語です。このマニュアルの提供言語とは別です。ソースに関する記述は、開発者による非公開リポジトリの確認結果を示すもので、公開コードへのリンクではありません。</p><p><a href="/ChatArchive-support/manual/ja/#overview">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>インストールと取得元の選択</h2><ol><li>公式の購入・ダウンロード窓口から ChatArchive を入手します。DMG 形式の場合は開き、ChatArchive を「アプリケーション」へコピーしてから起動します。</li><li>読み込み後のデータベース、展開用の一時ファイル、書き出し先のために Mac の空き容量を確保します。必要量は履歴によって異なります。</li><li>Mac 版 LINE のローカルデータベースか、対応する iPhone 版 LINE の iCloud バックアップを選びます。両者に含まれる期間やメッセージ数は同じとは限りません。</li><li>既存の ChatArchive の履歴を入れ替える前に、<a href="/ChatArchive-support/manual/ja/#backup-delete">バックアップとデータの削除</a>を確認します。</li></ol><p>Mac からの読み込みには、LINE for Mac をインストールし、LINE 上でログインして起動したままにします。iCloud からの読み込みには、対象のバックアップへ Mac の iCloud Drive アカウントからアクセスできる必要があります。ChatArchive 自体に LINE や Apple Account のログイン画面はありません。</p><p>確認したアプリは macOS 専用です。Android／Google Drive のバックアップ、Finder が作成する iPhone 全体のバックアップ、任意の ZIP ファイルには対応しません。将来のすべての LINE データベース形式やバックアップ形式に対応する保証はありません。</p><p><a href="/ChatArchive-support/manual/ja/#setup">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>1.0.0 で Mac 版 LINE から読み込む</h2><ol><li>LINE for Mac を開いてログインを完了します。目的のアカウントであることを確認し、LINE を開いたままにします。</li><li>許可を求められた場合は、macOS の「システム設定」→「プライバシーとセキュリティ」→「開発者ツール」で ChatArchive を許可します。これは起動中の LINE プロセスへアクセスするための権限です。</li><li>ChatArchive で<strong>「LINE から読み込む」</strong>→<strong>「LINE for Mac から読み込む」</strong>を選びます。</li><li>検出、キー取得、データベースの読み取り、取り込みが終わるまで待ちます。途中でアカウントを切り替えたり LINE を終了したりしないでください。</li><li>完了時の件数を確認して画面を閉じ、複数の会話と日付を確かめます。</li></ol><p>アプリは、起動中のプロセスから得たキーを使って LINE のローカル暗号化データベースを読みます。元データベースは読み取り専用で開きます。LINE のサーバーへ全期間の会話を取りに行く処理ではありません。候補が複数あるときは大きいデータベースを優先して自動検出し、この画面に通常のアカウント選択機能はありません。</p><p>フルディスクアクセスは、開発者ツール権限の代わりにはなりません。案内どおりの許可をしてもアクセスや復号に失敗する場合は、システムの保護を無効にせずサポートへ連絡してください。<strong>2.0 の画面では Mac からの読み込みは開発者向けの非表示機能です。</strong>通常の iCloud の経路を使ってください。</p><p><a href="/ChatArchive-support/manual/ja/#mac-import">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>iPhone 版 LINE の iCloud バックアップを読み込む</h2><p>この経路は確認した 1.0.0 の画面にあり、2.0 の画面では通常の読み込み方法です。iPhone 全体の iCloud バックアップではなく、LINE 専用の <code>archive.zip</code> を読みます。</p><ol><li>iPhone の LINE に、完了済みで目的に合った標準バックアップがあることを確認します。スマートフォン側の現在の操作は、<a href="https://help.line.me/line/ios/?contentId=20023473&amp;lang=en">LINE 公式のバックアップ手順</a>を参照してください。</li><li>Mac ではそのバックアップへアクセスできる Apple Account を使い、iCloud Drive を有効にします。インターネットに接続し、ファイルが利用可能になるまで待ちます。</li><li><strong>「LINE から読み込む」→「iCloud バックアップから読み込む」</strong>を選びます。</li><li>ダウンロード、展開、取り込みを待ち、結果の件数、名前、日付を確認します。後の画面では<strong>「読み込み元」</strong>も表示されます。</li></ol><p>検出対象は <code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/archive.zip</code> です。最初に見つかったバックアップを選び、日付やアカウントを選ぶ画面はありません。最新のものが選ばれる保証もありません。この経路では Mac 版 LINE を起動する必要はなく、iCloud の読み取りに開発者ツール権限は使いません。</p><p><a href="/ChatArchive-support/manual/ja/#icloud-import">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>履歴の更新：追記ではなく置き換え</h2><p><strong>Mac／iCloud から読み込むたびに、ChatArchive 内の連絡先、チャット、メッセージをすべて置き換えます。</strong>確認した両方の版に共通です。新しい取得元、古い取得元、別の取得元を読み込む前に、現在の内容を別に保存してください。統合モード、差分の取得、自動の定期同期はありません。</p><p>取り込みはデータベースの単一トランザクションで行い、その途中でデータベースエラーが起きると変更を巻き戻します。ただし、手元のバックアップの代わりにはなりません。</p><p><a href="/ChatArchive-support/manual/ja/#refresh">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>購入とエクスポートライセンスの認証</h2><p>確認したコードでは、閲覧、検索、一つのチャットのテキスト保存にエクスポート認証は不要です。テキストの一括書き出しには認証が必要です。2.0 で追加された形式の条件は前章の表を参照してください。購入と認証の成功は別の手順です。</p><ol><li><a href="https://hakaru.gumroad.com/l/chatarchive">現在の商品ページ</a>で購入方法と納品内容を確認します。</li><li>ChatArchive の<strong>「ライセンス認証」</strong>を開き、この商品向けに提供された対応ライセンスキーを入力します。</li><li>オンラインで認証を実行し、結果の状態を確認します。購入明細は非公開で保管します。</li></ol><p>確認した両方の版は Lemon Squeezy のライセンスサービスを使います。後の購入リンクが Gumroad を指していても、この点は同じです。Gumroad の購入明細だけではキーの互換性は確認できません。キーが届かない、または拒否される場合は注文番号を添えてサポートへ連絡し、解決のためだけに再購入しないでください。</p><p>「ライセンス管理」には、このインストールの認証を解除する操作があります。会話の削除や返金を行う操作ではありません。解除にはサービスからの正常な応答が必要です。</p><p><a href="/ChatArchive-support/manual/ja/#license">ChatArchive の詳しいマニュアルを読む</a></p></section><section class="card"><h2>ローカル保存とネットワーク通信</h2><p><strong>チャットをローカル処理することは、アプリが一切通信しないことを意味しません。</strong>確認した実装には次の動作があります。</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">通信が発生する場面</caption><thead><tr><th scope="col">操作</th><th scope="col">動作</th></tr></thead><tbody><tr><th scope="row">履歴の閲覧と検索</th><td>保存された会話を Mac 内で処理します。確認した処理経路にチャットをアップロードする送信先はありません。</td></tr><tr><th scope="row">iCloud からの読み込み</th><td>macOS が LINE のバックアップを iCloud からダウンロードする場合があります。Apple Account と iCloud の動作は Apple のサービスが担います。</td></tr><tr><th scope="row">ライセンスサービス</th><td>認証ではキーと Mac のコンピュータ名を Lemon Squeezy へ送ります。検証・解除ではキーと認証インスタンスの識別子を送ります。</td></tr><tr><th scope="row">2.0 のスタンプ取得</th><td>LINE の CDN への要求にスタンプの識別子が含まれます。サーバーは IP アドレスなど通常の接続情報も受け取ります。</td></tr><tr><th scope="row">リンクと保存ファイル</th><td>Web サイトを開く、購入する、同期フォルダへ保存する操作は外部サービスを使う場合があります。</td></tr></tbody></table></div><p>認証済みのインストールでは、認証または最後の検証成功から <strong>7</strong> 日経過後、起動時にライセンスを検証する場合があります。確認した実装では、通信失敗時は以前の認証状態を維持し、無効なライセンスという応答では有料の書き出しが使えなくなる場合があります。これは永続的なオフライン認証の保証ではありません。</p><p>ライセンスの認証情報は macOS のキーチェーンに保管します。会話のデータベースは別のローカルファイルです。取り込み済みの本文は取得元を再取得せず読めますが、最初の iCloud ダウンロード、認証、未取得の 2.0 スタンプには接続が必要な場合があります。</p><p><a href="/ChatArchive-support/manual/ja/#privacy">ChatArchive の詳しいマニュアルを読む</a></p></section><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p>
-
-
-
-
-
-
-
-        </div>
+<section id="daily-sync" aria-labelledby="daily-sync-title">
+<h2 id="daily-sync-title" class="section-title">毎日自動で取り込み、日記のように残す</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F504;</div><h3>毎日の自動取り込み</h3><p>設定で時刻を決めると、iPhone の LINE が iCloud に作ったバックアップから、新しいメッセージだけを毎日取り込みます。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>日別 Markdown</h3><p>選んだフォルダへ <code>YYYY/MM/YYYY-MM-DD.md</code> の形で 1 日 1 ファイルを書き出します。Obsidian などでそのまま読めます。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>履歴は消えない</h3><p>2 回目からは追加だけ。バックアップから消えたメッセージや、以前の版で取り込んだ履歴も削除しません。</p></div>
+</div>
+<p>自動取り込みは、裏で動く小さな補助プログラムが 1 時間ごとに確認し、設定時刻を過ぎていれば実行します。そのため設定時刻から最大 1 時間ほど遅れることがあります。iCloud のバックアップが前回から変わっていなければ、何もしません。初回はシステム設定の「ログイン項目」で許可を求められる場合があります。自動取り込みと日別 Markdown は有料版の機能です。</p>
+</section>
+<section id="howto" aria-labelledby="howto-title">
+<h2 id="howto-title" class="section-title">はじめかた</h2>
+<div class="steps">
+<div class="step"><div class="step-number">1</div><div class="step-content"><h3>iPhone の LINE でトークをバックアップ</h3><p>LINE の「ホーム」→ 設定（歯車）→「トークのバックアップ」→「今すぐバックアップ」をタップします。「自動バックアップ」もオンにしておくと、いつでも最新の履歴を読み込めます。iPhone の設定 →（自分の名前）→ iCloud → iCloud Drive で、LINE がオンになっている必要があります。</p></div></div>
+<div class="step"><div class="step-number">2</div><div class="step-content"><h3>Mac で iCloud Drive をオン</h3><p>iPhone と同じ Apple ID でサインインし、システム設定 →（自分の名前）→ iCloud で iCloud Drive をオンにします。「Mac ストレージを最適化」がオンでも、必要なファイルは ChatArchive がダウンロードします。</p></div></div>
+<div class="step"><div class="step-number">3</div><div class="step-content"><h3>読み込む</h3><p>サイドバーの「LINE から読み込む」を開き、「読み込み開始」を押すと、iCloud のバックアップを自動で見つけて読み込みます。初回は数分かかることがあります。2 回目からは新しいメッセージだけを追加します。</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>毎日の自動同期と AI 連携（任意）</h3><p>設定（⌘,）の「自動化と AI」で、毎日決まった時刻に新しいメッセージを取り込む自動同期をオンにできます。Claude や Codex などの AI からトーク履歴を検索・参照する設定（MCP）もここで行えます。有料版の機能です。</p></div></div>
+</div>
+<p>Mac 版 LINE から直接読み込む 1.0 の方法は、現在は通常の画面にありません。1.0 をお使いだった方も、上の iCloud の手順で読み込んでください。</p>
+</section>
+<section id="features" aria-labelledby="features-title">
+<h2 id="features-title" class="section-title">見る・探す・書き出す</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4AC;</div><h3>LINE のような画面で読む</h3><p>チャット一覧から会話を開き、日付ごとに読み返せます。古いメッセージは 200 件ずつさかのぼって表示します。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50E;</div><h3>全文検索</h3><p>すべてのトークの本文と送信者名を横断して検索します。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F43B;</div><h3>スタンプとリアクション</h3><p>スタンプは画像で、リアクションは絵文字のバッジで表示します。</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4E4;</div><h3>書き出し</h3><p>テキスト、HTML、Markdown（ZIP）で書き出せます。</p></div>
+</div>
+</section>
+<section id="pricing" aria-labelledby="pricing-title">
+<h2 id="pricing-title" class="section-title">無料でできること・有料版でできること</h2>
+<ul>
+<li><strong>無料：</strong>iCloud バックアップからの読み込み（差分の追加を含む）、閲覧、全文検索、一つのチャットのテキスト保存・HTML 書き出し</li>
+<li><strong>有料版：</strong>AI アシスタント連携（MCP）、毎日の自動取り込み、日別 Markdown、全チャットの書き出し（テキスト・HTML）、Markdown（ZIP）書き出し</li>
+</ul>
+<p>購入は <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad の商品ページ</a>から行い、届いたライセンスキーを ChatArchive の「ライセンス認証」に入力します。詳しくは<a href="/ChatArchive-support/manual/ja/#license">購入とライセンスの認証</a>を見てください。動作環境は macOS 14.0 以降です。</p>
+</section>
+<section id="privacy" aria-labelledby="privacy-title">
+<h2 id="privacy-title" class="section-title">ローカル保存とネットワーク通信</h2>
+<p>トーク履歴は Mac の中（<code>~/Library/Application Support/ChatArchive/</code>）に保存され、ChatArchive がどこかへアップロードすることはありません。ただし、アプリがまったく通信しないわけではありません。</p>
+<ul>
+<li><strong>iCloud：</strong>macOS が LINE のバックアップを iCloud からダウンロードします。</li>
+<li><strong>スタンプ画像：</strong>LINE のスタンプ配信サーバー（CDN）へ、スタンプの識別子を含む要求を送って画像を取得し、Mac にキャッシュします。</li>
+<li><strong>ライセンス：</strong>認証・検証・解除のとき、ライセンスキーなどをライセンスサーバーへ送ります。</li>
+<li><strong>AI 連携（MCP）：</strong>MCP サーバーは Mac の中で動き、あなたが設定した AI アプリにだけ応答します。AI に質問すると、AI が読み取った会話の内容はその AI の提供元（Anthropic、OpenAI など）へ、各社の規約に従って送られます。ChatArchive 自体はそれらの会社へ何も送りません。</li>
+</ul>
+<p>詳しくは<a href="/ChatArchive-support/privacy">プライバシーポリシー</a>と<a href="/ChatArchive-support/manual/ja/#privacy">マニュアル</a>を見てください。</p>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+<h2 id="faq-title" class="section-title">よくある質問</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Android の LINE に対応していますか？</summary><div class="faq-answer"><p>いいえ。iPhone の LINE が iCloud に作るトークのバックアップを読み込みます。Android（Google ドライブ）のバックアップや、Finder で作る iPhone 全体のバックアップには対応していません。</p></div></details>
+<details class="faq-item"><summary>もう一度読み込むと、今の履歴は消えますか？</summary><div class="faq-answer"><p>消えません。2.1 からは新しいメッセージだけを追加し、同じメッセージを重複させません。iPhone 側で消えたメッセージや、バックアップに含まれないメッセージも ChatArchive には残ります。2.0 で取り込んだ履歴も照合して引き継ぎます。</p></div></details>
+<details class="faq-item"><summary>AI アプリに chatarchive が表示されません</summary><div class="faq-answer"><p>AI アプリを完全に終了してから起動し直し、設定したパスが ChatArchive の実際の場所と同じか確認してください。ChatArchive を「アプリケーション」以外に置いている場合や、移動・名前変更した場合は、パスが変わります。いったん解除して設定し直してください。</p></div></details>
+<details class="faq-item"><summary>AI が「有料機能です」と答えます</summary><div class="faq-answer"><p>ChatArchive の「ライセンス管理」でライセンスを認証し、ChatArchive を一度起動してください。「ChatArchive database not found」と出る場合は、先にトーク履歴を読み込んでください。</p></div></details>
+<details class="faq-item"><summary>特定のトークを AI に見せたくありません</summary><div class="faq-answer"><p>チャット一覧でそのチャットを「AI に渡さない」にしてください。MCP のすべての機能（検索を含む）と日別 Markdown から除外されます。</p></div></details>
+<details class="faq-item"><summary>写真や動画も保存されますか？</summary><div class="faq-answer"><p>いいえ。写真・動画・音声・ファイルは種類のラベルとして表示され、本体は保存しません。ChatArchive はトークの文章を読み返し、検索し、AI に尋ねるためのアプリです。</p></div></details>
+</div>
+</section>
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title" class="section-title">お問い合わせ</h2>
+<p><a href="/ChatArchive-support/manual/ja/"><strong>ChatArchive の詳しいマニュアルを読む</strong></a></p>
+<p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a> へ、ChatArchive と macOS の版、症状、エラーの全文をお知らせください。トーク履歴のデータベースやライセンスキーは送らないでください。</p>
+<p style="font-size:0.85em;opacity:0.8">LINE は LY株式会社の商標または登録商標です。ChatArchive は LY株式会社とは関係のない独立したアプリです。Claude は Anthropic の、ChatGPT と Codex は OpenAI の商標です。</p>
+</section>
+</div>
         <footer>
             <p>&copy; 2026 hakaru. All rights reserved.</p>
             <p style="margin-top: 10px;">

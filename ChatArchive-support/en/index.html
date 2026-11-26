@@ -3,10 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ChatArchive Support | LINE Chat Backup Tool for Mac</title>
-    <meta name="description" content="A practical guide to ChatArchive for Mac: LINE and iCloud import, history replacement, browsing, search, text export, local backups, privacy, and version-specific 2.0 features.">
-    <meta property="og:title" content="ChatArchive Support">
-    <meta property="og:description" content="A practical guide to ChatArchive for Mac: LINE and iCloud import, history replacement, browsing, search, text export, local backups, privacy, and version-specific 2.0 features.">
+    <title>ChatArchive — Ask AI About Your LINE Chat History on Mac | Claude, ChatGPT Codex, MCP</title>
+    <meta name="description" content="Keep your LINE chat history on your Mac and ask Claude or ChatGPT Codex about it. AI summaries and search over MCP, daily automatic import from the iCloud backup, and your data stays local. Also read, search and export to HTML or Markdown.">
+    <meta name="keywords" content="LINE chat history, LINE AI summary, search LINE chats, Claude, ChatGPT Codex, MCP, MCP server, LINE Mac backup, iCloud backup, LINE export, Markdown, Obsidian, ChatArchive">
+    <meta property="og:title" content="ChatArchive — Ask AI about your LINE chat history">
+    <meta property="og:description" content="Keep your LINE chat history on your Mac and ask Claude or ChatGPT Codex about it. AI summaries and search over MCP, daily automatic import from the iCloud backup, and your data stays local. Also read, search and export to HTML or Markdown.">
+    <meta property="og:image" content="https://hakaru.net/assets/chatarchive-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://hakaru.net/ChatArchive-support/en/">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
@@ -990,7 +992,7 @@ body {
         <div class="hero">
             <img src="/ChatArchive-support/assets/app-icon.png" alt="ChatArchive" class="hero-icon">
             <h1>ChatArchive</h1>
-            <p>LINE Chat Backup &amp; Archive Tool for Mac</p>
+            <p>Keep your LINE chat history on your Mac and ask Claude or ChatGPT Codex about it. Imported automatically every day; your data stays local.</p>
             <div class="hero-badge">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 macOS 14.0+
@@ -1004,6 +1006,30 @@ body {
             </div>
         </div>
 
+
+        
+        <div class="content">
+<section id="ai" aria-labelledby="ai-title">
+<h2 id="ai-title" class="section-title">Ask AI about your LINE chat history</h2>
+<p>ChatArchive keeps your iPhone LINE chat history on your Mac and <strong>lets Claude or ChatGPT Codex answer questions about it</strong>. New messages are imported automatically every day, and your data stays on your Mac. Your chats are shared read-only, and only with the AI app you set up yourself.</p>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4DD;</div><h3>"Summarize yesterday's LINE chats."</h3><p>The AI reads that day's conversations and pulls out the key points.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F465;</div><h3>"What did I talk about with Alex last month?"</h3><p>Look back on a conversation by person and period.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50D;</div><h3>"Find chats where we talked about the trip."</h3><p>Full-text search finds every chat where a topic came up.</p></div>
+</div>
+<p>Supported AI apps: <strong>Claude Desktop</strong>, <strong>Claude Code</strong> and <strong>Codex</strong> (the Codex CLI and the Codex app from ChatGPT). They connect through MCP (Model Context Protocol). The AI can only list chats, read messages, run full-text searches, read one day's conversations and check the sync status. It never changes your data.</p>
+<p>Any chat you want to keep private can be set to <strong>Don't Share with AI</strong>. It becomes invisible to the AI and is not written to the daily Markdown files. Official accounts are set to Don't Share with AI by default.</p>
+<h3>Set up with one command</h3>
+<p>Run one of these in Terminal (assuming ChatArchive is in your Applications folder).</p>
+<p><strong>Claude Code</strong></p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>claude mcp add -s user chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p><strong>Codex</strong> (works in both the Codex CLI and the Codex app from ChatGPT)</p>
+<pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p>For Claude Desktop you add a few lines to its config file. See <a href="/ChatArchive-support/manual/en/#ai-mcp">Setting Up AI Access (MCP)</a> in the manual. In the app, Settings (⌘,) → Automation &amp; AI → <strong>Detailed Setup Guide…</strong> shows the same steps with your actual path and copy buttons.</p>
+<p>AI access requires the paid version. When you ask the AI something, the conversations it reads are sent to that AI's provider (such as Anthropic or OpenAI). ChatArchive itself sends nothing to those companies.</p>
+</section>
+</div>
+
         <section class="affiliate-callout" id="affiliates" aria-labelledby="affiliates-title">
             <h2 id="affiliates-title">Help others discover ChatArchive</h2>
             <p>Share how you revisit LINE conversations on a Mac through your blog, videos or social posts.</p>
@@ -1016,17 +1042,72 @@ body {
             </div>
         </section>
 
-        
         <div class="content">
-<p><a href="/ChatArchive-support/manual/en/"><strong>Read the full ChatArchive manual</strong></a></p><section class="card"><h2>Read this first: version and purpose</h2><p>ChatArchive is a Mac application for keeping a readable copy of LINE conversations. It imports available history into its own local database, displays conversations and searches message text. It does not restore conversations to LINE, transfer a LINE account, send messages or recover content absent from its source.</p><p>This guide was checked on November 15, 2026. The verified release download is <strong>1.0.0 (build 1), requiring macOS 14.0 or later</strong>. Its disk-image metadata and corresponding source were reviewed. The current <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad listing</a> does not identify its delivered binary version, so its download has not been established as identical to that release.</p><p>The separate <strong>2.0.0 (build 2)</strong> source adds features described below only where marked <strong>“If your app has the 2.0 interface.”</strong> A development version number does not establish that those features are supplied with a purchase. Check your installed app’s version in Finder’s Get Info and follow the controls you actually have.</p><p>The app interface includes English, Japanese, Traditional Chinese and Thai. This manual’s language availability is separate. Source references in this guide describe the developer’s review of a private repository; they are not public code-download links.</p><p><a href="/ChatArchive-support/manual/en/#overview">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Install and choose the source</h2><ol><li>Obtain ChatArchive from the official purchase/download channel. If supplied as a DMG, open it and copy ChatArchive to Applications before opening the application.</li><li>Allow enough free Mac storage for the imported database, temporary extraction and any exports. No fixed storage allowance can cover every history.</li><li>Choose between the local LINE for Mac database and a compatible LINE for iPhone iCloud backup. They can contain different periods and different numbers of messages.</li><li>Before replacing an existing ChatArchive library, follow <a href="/ChatArchive-support/manual/en/#backup-delete">Back up and remove data</a>.</li></ol><p>For Mac import, install LINE for Mac, sign in through LINE and leave it running. For iCloud import, the relevant backup must be accessible through the Mac’s iCloud Drive account. ChatArchive does not provide its own LINE or Apple Account sign-in form.</p><p>The reviewed app is macOS-only. It does not read Android/Google Drive backups, ordinary Finder iPhone device backups or arbitrary ZIP files. Compatibility with every later LINE database or backup format is not guaranteed.</p><p><a href="/ChatArchive-support/manual/en/#setup">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Import from LINE for Mac in 1.0.0</h2><ol><li>Open LINE for Mac and finish signing in. Confirm that the intended account is active, then leave LINE open.</li><li>In macOS System Settings → Privacy &amp; Security → Developer Tools, allow ChatArchive if requested. This permission concerns access to the running LINE process.</li><li>In ChatArchive, choose <strong>Import from LINE</strong>, then <strong>Import from LINE for Mac</strong>.</li><li>Wait for detection, key retrieval, database reading and import to finish. Avoid changing accounts or quitting LINE during the operation.</li><li>Check the completion counts, close the sheet and inspect several conversations and dates.</li></ol><p>The app reads LINE’s local encrypted database using a key obtained from the running process. The source database is opened read-only. It does not ask LINE’s servers for all historical conversations. When several candidate databases exist, automatic detection prioritizes a larger database; there is no ordinary account picker here.</p><p>Full Disk Access is not a substitute for Developer Tools permission. If access or decryption fails after the documented permission is granted, contact support instead of disabling system protections. <strong>In the 2.0 interface, Mac import is hidden as a developer feature.</strong> Use the normal iCloud route there.</p><p><a href="/ChatArchive-support/manual/en/#mac-import">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Import an iPhone LINE iCloud backup</h2><p>This route is available in the reviewed 1.0.0 interface and is the normal route in the 2.0 interface. It reads the LINE-specific <code>archive.zip</code>, not a whole-device iCloud backup.</p><ol><li>Check that LINE on the iPhone has a completed, suitable Standard Backup. Follow <a href="https://help.line.me/line/ios/?contentId=20023473&amp;lang=en">LINE’s official backup instructions</a> for the current phone interface.</li><li>On the Mac, use the Apple Account that can access that backup and enable iCloud Drive. Allow time and an internet connection for the file to become available.</li><li>Choose <strong>Import from LINE → Import from iCloud Backup</strong>.</li><li>Wait for download, extraction and import. Check the resulting counts, names and dates. Later interfaces also show <strong>Imported from</strong>.</li></ol><p>Detection looks under <code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/archive.zip</code>. It takes the first matching backup it finds, without a date or account selection screen; it does not promise to choose the newest one. Mac LINE does not need to be running for this route, and Developer Tools permission is not used by the iCloud reader.</p><p><a href="/ChatArchive-support/manual/en/#icloud-import">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Refresh history: replacement, not accumulation</h2><p><strong>Every Mac/iCloud import replaces the entire ChatArchive contact, chat and message library.</strong> This applies to both reviewed versions. Save a separate copy before importing a newer, older or different source. There is no merge mode, incremental download or automatic scheduled synchronization.</p><p>Import runs inside one database transaction: a database error during that transaction rolls back its changes. This is useful protection, but it is not a substitute for your backup.</p><p><a href="/ChatArchive-support/manual/en/#refresh">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Purchase and activate an export license</h2><p>Reading, searching and saving one chat as text are available without export activation in the reviewed code. Bulk text export requires activation. The additional 2.0 format rules are listed above. A purchase and a successful activation are separate steps.</p><ol><li>Use the <a href="https://hakaru.gumroad.com/l/chatarchive">current product page</a> to check purchase and delivery details.</li><li>Open <strong>Activate License</strong> in ChatArchive and enter the compatible license key supplied for the product.</li><li>Activate while online and check the resulting status. Keep the purchase receipt privately.</li></ol><p>Both reviewed versions use Lemon Squeezy’s license service, even though the later purchase link points to Gumroad. A Gumroad receipt alone does not establish that a key is compatible. If a key is missing or rejected, contact support with the order reference; do not buy again merely to troubleshoot.</p><p>License Management provides deactivation for releasing this installation’s activation. It does not delete conversations or issue a refund. Deactivation needs a successful service response.</p><p><a href="/ChatArchive-support/manual/en/#license">Read the full ChatArchive manual</a></p></section><section class="card"><h2>Local storage and network activity</h2><p><strong>Local chat processing does not mean that the application never communicates.</strong> The following behavior is present in the reviewed implementation.</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">When communication can occur</caption><thead><tr><th scope="col">Operation</th><th scope="col">Behavior</th></tr></thead><tbody><tr><th scope="row">Chat reading and search</th><td>Stored conversations are processed on the Mac; no chat-upload endpoint was found in the reviewed paths.</td></tr><tr><th scope="row">iCloud import</th><td>macOS may download the LINE backup from iCloud. Apple Account and iCloud activity are handled by Apple’s services.</td></tr><tr><th scope="row">License service</th><td>Activation sends the license key and Mac computer name to Lemon Squeezy. Validation/deactivation sends the key and activation instance identifier.</td></tr><tr><th scope="row">2.0 sticker loading</th><td>Requests to LINE’s CDN identify the sticker; the server also receives ordinary connection information such as the IP address.</td></tr><tr><th scope="row">Links and saved files</th><td>Opening websites, buying the app or saving into synchronized folders can involve other services.</td></tr></tbody></table></div><p>An activated installation may validate its license at startup after <strong>7</strong> days since activation or the last successful validation. A network failure preserves the previous activation state in the reviewed implementation; an invalid-license response can disable paid exports. Do not interpret that behavior as a promise of permanent offline activation.</p><p>License credentials are held in macOS Keychain. The conversation database is a separate local file. Already imported text can be read without fetching the source again, but first-time iCloud downloads, activation and uncached 2.0 stickers can need connectivity.</p><p><a href="/ChatArchive-support/manual/en/#privacy">Read the full ChatArchive manual</a></p></section><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p>
-
-
-
-
-
-
-
-        </div>
+<section id="daily-sync" aria-labelledby="daily-sync-title">
+<h2 id="daily-sync-title" class="section-title">Imported every day, kept like a diary</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F504;</div><h3>Daily auto import</h3><p>Pick a time in Settings, and every day ChatArchive imports only the new messages from the backup that LINE on your iPhone saves to iCloud.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>Daily Markdown</h3><p>Writes one file per day as <code>YYYY/MM/YYYY-MM-DD.md</code> into a folder you choose, ready to read in Obsidian and similar apps.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>History is never deleted</h3><p>Later imports only add. Messages that disappeared from the backup, and history imported by earlier versions, are kept.</p></div>
+</div>
+<p>A small background helper checks every hour and runs the import once the set time has passed, so it can run up to about an hour after that time. If the iCloud backup has not changed since the last run, it does nothing. The first time, macOS may ask you to allow it under Login Items. Daily auto import and daily Markdown require the paid version.</p>
+</section>
+<section id="howto" aria-labelledby="howto-title">
+<h2 id="howto-title" class="section-title">Getting started</h2>
+<div class="steps">
+<div class="step"><div class="step-number">1</div><div class="step-content"><h3>Back up your chats in LINE on iPhone</h3><p>In LINE, go to Home → Settings (gear) → Chat backup → Back up now. Turn on Auto backup as well so your latest history is always available. LINE must be turned on under iPhone Settings → [your name] → iCloud → iCloud Drive.</p></div></div>
+<div class="step"><div class="step-number">2</div><div class="step-content"><h3>Turn on iCloud Drive on this Mac</h3><p>Sign in with the same Apple ID as your iPhone and turn on iCloud Drive in System Settings → [your name] → iCloud. Even with Optimize Mac Storage on, ChatArchive downloads the file it needs.</p></div></div>
+<div class="step"><div class="step-number">3</div><div class="step-content"><h3>Import</h3><p>Open Import from LINE in the sidebar and press Start Import. ChatArchive finds your iCloud backup automatically. The first import can take a few minutes; later imports add only new messages.</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>Daily sync and AI access (optional)</h3><p>In Settings (⌘,) → Automation &amp; AI you can turn on a daily sync that imports new messages at a set time, and let AI assistants such as Claude or Codex search and read your chat history (MCP). Requires the paid version.</p></div></div>
+</div>
+<p>The 1.0 option to import directly from LINE for Mac is no longer in the regular interface. If you used 1.0, import with the iCloud steps above.</p>
+</section>
+<section id="features" aria-labelledby="features-title">
+<h2 id="features-title" class="section-title">Read, search and export</h2>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">&#x1F4AC;</div><h3>A familiar chat view</h3><p>Open a conversation from the chat list and read it day by day. Older messages load 200 at a time.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F50E;</div><h3>Full-text search</h3><p>Search message text and sender names across every chat.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F43B;</div><h3>Stickers and reactions</h3><p>Stickers appear as images and reactions as emoji badges.</p></div>
+<div class="feature-card"><div class="feature-icon">&#x1F4E4;</div><h3>Export</h3><p>Export to text, HTML or Markdown (ZIP).</p></div>
+</div>
+</section>
+<section id="pricing" aria-labelledby="pricing-title">
+<h2 id="pricing-title" class="section-title">Free and paid features</h2>
+<ul>
+<li><strong>Free:</strong> importing from the iCloud backup (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
+<li><strong>Paid version:</strong> AI access (MCP), daily auto import, daily Markdown, exporting all chats (text and HTML), Markdown (ZIP) export</li>
+</ul>
+<p>Buy from the <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad product page</a>, then enter the license key you receive in ChatArchive's Activate License screen. See <a href="/ChatArchive-support/manual/en/#license">Purchase and license activation</a>. Requires macOS 14.0 or later.</p>
+</section>
+<section id="privacy" aria-labelledby="privacy-title">
+<h2 id="privacy-title" class="section-title">Local storage and network activity</h2>
+<p>Your chat history is stored on your Mac (<code>~/Library/Application Support/ChatArchive/</code>), and ChatArchive never uploads it anywhere. That does not mean the app never connects to the network:</p>
+<ul>
+<li><strong>iCloud:</strong> macOS downloads the LINE backup from iCloud.</li>
+<li><strong>Sticker images:</strong> ChatArchive requests images from LINE's sticker CDN (the request includes the sticker ID) and caches them on your Mac.</li>
+<li><strong>License:</strong> activating, validating or deactivating sends your license key and related data to the license server.</li>
+<li><strong>AI access (MCP):</strong> the MCP server runs on your Mac and only answers the AI app you configured. When you ask that AI something, the conversations it reads are sent to the AI's provider (Anthropic, OpenAI, …) under that provider's terms. ChatArchive itself sends nothing to them.</li>
+</ul>
+<p>See the <a href="/ChatArchive-support/en/privacy">Privacy Policy</a> and the <a href="/ChatArchive-support/manual/en/#privacy">manual</a> for details.</p>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+<h2 id="faq-title" class="section-title">FAQ</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Does it work with LINE on Android?</summary><div class="faq-answer"><p>No. ChatArchive reads the chat backup that LINE on iPhone saves to iCloud. Android (Google Drive) backups and whole-device iPhone backups made in Finder are not supported.</p></div></details>
+<details class="faq-item"><summary>Will importing again erase my current history?</summary><div class="faq-answer"><p>No. Since 2.1, imports add only new messages and never create duplicates. Messages deleted on the iPhone, or missing from the backup, stay in ChatArchive. History imported with 2.0 is matched and kept.</p></div></details>
+<details class="faq-item"><summary>chatarchive doesn't appear in my AI app</summary><div class="faq-answer"><p>Quit the AI app completely and reopen it, and check that the path you set matches where ChatArchive actually is. If ChatArchive is not in Applications, or you moved or renamed it, the path is different. Remove the server and set it up again.</p></div></details>
+<details class="faq-item"><summary>The AI says "This is a paid feature"</summary><div class="faq-answer"><p>Activate your license in ChatArchive's License Management, then open ChatArchive once. If you get "ChatArchive database not found", import your chat history first.</p></div></details>
+<details class="faq-item"><summary>I don't want the AI to see a certain chat</summary><div class="faq-answer"><p>Set that chat to Don't Share with AI in the chat list. It is removed from every MCP tool (including search) and from the daily Markdown.</p></div></details>
+<details class="faq-item"><summary>Are photos and videos saved?</summary><div class="faq-answer"><p>No. Photos, videos, audio and files are shown as type labels; the files themselves are not saved. ChatArchive is for reading, searching and asking AI about the text of your chats.</p></div></details>
+</div>
+</section>
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title" class="section-title">Contact</h2>
+<p><a href="/ChatArchive-support/manual/en/"><strong>Read the full ChatArchive manual</strong></a></p>
+<p>Email <a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a> with your ChatArchive and macOS versions, the symptom and the full error text. Please don't send your chat database or license key.</p>
+<p style="font-size:0.85em;opacity:0.8">LINE is a trademark or registered trademark of LY Corporation. ChatArchive is an independent app and is not affiliated with LY Corporation. Claude is a trademark of Anthropic; ChatGPT and Codex are trademarks of OpenAI.</p>
+</section>
+</div>
         <footer>
             <p>&copy; 2026 hakaru. All rights reserved.</p>
             <p style="margin-top: 10px;">

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>คู่มือการใช้งาน ChatArchive (2.1) | การเชื่อมต่อ AI และการนำเข้ารายวัน | hakaru</title>
+    <meta name="description" content="คู่มือ ChatArchive 2.1: การนำเข้าจากข้อมูลสำรอง iCloud ของ LINE บน iPhone การตั้งค่า MCP สำหรับ Claude Desktop, Claude Code และ Codex การนำเข้าอัตโนมัติรายวัน Markdown รายวัน การอ่าน การค้นหา การส่งออก และความเป็นส่วนตัว">
+    <meta name="keywords" content="ประวัติแชต LINE, สรุปแชต LINE ด้วย AI, Claude, ChatGPT Codex, MCP, สำรอง LINE บน Mac, คู่มือ ChatArchive">
+    <meta property="og:title" content="คู่มือการใช้งาน ChatArchive">
+    <meta property="og:description" content="คู่มือ ChatArchive 2.1: การนำเข้าจากข้อมูลสำรอง iCloud ของ LINE บน iPhone การตั้งค่า MCP สำหรับ Claude Desktop, Claude Code และ Codex การนำเข้าอัตโนมัติรายวัน Markdown รายวัน การอ่าน การค้นหา การส่งออก และความเป็นส่วนตัว">
+    <meta property="og:image" content="https://hakaru.net/assets/chatarchive-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hakaru.net/ChatArchive-support/manual/th/">
+    <link rel="canonical" href="https://hakaru.net/ChatArchive-support/manual/th/">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/manual/en/">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/manual/ja/">
+    <link rel="alternate" hreflang="de" href="https://hakaru.net/ChatArchive-support/manual/de/">
+    <link rel="alternate" hreflang="es" href="https://hakaru.net/ChatArchive-support/manual/es/">
+    <link rel="alternate" hreflang="fr" href="https://hakaru.net/ChatArchive-support/manual/fr/">
+    <link rel="alternate" hreflang="it" href="https://hakaru.net/ChatArchive-support/manual/it/">
+    <link rel="alternate" hreflang="ko" href="https://hakaru.net/ChatArchive-support/manual/ko/">
+    <link rel="alternate" hreflang="nl" href="https://hakaru.net/ChatArchive-support/manual/nl/">
+    <link rel="alternate" hreflang="pt-BR" href="https://hakaru.net/ChatArchive-support/manual/pt-BR/">
+    <link rel="alternate" hreflang="sv" href="https://hakaru.net/ChatArchive-support/manual/sv/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/manual/zh-Hant/">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/">
+    <link rel="icon" href="/assets/favicon.ico">
+    <link rel="stylesheet" href="/scripts/sidebar-styles.css">
+    <link rel="stylesheet" href="/ChatArchive-support/manual/manual.css">
+</head>
+<body>
+<a class="manual-skip" href="#contents">สารบัญ</a>
+<button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
+<div class="sidebar-overlay"></div>
+<nav class="sidebar">
+  <div class="sidebar-logo"><a href="/">hakaru</a></div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/analog-rhythm-king-icon.png" alt="AnalogRhythmKing" width="24" height="24">
+      AnalogRhythmKing
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/AnalogRhythmKing-support/">Support</a>
+      <a href="/AnalogRhythmKing-support/manual/en/">Manual</a>
+      <a href="/AnalogRhythmKing-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2mx12-icon.png" alt="M2MX12" width="24" height="24">
+      M2MX12
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2MX12-support/">Support</a>
+      <a href="/M2MX12-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/eraverb-icon.png" alt="EraVerb" width="24" height="24">
+      EraVerb
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/EraVerb-support/">Support</a>
+      <a href="/EraVerb-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/p73-icon.png" alt="P73" width="24" height="24">
+      P73
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/P73-support/">Support</a>
+      <a href="/P73-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/twinfet-icon.png" alt="TwinFET" width="24" height="24">
+      TwinFET
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TwinFET-support/">Support</a>
+      <a href="/TwinFET-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/1Take-support/assets/app-icon.png" alt="1Take" width="24" height="24">
+      1Take
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/1Take-support/">Support</a>
+      <a href="/1Take-support/manual/en/">Manual</a>
+      <a href="/1Take-support/blog/en/">Blog</a>
+      <a href="/1Take-support/changelog">Changelog</a>
+      <a href="/1Take-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/gitinflow-icon.png" alt="GitInflow" width="24" height="24">
+      GitInflow
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/GitInflow-support/">Support</a>
+      <a href="/GitInflow-support/manual/en/">Manual</a>
+      <a href="/GitInflow-support/blog/en/">Blog</a>
+      <a href="/GitInflow-support/changelog">Changelog</a>
+      <a href="/GitInflow-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Collector" width="24" height="24">
+      SonicDNA Collector
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNACollector-support/">Support</a>
+      <a href="/SonicDNACollector-support/manual/en/">Manual</a>
+      <a href="/SonicDNACollector-support/blog/en/">Blog</a>
+      <a href="/SonicDNACollector-support/changelog/">Changelog</a>
+      <a href="/SonicDNACollector-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Engine" width="24" height="24">
+      SonicDNA Engine
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNAEngine-support/">Support</a>
+      <a href="/SonicDNAEngine-support/blog/en/">Blog</a>
+      <a href="/SonicDNAEngine-support/changelog">Changelog</a>
+      <a href="/SonicDNAEngine-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/simplemidi-icon.png" alt="simpleMIDI Controller" width="24" height="24">
+      simpleMIDI Controller
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/simpleMIDIController-support/">Support</a>
+      <a href="/simpleMIDIController-support/manual/en/">Manual</a>
+      <a href="/simpleMIDIController-support/blog/en/">Blog</a>
+      <a href="/simpleMIDIController-support/privacy/">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tinemodeler-icon.png" alt="TineModeler" width="24" height="24">
+      TineModeler
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TineModeler-support/">Support</a>
+      <a href="/TineModeler-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/midi2kit-icon.svg" alt="M2DX-Core" width="24" height="24">
+      M2DX-Core
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-Core-support/">Support</a>
+      <a href="/M2DX-Core-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2dx-icon.png" alt="M2DX" width="24" height="24">
+      M2DX
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-support/">Support</a>
+      <a href="/M2DX-support/manual/en/">Manual</a>
+      <a href="/M2DX-support/changelog">Changelog</a>
+      <a href="/M2DX-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/PeerClockMetronome-support/assets/app-icon.svg" alt="PeerClock Metronome" width="24" height="24">
+      PeerClock Metronome
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/PeerClockMetronome-support/">Support</a>
+      <a href="/PeerClockMetronome-support/manual/en/">Manual</a>
+      <a href="/PeerClockMetronome-support/blog/en/">Blog</a>
+      <a href="/PeerClockMetronome-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/myeq-icon.png" alt="MyEQ" width="24" height="24">
+      MyEQ
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/MyEQ-support/">Support</a>
+      <a href="/MyEQ-support/manual/en/">Manual</a>
+      <a href="/MyEQ-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tonrad-icon.png" alt="Tonrad" width="24" height="24">
+      Tonrad
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/Tonrad-support/">Support</a>
+      <a href="/Tonrad-support/manual/en/">Manual</a>
+      <a href="/Tonrad-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header active expanded">
+      <img src="/assets/chatarchive-icon.png" alt="ChatArchive" width="24" height="24">
+      ChatArchive
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links show">
+      <a href="/ChatArchive-support/th/">Support</a>
+      <a href="/ChatArchive-support/manual/th/">คู่มือ</a>
+      <a href="/ChatArchive-support/th/blog/">Blog</a>
+      <a href="/ChatArchive-support/th/privacy">Privacy</a>
+      <a href="/ChatArchive-support/th/terms">Terms</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/MacSlowCooker-support/assets/app-icon.png" alt="MacSlowCooker" width="24" height="24">
+      MacSlowCooker
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/MacSlowCooker-support/">Support</a>
+      <a href="https://github.com/hakaru/MacSlowCooker">GitHub</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/bopbot-icon.png" alt="BopBot" width="24" height="24">
+      BopBot
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/BopBot-support/">Support</a>
+      <a href="/BopBot-support/manual/en/">Manual</a>
+      <a href="/BopBot-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-lang">
+    <a href="/ChatArchive-support/manual/en/" class="sidebar-lang-btn" data-lang="en">EN</a>
+    <a href="/ChatArchive-support/manual/ja/" class="sidebar-lang-btn" data-lang="ja">JA</a>
+    <a href="/ChatArchive-support/manual/de/" class="sidebar-lang-btn" data-lang="de">DE</a>
+    <a href="/ChatArchive-support/manual/es/" class="sidebar-lang-btn" data-lang="es">ES</a>
+    <a href="/ChatArchive-support/manual/fr/" class="sidebar-lang-btn" data-lang="fr">FR</a>
+    <a href="/ChatArchive-support/manual/it/" class="sidebar-lang-btn" data-lang="it">IT</a>
+    <a href="/ChatArchive-support/manual/ko/" class="sidebar-lang-btn" data-lang="ko">KO</a>
+    <a href="/ChatArchive-support/manual/nl/" class="sidebar-lang-btn" data-lang="nl">NL</a>
+    <a href="/ChatArchive-support/manual/pt-BR/" class="sidebar-lang-btn" data-lang="pt-BR">PT-BR</a>
+    <a href="/ChatArchive-support/manual/sv/" class="sidebar-lang-btn" data-lang="sv">SV</a>
+    <span class="sidebar-lang-btn active" data-lang="th">TH</span>
+    <a href="/ChatArchive-support/manual/zh-Hant/" class="sidebar-lang-btn" data-lang="zh-Hant">繁體</a>
+  </div>
+</nav>
+<div class="content-pane">
+<main class="manual" id="top">
+<header class="manual-header">
+    <div class="manual-brand"><img src="/assets/chatarchive-icon.png" width="76" height="76" alt=""><div><h1>คู่มือการใช้งาน ChatArchive</h1><p class="manual-subtitle">เก็บประวัติแชต LINE ไว้บน Mac · ถาม AI ได้ · นำเข้าทุกวัน · อ่าน ค้นหา และส่งออก</p></div></div>
+    <p class="manual-updated">อัปเดตเมื่อ 26 พฤศจิกายน 2026 · ChatArchive 2.1.0 · macOS 14.0 ขึ้นไป</p>
+    <nav class="manual-languages" aria-label="ภาษาของคู่มือ"><a class="sidebar-lang-btn" data-lang="en" lang="en" hreflang="en" href="/ChatArchive-support/manual/en/">English</a><a class="sidebar-lang-btn" data-lang="ja" lang="ja" hreflang="ja" href="/ChatArchive-support/manual/ja/">日本語</a><a class="sidebar-lang-btn" data-lang="de" lang="de" hreflang="de" href="/ChatArchive-support/manual/de/">Deutsch</a><a class="sidebar-lang-btn" data-lang="es" lang="es" hreflang="es" href="/ChatArchive-support/manual/es/">Español</a><a class="sidebar-lang-btn" data-lang="fr" lang="fr" hreflang="fr" href="/ChatArchive-support/manual/fr/">Français</a><a class="sidebar-lang-btn" data-lang="it" lang="it" hreflang="it" href="/ChatArchive-support/manual/it/">Italiano</a><a class="sidebar-lang-btn" data-lang="ko" lang="ko" hreflang="ko" href="/ChatArchive-support/manual/ko/">한국어</a><a class="sidebar-lang-btn" data-lang="nl" lang="nl" hreflang="nl" href="/ChatArchive-support/manual/nl/">Nederlands</a><a class="sidebar-lang-btn" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/ChatArchive-support/manual/pt-BR/">Português (Brasil)</a><a class="sidebar-lang-btn" data-lang="sv" lang="sv" hreflang="sv" href="/ChatArchive-support/manual/sv/">Svenska</a><a class="sidebar-lang-btn" data-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant" href="/ChatArchive-support/manual/zh-Hant/">繁體中文</a><span class="sidebar-lang-btn active" data-lang="th" lang="th" aria-current="page">ไทย</span></nav>
+</header>
+<nav class="manual-toc" id="contents" aria-labelledby="contents-title"><h2 id="contents-title">สารบัญ</h2><ol><li><a href="#overview">ChatArchive ทำอะไรได้บ้าง</a></li>
+<li><a href="#setup">การติดตั้งและการเตรียมพร้อม</a></li>
+<li><a href="#icloud-import">นำเข้าจาก LINE บน iPhone</a></li>
+<li><a href="#refresh">การนำเข้าอีกครั้ง: ประวัติไม่มีวันถูกลบ</a></li>
+<li><a href="#ai-mcp">วิธีตั้งค่าการเชื่อมต่อผู้ช่วย AI (MCP)</a></li>
+<li><a href="#ai-exclude">ไม่ส่งให้ AI</a></li>
+<li><a href="#daily-sync">นำเข้าอัตโนมัติรายวัน</a></li>
+<li><a href="#daily-markdown">Markdown รายวัน</a></li>
+<li><a href="#browse">การอ่านบทสนทนาและข้อความเก่า</a></li>
+<li><a href="#search">การค้นหาเนื้อหาข้อความ</a></li>
+<li><a href="#media">รูปภาพ ไฟล์แนบ สติกเกอร์ และรีแอคชัน</a></li>
+<li><a href="#scope">ประวัติใดบ้างที่ถูกนำเข้า</a></li>
+<li><a href="#storage">รูปแบบและตำแหน่งการจัดเก็บ</a></li>
+<li><a href="#text-export">การส่งออกเป็นข้อความ</a></li>
+<li><a href="#extended-export">การส่งออก HTML และ Markdown (ZIP)</a></li>
+<li><a href="#license">การซื้อและการเปิดใช้งานใบอนุญาต</a></li>
+<li><a href="#privacy">การจัดเก็บในเครื่องและการเชื่อมต่อเครือข่าย</a></li>
+<li><a href="#backup-delete">การสำรองและการลบข้อมูล</a></li>
+<li><a href="#troubleshooting">การแก้ปัญหาและการติดต่อฝ่ายสนับสนุน</a></li>
+<li><a href="#mac-import">สำหรับผู้ใช้ 1.0 (การนำเข้าจาก LINE for Mac)</a></li></ol></nav>
+<section id="overview" aria-labelledby="overview-title">
+<h2 id="overview-title">ChatArchive ทำอะไรได้บ้าง</h2>
+<p>ChatArchive เป็นแอป Mac ที่เก็บประวัติแชต LINE จาก iPhone ไว้บน Mac ของคุณ และ<strong>ให้ผู้ช่วย AI เช่น Claude หรือ ChatGPT Codex ตอบคำถามจากประวัติแชตนั้นได้</strong> แอปจะอ่านข้อมูลสำรองแชตที่ LINE บน iPhone บันทึกไว้ใน iCloud แล้วสร้างฐานข้อมูลสะสมไว้บน Mac</p>
+<ul><li><strong>ถาม AI</strong>: ถามได้ เช่น "สรุปแชต LINE เมื่อวานให้หน่อย" หรือ "เดือนที่แล้วฉันคุยอะไรกับเอบ้าง" ให้แอป AI ของคุณค้นหาและอ่านประวัติแชตแบบอ่านอย่างเดียว (เวอร์ชันแบบชำระเงิน)</li><li><strong>นำเข้าทุกวัน</strong>: เพิ่มเฉพาะข้อความใหม่ตามเวลาที่กำหนด และเขียนไฟล์ Markdown วันละหนึ่งไฟล์ (เวอร์ชันแบบชำระเงิน)</li><li><strong>อ่าน ค้นหา และส่งออก</strong>: อ่านบทสนทนาในหน้าจอแชตที่คุ้นเคย ค้นหาข้อความทั้งหมด และส่งออกเป็นข้อความ, HTML หรือ Markdown</li></ul>
+<p>ChatArchive ไม่สามารถกู้คืนแชตกลับไปยัง LINE ย้ายบัญชี LINE ส่งข้อความ หรือกู้คืนเนื้อหาที่ไม่มีในข้อมูลสำรองได้ แอปรองรับภาษาอังกฤษ ญี่ปุ่น จีนตัวเต็ม และไทย</p>
+</section>
+<section id="setup" aria-labelledby="setup-title">
+<h2 id="setup-title">การติดตั้งและการเตรียมพร้อม</h2>
+<ol><li>ดาวน์โหลด ChatArchive จาก <a href="https://hakaru.gumroad.com/l/chatarchive">หน้าสินค้าบน Gumroad</a> เปิดไฟล์ DMG คัดลอก ChatArchive ไปยังโฟลเดอร์ Applications แล้วเปิดแอป ตัวอย่างการตั้งค่า AI ในคู่มือนี้ถือว่าแอปอยู่ที่ <code>/Applications/ChatArchive.app</code></li><li>ตรวจสอบว่า Mac มีพื้นที่ว่างเพียงพอสำหรับฐานข้อมูลและไฟล์ที่ส่งออก ขนาดที่ใช้ขึ้นอยู่กับปริมาณประวัติของคุณ</li><li>เตรียม LINE บน iPhone และ iCloud Drive บน Mac (หัวข้อถัดไป)</li></ol>
+<p>ChatArchive ต้องใช้ macOS 14.0 ขึ้นไป แอปไม่มีหน้าจอลงชื่อเข้าใช้ LINE หรือ Apple ID ไม่รองรับข้อมูลสำรองของ Android (Google Drive) ข้อมูลสำรองทั้งเครื่องของ iPhone ที่สร้างผ่าน Finder และไฟล์ ZIP ทั่วไป และไม่สามารถรับประกันการรองรับรูปแบบข้อมูลสำรองของ LINE ทุกรูปแบบในอนาคตได้</p>
+</section>
+<section id="icloud-import" aria-labelledby="icloud-import-title">
+<h2 id="icloud-import-title">นำเข้าจาก LINE บน iPhone</h2>
+<h3>1. สำรองข้อมูลแชตใน LINE บน iPhone</h3>
+<p>ใน LINE ไปที่ หน้าหลัก → การตั้งค่า (รูปเฟือง) → สำรองข้อมูลแชต → สำรองข้อมูลตอนนี้ และแนะนำให้เปิด สำรองข้อมูลอัตโนมัติ ไว้ด้วยเพื่อให้นำเข้าประวัติล่าสุดได้เสมอ ต้องเปิด LINE ไว้ใน การตั้งค่า ของ iPhone → [ชื่อของคุณ] → iCloud → iCloud Drive สำหรับขั้นตอนล่าสุดฝั่งโทรศัพท์ โปรดดู <a href="https://help.line.me/line/ios/?contentId=20023473&amp;lang=th">คู่มือการสำรองข้อมูลอย่างเป็นทางการของ LINE</a> ด้วย</p>
+<h3>2. เปิด iCloud Drive บน Mac</h3>
+<p>ลงชื่อเข้าใช้ด้วย Apple ID เดียวกับ iPhone แล้วเปิด iCloud Drive ใน การตั้งค่าระบบ → [ชื่อของคุณ] → iCloud แม้จะเปิด จัดการพื้นที่จัดเก็บของ Mac ให้เหมาะสม ไว้ ChatArchive ก็จะดาวน์โหลดไฟล์ที่จำเป็นให้</p>
+<h3>3. นำเข้า</h3>
+<p>เปิด <strong>นำเข้าจาก LINE</strong> ในแถบด้านข้าง แล้วกด <strong>เริ่มนำเข้า</strong> ChatArchive จะค้นหาข้อมูลสำรองใน iCloud ให้อัตโนมัติ ครั้งแรกอาจใช้เวลาสักครู่ ครั้งต่อไปจะเพิ่มเฉพาะข้อความใหม่ เมื่อเสร็จแล้วจะแสดงจำนวนแชตและข้อความ</p>
+<p>ChatArchive อ่านไฟล์ <code>archive.zip</code> เฉพาะของ LINE (<code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/</code>) ไม่ใช่ข้อมูลสำรอง iCloud ทั้งเครื่อง แอปจะจดจำโฟลเดอร์ข้อมูลสำรอง (<code>Data-*</code>) ที่ใช้ครั้งแรก เพื่อไม่ให้ประวัติของบัญชีอื่นปะปนเข้ามา หากโฟลเดอร์นั้นหายไป หรือมีโฟลเดอร์ <code>Data-*</code> ใหม่ปรากฏขึ้น การนำเข้าอัตโนมัติจะหยุด และหน้าจอนำเข้าจะขอให้คุณ<strong>เลือกโฟลเดอร์สำรองข้อมูลที่จะใช้</strong></p>
+<p>การนำเข้าไม่ต้องใช้ใบอนุญาต วิธีนี้ไม่ต้องใช้ LINE for Mac และไม่ขอสิทธิ์พิเศษใดๆ</p>
+</section>
+<section id="refresh" aria-labelledby="refresh-title">
+<h2 id="refresh-title">การนำเข้าอีกครั้ง: ประวัติไม่มีวันถูกลบ</h2>
+<p>ตั้งแต่เวอร์ชัน 2.1 การนำเข้าเป็นแบบ<strong>เพิ่มเฉพาะส่วนใหม่</strong> เมื่อทำขั้นตอนเดิมอีกครั้ง จะเพิ่มเฉพาะข้อความที่ใหม่กว่าครั้งก่อน และไม่สร้างข้อความที่นำเข้าแล้วซ้ำ รีแอคชันจะถูกอัปเดตหากมีการเปลี่ยนแปลง หากข้อมูลสำรองใน iCloud ไม่เปลี่ยนแปลงตั้งแต่ครั้งก่อน การนำเข้าอัตโนมัติจะไม่ทำอะไร</p>
+<ul><li><strong>ไม่มีอะไรถูกลบ</strong> ข้อความที่ถูกลบบน iPhone หรือไม่มีในข้อมูลสำรองปัจจุบัน จะยังอยู่ใน ChatArchive</li><li><strong>ประวัติจาก 2.0 ถูกส่งต่อมา</strong> ข้อความที่นำเข้าด้วย 2.0 จะถูกเก็บไว้และจับคู่ เพื่อไม่ให้การนำเข้าใหม่สร้างข้อความซ้ำ หากหมายเลขภายในของข้อมูลสำรองเปลี่ยนไปหลังเปลี่ยนโทรศัพท์หรือติดตั้ง LINE ใหม่ ChatArchive จะหาแชตเดียวกันจากเนื้อหาบทสนทนา ข้อความที่จับคู่ไม่ได้จะถูกเก็บไว้ตามเดิม</li><li><strong>สร้างใหม่ทั้งหมด</strong>: ปุ่มนี้ในหน้าจอนำเข้าก็เก็บประวัติของคุณไว้เช่นกัน โดยจะสร้างชื่อแชตและยอดรวมใหม่</li></ul>
+<p>ถึงอย่างนั้น ก่อนดำเนินการสำคัญใดๆ ควร<a href="#backup-delete">สำรองโฟลเดอร์ในเครื่อง</a>ไว้ก่อน</p>
+</section>
+<section id="ai-mcp" aria-labelledby="ai-mcp-title">
+<h2 id="ai-mcp-title">วิธีตั้งค่าการเชื่อมต่อผู้ช่วย AI (MCP)</h2>
+<p>ChatArchive มีเซิร์ฟเวอร์ MCP ที่ให้ผู้ช่วย AI ค้นหาและอ่านประวัติแชตได้ (อ่านอย่างเดียว) เมื่อตั้งค่าแล้ว คุณสามารถสั่ง AI ได้ เช่น "สรุปแชตกับเอเมื่อสัปดาห์ที่แล้ว" AI ทำได้เพียงดูรายการแชต อ่านข้อความ ค้นหาข้อความทั้งหมด อ่านบทสนทนาของวันใดวันหนึ่ง และตรวจสอบสถานะการซิงค์ (<code>list_chats</code>, <code>get_messages</code>, <code>search_messages</code>, <code>get_day</code>, <code>sync_status</code>) โดยจะไม่แก้ไขข้อมูลของคุณ</p>
+<h3>สิ่งที่ต้องมี</h3>
+<ul><li>ใบอนุญาตเวอร์ชันแบบชำระเงิน (ถ้าไม่มี AI จะได้รับข้อผิดพลาด)</li><li>นำเข้าประวัติแชตแล้วอย่างน้อยหนึ่งครั้ง</li><li>วาง ChatArchive ไว้ที่ตำแหน่งปัจจุบัน หากย้ายแอป ให้ตั้งค่าใหม่</li></ul>
+<p>ตัวอย่างด้านล่างใช้ <code>/Applications/ChatArchive.app/Contents/Helpers/chatarchive</code> ซึ่งเป็นพาธเมื่อ ChatArchive อยู่ในโฟลเดอร์ Applications หากเก็บไว้ที่อื่น พาธจะต่างออกไป ในแอป ไปที่ การตั้งค่า (⌘,) → <strong>ระบบอัตโนมัติและ AI</strong> → <strong>วิธีตั้งค่าโดยละเอียด…</strong> จะแสดงขั้นตอนเดียวกันพร้อมพาธจริงของคุณและปุ่มคัดลอก (ดูได้ก่อนซื้อด้วย)</p>
+<h3 id="mcp-claude-desktop">Claude Desktop</h3>
+<ol><li>ใน Claude Desktop เลือก Claude → Settings… → Developer → Edit Config Finder จะแสดงไฟล์ตั้งค่า <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> ให้เปิดด้วยโปรแกรมแก้ไขข้อความ เช่น TextEdit</li><li>ใช้ข้อความด้านล่างแล้วบันทึก วิธีเพิ่มขึ้นอยู่กับเนื้อหาในไฟล์:<ul><li>ว่างเปล่า หรือมีแค่ <code>{}</code> → ใช้ข้อความด้านล่างเป็นเนื้อหาทั้งไฟล์</li><li>มี <code>"mcpServers"</code> อยู่แล้ว → เพิ่มเฉพาะรายการ <code>"chatarchive"</code> ภายใน <code>{ }</code> ของมัน โดยคั่นจากรายการก่อนหน้าด้วยเครื่องหมายจุลภาค (<code>,</code>)</li><li>ไม่มี <code>"mcpServers"</code> (มีแค่ <code>"preferences"</code> เป็นต้น) → เพิ่มส่วน <code>"mcpServers"</code> ภายใน <code>{ }</code> ชั้นนอกสุด โดยคั่นจากรายการก่อนหน้าด้วยเครื่องหมายจุลภาค (<code>,</code>)</li></ul>ตรวจสอบให้แน่ใจว่าทั้งไฟล์ยังเป็น JSON ที่ถูกต้องและอยู่ภายใน <code>{ }</code> คู่เดียว</li><li>ปิด Claude Desktop ให้สนิทด้วย ⌘Q แล้วเปิดใหม่อีกครั้ง</li></ol>
+<pre class="note" style="overflow-x:auto"><code>{
+  "mcpServers": {
+    "chatarchive": {
+      "command": "/Applications/ChatArchive.app/Contents/Helpers/chatarchive",
+      "args": ["mcp"]
+    }
+  }
+}</code></pre>
+<p><strong>ตรวจสอบการทำงาน:</strong> เสร็จเรียบร้อยเมื่อเห็น chatarchive ในรายการเครื่องมือของช่องพิมพ์แชต <strong>ยกเลิกการเชื่อมต่อ:</strong> ลบรายการ <code>"chatarchive"</code> ออกจากไฟล์ตั้งค่า บันทึก แล้วเปิด Claude Desktop ใหม่</p>
+<h3 id="mcp-claude-code">Claude Code</h3>
+<p>รันคำสั่งด้านล่างใน Terminal ระบบจะลงทะเบียนให้ใช้ได้ไม่ว่าจะเปิด Claude Code ในโฟลเดอร์ใด หาก Claude Code เปิดอยู่ ให้ปิดแล้วเปิดใหม่</p>
+<pre class="note" style="overflow-x:auto"><code>claude mcp add -s user chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p><strong>ตรวจสอบการทำงาน:</strong> เสร็จเรียบร้อยเมื่อ <code>claude mcp list</code> แสดง chatarchive เป็น "Connected" หรือพิมพ์ <code>/mcp</code> ใน Claude Code เพื่อตรวจสอบก็ได้ <strong>ยกเลิกการเชื่อมต่อ:</strong> <code>claude mcp remove -s user chatarchive</code></p>
+<h3 id="mcp-codex">Codex (Codex CLI และแอป Codex ของ ChatGPT)</h3>
+<p>รันคำสั่งด้านล่างใน Terminal การตั้งค่าจะถูกบันทึกใน <code>~/.codex/config.toml</code> และใช้ได้ทั้ง Codex CLI และแอป Codex ของ ChatGPT ปิดแอป Codex หรือ Codex CLI ที่เปิดอยู่แล้วเปิดใหม่ หาก Codex ขออนุมัติเมื่อ AI ใช้เครื่องมือ ให้กดอนุญาต</p>
+<pre class="note" style="overflow-x:auto"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
+<p><strong>ตรวจสอบการทำงาน:</strong> เสร็จเรียบร้อยเมื่อผลลัพธ์ของ <code>codex mcp list</code> มี chatarchive <strong>ยกเลิกการเชื่อมต่อ:</strong> <code>codex mcp remove chatarchive</code></p>
+<h3>ตัวอย่างคำสั่ง</h3>
+<ul><li>"สรุปแชต LINE เมื่อวานให้หน่อย"</li><li>"เดือนที่แล้วฉันคุยอะไรกับเอบ้าง"</li><li>"หาแชตที่เราคุยเรื่องเที่ยว"</li></ul>
+<p>หากบทสนทนาของวันใดยาวมาก คำตอบที่ส่งให้ AI จะถูกตัดและแนะนำให้ AI อ่านส่วนที่เหลือทีละข้อความ ผลลัพธ์ยังมีการจำกัดขนาด และ AI จะดึงหน้าถัดไปเพิ่มเองตามต้องการ</p>
+<h3>การแก้ปัญหา</h3>
+<ul><li>ไม่เห็น chatarchive → ปิดแอป AI ให้สนิทแล้วเปิดใหม่ และตรวจสอบว่าพาธที่ตั้งไว้ตรงกับตำแหน่งจริงของ ChatArchive</li><li>ขึ้นข้อผิดพลาด "นี่คือฟีเจอร์แบบชำระเงิน" → เปิดใช้งานใบอนุญาตใน จัดการใบอนุญาต แล้วเปิด ChatArchive หนึ่งครั้ง</li><li>ขึ้นข้อผิดพลาด "ChatArchive database not found" → นำเข้าประวัติแชตใน ChatArchive</li><li>ไม่เห็นบางแชต → ตรวจสอบว่าแชตนั้นตั้งเป็น ไม่ส่งให้ AI หรือไม่</li><li>ย้ายหรือเปลี่ยนชื่อ ChatArchive → ยกเลิกการเชื่อมต่อแล้วตั้งค่าใหม่ด้วยพาธใหม่</li></ul>
+<p class="note"><strong>ความเป็นส่วนตัว:</strong> แชตที่ตั้งเป็น ไม่ส่งให้ AI จะมองไม่เห็นสำหรับ AI เมื่อคุณถาม AI เนื้อหาแชตที่ AI อ่านจะถูกส่งไปยังผู้ให้บริการ AI นั้น (เช่น Anthropic หรือ OpenAI) ภายใต้ข้อกำหนดของผู้ให้บริการนั้น ตัว ChatArchive เองไม่ได้ส่งข้อมูลใดๆ ไปยังบริษัทเหล่านั้น</p>
+</section>
+<section id="ai-exclude" aria-labelledby="ai-exclude-title">
+<h2 id="ai-exclude-title">ไม่ส่งให้ AI</h2>
+<p>ในรายการแชต คุณสามารถตั้งแชตใดก็ได้เป็น <strong>ไม่ส่งให้ AI</strong> แชตนั้นจะถูกถือว่าไม่มีอยู่สำหรับเครื่องมือ MCP ทุกตัว (รายการแชต ข้อความ การค้นหา มุมมองรายวัน) และจะไม่ถูกเขียนลง Markdown รายวัน บัญชีทางการจะถูกตั้งเป็น ไม่ส่งให้ AI ไว้ตั้งแต่แรก</p>
+<p>หากคุณเปลี่ยนแชตเป็น ไม่ส่งให้ AI ภายหลัง ไฟล์ Markdown รายวันที่เขียนไว้แล้วจะถูกเขียนใหม่ทุกวันในการซิงค์ครั้งถัดไป (หรือเมื่อสั่งเขียนจากการตั้งค่าครั้งถัดไป) เพื่อนำแชตนั้นออก การอ่านแชตในแอปและการส่งออกด้วยตนเองไม่ได้รับผลกระทบ</p>
+</section>
+<section id="daily-sync" aria-labelledby="daily-sync-title">
+<h2 id="daily-sync-title">นำเข้าอัตโนมัติรายวัน</h2>
+<ol><li>เปิด การตั้งค่า (⌘,) ของ ChatArchive แล้วเลือก <strong>ระบบอัตโนมัติและ AI</strong></li><li>เปิด <strong>นำเข้าจากการสำรองข้อมูล iCloud โดยอัตโนมัติทุกวัน</strong> แล้วเลือกเวลาใน <strong>เวลาที่ทำงาน</strong></li><li>หากเห็นข้อความ "ต้องอนุญาตในการตั้งค่าระบบ &gt; รายการเข้าสู่ระบบ" ให้คลิก <strong>เปิดรายการเข้าสู่ระบบ</strong> แล้วอนุญาต ChatArchive</li></ol>
+<p>ตัวช่วยเบื้องหลังจะตรวจสอบทุกชั่วโมง (และเมื่อเข้าสู่ระบบ) และนำเข้าเมื่อเลยเวลาที่ตั้งไว้และยังไม่ได้นำเข้าในวันนั้น จึงอาจเริ่มทำงานช้ากว่าเวลาที่ตั้งไว้ได้ถึงประมาณหนึ่งชั่วโมง หาก Mac ปิดอยู่ จะทำงานในโอกาสถัดไป หากข้อมูลสำรองใน iCloud (<code>archive.zip</code>) ไม่เปลี่ยนแปลงตั้งแต่ครั้งก่อน จะไม่ทำอะไร</p>
+<p><strong>ซิงค์ทันที</strong> ในหน้าจอเดียวกันจะเริ่มทำงานทันที และ <strong>การซิงค์ล่าสุด</strong> จะแสดงเวลา ผลลัพธ์ และจำนวนข้อความใหม่ เปิด สำรองข้อมูลอัตโนมัติ ใน LINE บน iPhone ไว้ เพื่อให้การนำเข้าแต่ละวันมีข้อความใหม่ให้ดึงมา การนำเข้าอัตโนมัติรายวันต้องใช้เวอร์ชันแบบชำระเงิน</p>
+</section>
+<section id="daily-markdown" aria-labelledby="daily-markdown-title">
+<h2 id="daily-markdown-title">Markdown รายวัน</h2>
+<p>ใน ระบบอัตโนมัติและ AI เปิด <strong>เขียนไฟล์ Markdown แยกตามวันทุกครั้งหลังซิงค์</strong> แล้วเลือกปลายทางด้วย <strong>เลือกโฟลเดอร์…</strong> หลังการซิงค์แต่ละครั้ง ChatArchive จะเขียน <code>YYYY/MM/YYYY-MM-DD.md</code> ใหม่เฉพาะวันที่มีข้อความใหม่ ครั้งแรกให้ใช้ <strong>เขียนทุกวัน</strong> เพื่อสร้างไฟล์ของทุกวันที่ผ่านมา</p>
+<p>ไฟล์จะอ่านได้เหมือนไดอารี่ใน Obsidian และแอปโน้ตอื่นๆ แชตที่ตั้งเป็น ไม่ส่งให้ AI จะไม่ถูกเขียน หากปลายทางเป็นโฟลเดอร์ที่ซิงค์กับคลาวด์ บริการนั้นจะอัปโหลดไฟล์ Markdown รายวันต้องใช้เวอร์ชันแบบชำระเงิน (การนำเข้าเองไม่ต้องใช้)</p>
+</section>
+<section id="browse" aria-labelledby="browse-title">
+<h2 id="browse-title">การอ่านบทสนทนาและข้อความเก่า</h2>
+<p>แถบด้านข้างทางซ้ายมีปุ่มสำหรับการนำเข้า การส่งออก และใบอนุญาต คอลัมน์กลางแสดงรายการแชตเรียงตามเวลาของข้อความล่าสุด เลือกแชตเพื่ออ่านในคอลัมน์ขวา ช่องค้นหาในรายการแชตใช้กรอง<strong>ชื่อแชต</strong> ไม่ได้ค้นหาเนื้อหาข้อความ</p><p>บทสนทนาจะเปิดพร้อมข้อความล่าสุด <strong>200</strong> ข้อความ <strong>โหลดข้อความเก่า</strong> ที่ด้านบนจะเพิ่มข้อความก่อนหน้าครั้งละไม่เกิน <strong>200</strong> ข้อความ การเห็นเฉพาะข้อความล่าสุดไม่ได้หมายความว่าประวัติเก่าไม่ได้ถูกนำเข้า</p><p>ข้อความจะถูกจัดกลุ่มตามวันที่ และข้อความของคุณจะแสดงแยกจากของผู้อื่น สามารถเลือกและคัดลอกข้อความได้ ลิงก์ที่ตรวจพบจะเปิดในเบราว์เซอร์หรือแอปที่เกี่ยวข้อง การเปิดลิงก์เป็นคนละเรื่องกับการอ่านประวัติในเครื่อง</p>
+</section>
+<section id="search" aria-labelledby="search-title">
+<h2 id="search-title">การค้นหาเนื้อหาข้อความ</h2>
+<ol><li>คลิกปุ่มรูปแว่นขยายบนแถบเครื่องมือเพื่อเปิด <strong>ค้นหาข้อความทั้งหมด</strong></li><li>ป้อนคำที่ต้องการแล้วกด Return</li><li>ตรวจดูผู้ส่ง เวลา และข้อความบางส่วน แล้วเลือกผลลัพธ์เพื่อเปิดแชตนั้น</li></ol><p>การค้นหาใช้ดัชนีคำและคำนำหน้าของข้อความและชื่อผู้ส่งที่จัดเก็บไว้ และแสดงผลลัพธ์ได้สูงสุด <strong>100</strong> รายการ เรียงจากใหม่ไปเก่า ไม่ใช่การค้นหาข้อความย่อยใดๆ ก็ได้ ดังนั้นข้อความกลางคำ สัญลักษณ์ และภาษาที่ไม่เว้นวรรคระหว่างคำ (เช่น ภาษาไทย) อาจให้ผลต่างจากที่คาดไว้ ลองใช้วลีที่ยาวและเฉพาะเจาะจงขึ้น หรือคำอื่น หากตั้งค่าการเชื่อมต่อ AI ไว้ คุณยังให้ AI ช่วยค้นหาแทนได้ด้วย</p><p>การเลือกผลลัพธ์จะเปิดบทสนทนา แต่จะไม่เลื่อนไปยังข้อความที่ตรงกัน เนื้อหาของรูปภาพ เสียง ไฟล์แนบ และข้อความในรูปสติกเกอร์จะไม่ถูกค้นหา</p>
+</section>
+<section id="media" aria-labelledby="media-title">
+<h2 id="media-title">รูปภาพ ไฟล์แนบ สติกเกอร์ และรีแอคชัน</h2>
+<p>รูปภาพ วิดีโอ เสียง ไฟล์ ตำแหน่ง และรายชื่อติดต่อจะแสดงเป็นป้ายประเภทเท่านั้น ตัวไฟล์ไม่ถูกบันทึก ไม่มีฟังก์ชันดาวน์โหลดไฟล์แนบทั่วไป โปรแกรมดูรูป หรือโปรแกรมเล่นเสียง/วิดีโอ</p><p>สำหรับสติกเกอร์ ChatArchive ใช้ ID ในข้อมูลสำรองเพื่อขอรูป PNG จาก CDN สติกเกอร์ของ LINE แคชไว้ในเครื่อง แล้วแสดงผล สติกเกอร์แสดงเป็นภาพนิ่ง ไม่รับประกันว่าภาพเคลื่อนไหว เสียง และสติกเกอร์ที่เลิกจำหน่ายแล้วจะใช้งานได้ รูปที่แคชไว้ใช้แบบออฟไลน์ได้ แต่รูปที่ยังไม่ได้ดาวน์โหลดต้องเชื่อมต่ออินเทอร์เน็ต</p><p>รีแอคชันที่รองรับจะแสดงเป็นป้ายอีโมจิพร้อมจำนวน ซึ่งไม่ใช่บันทึกที่สมบูรณ์ว่าใครรีแอคเมื่อไร รีแอคชันบางรายการอาจหายไป ขึ้นอยู่กับสถานะของไฟล์เสริมในข้อมูลสำรอง</p>
+</section>
+<section id="scope" aria-labelledby="scope-title">
+<h2 id="scope-title">ประวัติใดบ้างที่ถูกนำเข้า</h2>
+<p>ChatArchive นำเข้าบันทึกที่อยู่ในข้อมูลสำรองของ LINE บน iPhone การนำเข้าสำเร็จไม่ได้พิสูจน์ว่าบทสนทนาทั้งหมดที่บัญชีเคยมีถูกรวมไว้ครบ ข้อความที่ถูกลบไปก่อนหน้าและสื่อที่ไม่มีในข้อมูลสำรองไม่สามารถสร้างขึ้นใหม่ได้ อย่างไรก็ตาม เมื่อข้อความเข้ามาอยู่ใน ChatArchive แล้ว จะยังอยู่แม้ภายหลังจะหายไปจากข้อมูลสำรอง</p><p>รองรับแชตแบบตัวต่อตัว แชตหลายคน กลุ่ม บัญชีทางการ และ Keep Memo หากไม่มีข้อมูลผู้ติดต่อ อาจแสดงตัวระบุหรือชื่อทั่วไปแทนชื่อ ประเภทข้อความที่ไม่รู้จักอาจแสดงเป็นหมายเลขประเภท</p><p>หากความครบถ้วนเป็นเรื่องสำคัญ ให้เก็บข้อมูลสำรองต้นฉบับไว้ด้วย แอปอ่านเฉพาะฟิลด์ที่กำหนด ไม่ได้เก็บรักษาทุกตารางหรือเมทาดาทาทุกส่วนในฐานข้อมูลของ LINE</p>
+</section>
+<section id="storage" aria-labelledby="storage-title">
+<h2 id="storage-title">รูปแบบและตำแหน่งการจัดเก็บ</h2>
+<p>ประวัติที่นำเข้าจะถูกบันทึกโดยอัตโนมัติที่ <code>~/Library/Application Support/ChatArchive/chatarchive.sqlite</code> และอาจมีไฟล์ประกอบ <code>-wal</code> และ <code>-shm</code> โฟลเดอร์เดียวกันยังเก็บแคชสติกเกอร์ (<code>StickerCache/</code>) การตั้งค่าระบบอัตโนมัติ (<code>automation.json</code>) บันทึกการซิงค์ (<code>sync.log</code>) และสถานะใบอนุญาตที่ตัวช่วยเบื้องหลังใช้ (<code>license-state.json</code>) ให้สำรองทั้งโฟลเดอร์พร้อมกัน</p><p>ไฟล์ที่ส่งออกและ Markdown รายวันจะถูกบันทึกในตำแหน่งที่คุณเลือก ฐานข้อมูลในเครื่องและไฟล์ที่ส่งออกไม่มีการเข้ารหัสหรือรหัสผ่านเฉพาะของ ChatArchive ให้ป้องกันด้วยบัญชีผู้ใช้ Mac การเข้ารหัสดิสก์ เช่น FileVault และตำแหน่งสำรองข้อมูลที่เหมาะสม</p><p>ฐานข้อมูลของแอปเป็นคลังสำหรับอ่าน ไม่ใช่แพ็กเกจที่กู้คืนกลับไปยัง LINE ได้</p>
+</section>
+<section id="text-export" aria-labelledby="text-export-title">
+<h2 id="text-export-title">การส่งออกเป็นข้อความ</h2>
+<h3>บทสนทนาเดียว</h3><p>เลือกแชตแล้วเลือก <strong>บันทึกเป็นข้อความ</strong> เหนือข้อความ จากนั้นเลือกชื่อและปลายทาง ไม่ต้องใช้ใบอนุญาต ข้อความทั้งหมดที่นำเข้าในแชตนั้นจะถูกเขียน รวมถึงหน้าที่เก่ากว่าซึ่งยังไม่ได้โหลดบนหน้าจอ</p><h3>ทุกบทสนทนา</h3><p>เลือก <strong>ส่งออกทั้งหมด</strong> ในแถบด้านข้างทางซ้ายเพื่อบันทึก <code>chatarchive-export.tar.gz</code> ซึ่งมีไฟล์ข้อความของแต่ละแชต ต้องใช้เวอร์ชันแบบชำระเงิน</p><p>ไฟล์ข้อความประกอบด้วยวันที่ เวลา ชื่อผู้ส่ง และเนื้อหาข้อความ ไม่รวมไฟล์แนบ รูปสติกเกอร์ และรีแอคชัน เนื่องจากชื่อแชตถูกใช้เป็นชื่อไฟล์ แชตที่มีชื่อเดียวกันอาจชนกัน</p>
+</section>
+<section id="extended-export" aria-labelledby="extended-export-title">
+<h2 id="extended-export-title">การส่งออก HTML และ Markdown (ZIP)</h2>
+<p>ใช้ <strong>ส่งออกแชท</strong> บนแถบเครื่องมือเพื่อเลือกรูปแบบและขอบเขต</p><div class="table-wrap" role="region" aria-labelledby="export-formats" tabindex="0"><table><caption id="export-formats">รูปแบบการส่งออก</caption><thead><tr><th scope="col">ตัวเลือก</th><th scope="col">ใบอนุญาต</th><th scope="col">ผลลัพธ์</th></tr></thead><tbody><tr><th scope="row">แชทที่เลือก → HTML</th><td>ไม่ต้องใช้</td><td>ไฟล์ HTML ไฟล์เดียวสำหรับอ่านในเบราว์เซอร์</td></tr><tr><th scope="row">แชททั้งหมด → HTML</th><td>เวอร์ชันแบบชำระเงิน</td><td>ไฟล์ HTML ไฟล์เดียวพร้อมรายการแชต</td></tr><tr><th scope="row">Markdown (ZIP)</th><td>เวอร์ชันแบบชำระเงิน</td><td>Markdown ของทุกแชตพร้อมสติกเกอร์ที่แคชไว้</td></tr></tbody></table></div><p>HTML ตั้งค่าเริ่มต้นเป็น แชททั้งหมด หากต้องการส่งออกแชตเดียว ให้เลือก <strong>แชทที่เลือก</strong> อย่างชัดเจน เฉพาะรูปสติกเกอร์ที่อยู่ในแคชแล้วเท่านั้นที่จะถูกฝังใน HTML การดูบทสนทนาต้องเปิดใช้ JavaScript</p><p><strong>ข้อควรระวังเรื่อง HTML:</strong> ส่วนของ HTML ที่ผิดปกติในข้อความอาจส่งผลต่อการแสดงผลหรือการทำงานของหน้าที่ส่งออก อย่าแชร์หรือเผยแพร่ไฟล์ HTML ที่มีแชตกับคนที่คุณไม่ไว้ใจโดยไม่ระวัง และควรเก็บสำเนาแบบข้อความหรือ Markdown ไว้สำหรับการเก็บถาวรด้วย</p><p>ไฟล์ ZIP ของ Markdown มีโฟลเดอร์ <code>attachments/stickers/</code> และลิงก์รูปภาพแบบ Obsidian ทั้งสองรูปแบบไม่ใช่ไฟล์สำหรับนำเข้ากลับไปยัง LINE ควรสำรองฐานข้อมูลไว้ด้วย</p>
+</section>
+<section id="license" aria-labelledby="license-title">
+<h2 id="license-title">การซื้อและการเปิดใช้งานใบอนุญาต</h2>
+<div class="table-wrap" role="region" aria-labelledby="license-tiers" tabindex="0"><table><caption id="license-tiers">ฟรีและแบบชำระเงิน</caption><thead><tr><th scope="col">ระดับ</th><th scope="col">ฟีเจอร์</th></tr></thead><tbody><tr><th scope="row">ฟรี</th><td>นำเข้าจากข้อมูลสำรอง iCloud (รวมถึงการเพิ่มข้อความใหม่), อ่าน, ค้นหาข้อความทั้งหมด, บันทึกแชตเดียวเป็นข้อความหรือ HTML</td></tr><tr><th scope="row">เวอร์ชันแบบชำระเงิน</th><td>การเชื่อมต่อ AI (MCP), นำเข้าอัตโนมัติรายวัน, Markdown รายวัน, ส่งออกทุกแชต (ข้อความและ HTML), ส่งออก Markdown (ZIP)</td></tr></tbody></table></div>
+<ol><li>ซื้อได้ที่ <a href="https://hakaru.gumroad.com/l/chatarchive">หน้าสินค้าบน Gumroad</a></li><li>เปิด <strong>เปิดใช้งานใบอนุญาต</strong> ใน ChatArchive แล้วป้อนคีย์ใบอนุญาตที่ได้รับ</li><li>ดำเนินการเปิดใช้งานออนไลน์และตรวจสอบผลลัพธ์ เมื่อเปิดใช้งานแล้ว ตัวช่วยเบื้องหลังสำหรับการนำเข้ารายวันและการเชื่อมต่อ AI จะเห็นใบอนุญาตด้วย (ต้องเปิด ChatArchive หนึ่งครั้งเพื่อให้มีผล)</li></ol>
+<p>การเปิดใช้งานและการตรวจสอบใช้บริการใบอนุญาต Lemon Squeezy หากไม่ได้รับคีย์หรือคีย์ถูกปฏิเสธ โปรดติดต่อฝ่ายสนับสนุนพร้อมหมายเลขคำสั่งซื้อ ไม่ต้องซื้อใหม่เพื่อแก้ปัญหา <strong>จัดการใบอนุญาต</strong> ใช้ยกเลิกการเปิดใช้งานในเครื่องนี้ได้ ซึ่งจะไม่ลบแชตหรือคืนเงิน</p>
+</section>
+<section id="privacy" aria-labelledby="privacy-title">
+<h2 id="privacy-title">การจัดเก็บในเครื่องและการเชื่อมต่อเครือข่าย</h2>
+<p><strong>ประวัติแชตของคุณถูกจัดเก็บไว้บน Mac และ ChatArchive ไม่อัปโหลดไปที่ใดเลย</strong> แต่ไม่ได้หมายความว่าแอปจะไม่สื่อสารผ่านเครือข่ายเลย</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">กรณีที่มีการเชื่อมต่อเครือข่าย</caption><thead><tr><th scope="col">การทำงาน</th><th scope="col">ลักษณะการทำงาน</th></tr></thead><tbody><tr><th scope="row">การอ่านและการค้นหา</th><td>บทสนทนาที่จัดเก็บไว้ถูกประมวลผลบน Mac ของคุณ ไม่มีปลายทางที่แชตจะถูกอัปโหลดไป</td></tr><tr><th scope="row">การนำเข้าจาก iCloud และการนำเข้าอัตโนมัติรายวัน</th><td>macOS ดาวน์โหลดข้อมูลสำรอง LINE จาก iCloud การทำงานของ Apple ID และ iCloud อยู่ภายใต้บริการของ Apple</td></tr><tr><th scope="row">รูปสติกเกอร์</th><td>คำขอไปยัง CDN สติกเกอร์ของ LINE มี ID ของสติกเกอร์ เซิร์ฟเวอร์ยังได้รับข้อมูลการเชื่อมต่อทั่วไป เช่น ที่อยู่ IP ของคุณ</td></tr><tr><th scope="row">บริการใบอนุญาต</th><td>การเปิดใช้งานจะส่งคีย์และชื่อคอมพิวเตอร์ของ Mac ไปยัง Lemon Squeezy การตรวจสอบและการยกเลิกการเปิดใช้งานจะส่งคีย์และ ID อินสแตนซ์การเปิดใช้งาน ตัวช่วยเบื้องหลังสำหรับการนำเข้ารายวันและการเชื่อมต่อ AI ไม่เชื่อมต่อเครือข่ายใดๆ เพียงอ่านไฟล์สถานะใบอนุญาตบน Mac เท่านั้น</td></tr><tr><th scope="row">การเชื่อมต่อ AI (MCP)</th><td>เซิร์ฟเวอร์ MCP ทำงานบน Mac ของคุณ และตอบเฉพาะแอป AI ที่คุณตั้งค่าไว้ เมื่อคุณถาม AI นั้น เนื้อหาแชตที่ AI อ่านจะถูกส่งไปยังผู้ให้บริการ AI (Anthropic, OpenAI ฯลฯ) ภายใต้ข้อกำหนดของผู้ให้บริการนั้น ตัว ChatArchive เองไม่ได้ส่งข้อมูลใดๆ ไปให้ แชตที่ตั้งเป็น ไม่ส่งให้ AI จะไม่ถูกส่งให้ AI เลย</td></tr><tr><th scope="row">ลิงก์และไฟล์ที่บันทึก</th><td>การเปิดเว็บไซต์ การซื้อ หรือการบันทึกลงโฟลเดอร์ที่ซิงค์กับคลาวด์ อาจใช้บริการภายนอก</td></tr></tbody></table></div><p>เครื่องที่เปิดใช้งานแล้วอาจตรวจสอบใบอนุญาตเมื่อเปิดแอป หากผ่านไป <strong>7</strong> วันนับจากการเปิดใช้งานหรือการตรวจสอบที่สำเร็จครั้งล่าสุด หากเชื่อมต่อไม่สำเร็จ จะคงสถานะการเปิดใช้งานเดิมไว้ แต่หากได้รับการตอบกลับว่าใบอนุญาตไม่ถูกต้อง ฟีเจอร์แบบชำระเงินอาจถูกปิดใช้งาน</p><p>ข้อมูลรับรองใบอนุญาตถูกเก็บไว้ใน Keychain ของ macOS ข้อความที่นำเข้าแล้วอ่านได้แบบออฟไลน์ แต่การดาวน์โหลดจาก iCloud การเปิดใช้งาน และสติกเกอร์ที่ยังไม่ได้แคชต้องเชื่อมต่ออินเทอร์เน็ต</p>
+</section>
+<section id="backup-delete" aria-labelledby="backup-delete-title">
+<h2 id="backup-delete-title">การสำรองและการลบข้อมูล</h2>
+<h3>ก่อนย้าย Mac หรือดำเนินการสำคัญ</h3><ol><li>ปิด ChatArchive ให้สนิท หากใช้การนำเข้าอัตโนมัติรายวัน ให้ตรวจสอบว่าไม่ได้กำลังทำงานอยู่</li><li>ใน Finder ใช้ ไป → ไปยังโฟลเดอร์ แล้วป้อน <code>~/Library/Application Support/ChatArchive/</code></li><li>คัดลอกทั้งโฟลเดอร์ไปยังตำแหน่งที่ปลอดภัยพร้อมระบุวันที่ รวมถึงไฟล์ประกอบของฐานข้อมูลและแคชสติกเกอร์</li><li>เก็บไฟล์ส่งออกที่สำคัญและข้อมูลสำรองต้นฉบับแยกไว้ด้วย</li></ol><p>บน Mac เครื่องอื่น คุณอาจต้องเปิดใช้งานใบอนุญาตและตั้งค่าแอป AI ใหม่ด้วย</p><h3>การลบประวัติในเครื่อง</h3><p>ไม่มีคำสั่งลบทีละแชต หลังจากสำรองข้อมูลที่ต้องการแล้ว ให้ปิดการนำเข้าอัตโนมัติรายวันในการตั้งค่า ปิด ChatArchive แล้วย้ายโฟลเดอร์ ChatArchive ใน Application Support ไปที่ถังขยะใน Finder คลังว่างจะถูกสร้างขึ้นเมื่อเปิดแอปครั้งถัดไป ลบไฟล์ส่งออก Markdown รายวัน และสำเนาสำรองแยกต่างหากหากจำเป็น และนำ chatarchive ออกจากแอป AI ที่คุณลงทะเบียนไว้</p><p>การลบเฉพาะแอปอาจทิ้งไฟล์ไว้ใน Application Support และใบอนุญาตไว้ใน Keychain การลบไฟล์ของ ChatArchive ไม่ได้ลบแชต LINE ต้นฉบับหรือข้อมูลสำรองใน iCloud ของคุณ</p>
+</section>
+<section id="troubleshooting" aria-labelledby="troubleshooting-title">
+<h2 id="troubleshooting-title">การแก้ปัญหาและการติดต่อฝ่ายสนับสนุน</h2>
+<div class="table-wrap" role="region" aria-labelledby="troubleshooting-table" tabindex="0"><table><caption id="troubleshooting-table">อาการและสิ่งที่ควรตรวจสอบ</caption><thead><tr><th scope="col">อาการ</th><th scope="col">สิ่งที่ควรตรวจสอบ</th></tr></thead><tbody><tr><th scope="row">ไม่พบข้อมูลสำรองใน iCloud</th><td>ตรวจสอบว่า สำรองข้อมูลตอนนี้ ใน LINE บน iPhone เสร็จสมบูรณ์ เปิด LINE ไว้ใน iCloud Drive ของ iPhone และ Mac ลงชื่อเข้าใช้ Apple ID เดียวกันพร้อมเปิด iCloud Drive ข้อมูลสำรองทั้งเครื่องอย่างเดียวไม่เพียงพอ</td></tr><tr><th scope="row">ดาวน์โหลดหรือแตกไฟล์ไม่สำเร็จ</th><td>ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตและพื้นที่ว่าง รอสักครู่ แล้วนำเข้าอีกครั้ง</td></tr><tr><th scope="row">มีข้อความ "เลือกโฟลเดอร์สำรองข้อมูลที่จะใช้" ปรากฏขึ้น</th><td>มีโฟลเดอร์ <code>Data-*</code> อื่นปรากฏขึ้นใน iCloud ให้เลือกข้อมูลสำรองของบัญชีคุณเอง การนำเข้าอัตโนมัติจะหยุดชั่วคราวจนกว่าคุณจะเลือก</td></tr><tr><th scope="row">การนำเข้าอัตโนมัติรายวันไม่ทำงาน</th><td>ตรวจสอบว่าเปิดไว้ใน ระบบอัตโนมัติและ AI อนุญาตใน รายการเข้าสู่ระบบ และเปิดใช้งานใบอนุญาตแล้ว ตรวจดูผลของ การซิงค์ล่าสุด และเวลาสำรองข้อมูลบน iPhone ด้วย การทำงานอาจเริ่มช้ากว่าเวลาที่ตั้งไว้ได้ถึงประมาณหนึ่งชั่วโมง</td></tr><tr><th scope="row">ไม่เห็น chatarchive ในแอป AI</th><td>ดู<a href="#ai-mcp">การแก้ปัญหาในหัวข้อวิธีตั้งค่าการเชื่อมต่อผู้ช่วย AI</a></td></tr><tr><th scope="row">ข้อความเก่าดูเหมือนหายไป</th><td>ใช้ โหลดข้อความเก่า และตรวจสอบว่าข้อมูลสำรองครอบคลุมช่วงเวลาใด การนำเข้าอีกครั้งไม่สามารถกู้คืนประวัติที่ไม่มีในข้อมูลสำรองได้</td></tr><tr><th scope="row">ค้นหาแล้วไม่พบอะไร</th><td>กด Return และลองใช้คำอื่น โปรดจำไว้ว่ามีขีดจำกัด 100 ผลลัพธ์ และการค้นหาจับคู่ทั้งคำและคำนำหน้า</td></tr><tr><th scope="row">การส่งออกยังถูกล็อก</th><td>ตรวจสอบการเปิดใช้งานใบอนุญาต สำหรับการส่งออก HTML แบบฟรี ให้เลือก แชทที่เลือก อย่างชัดเจน</td></tr></tbody></table></div><p>ส่งอีเมลมาที่ <a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a> พร้อมระบุเวอร์ชันของ ChatArchive เวอร์ชันของ macOS แอป AI ที่ใช้ ข้อความแสดงข้อผิดพลาดแบบเต็ม และขั้นตอนสั้นๆ ในการทำให้เกิดปัญหาซ้ำ</p><p>อย่าส่งฐานข้อมูลแชต ไฟล์ ZIP ข้อมูลสำรอง คีย์ใบอนุญาต หรือภาพหน้าจอที่เป็นข้อมูลส่วนตัว หากจำเป็นต้องมีตัวอย่าง ให้ลบชื่อ เนื้อหาข้อความ พาธที่มีข้อมูลส่วนบุคคล และข้อมูลรับรองออกก่อน</p>
+</section>
+<section id="mac-import" aria-labelledby="mac-import-title">
+<h2 id="mac-import-title">สำหรับผู้ใช้ 1.0 (การนำเข้าจาก LINE for Mac)</h2>
+<p>ตัวเลือกนำเข้าจาก LINE for Mac ในเวอร์ชัน 1.0 ได้กลายเป็นฟีเจอร์นักพัฒนาที่ซ่อนอยู่ตั้งแต่ 2.0 เป็นต้นไป และไม่ปรากฏในหน้าจอปกติอีกต่อไป โปรดใช้<a href="#icloud-import">การนำเข้าจากข้อมูลสำรอง iCloud ของ LINE บน iPhone</a>แทน</p>
+<p class="manual-legal">LINE เป็นเครื่องหมายการค้าหรือเครื่องหมายการค้าจดทะเบียนของ LY Corporation ChatArchive เป็นแอปอิสระและไม่มีส่วนเกี่ยวข้องกับ LY Corporation Claude เป็นเครื่องหมายการค้าของ Anthropic ส่วน ChatGPT และ Codex เป็นเครื่องหมายการค้าของ OpenAI</p>
+</section>
+<footer class="manual-footer"><nav><a href="/ChatArchive-support/th/">ฝ่ายสนับสนุน</a><a href="/ChatArchive-support/th/privacy">ความเป็นส่วนตัว</a><a href="mailto:hakaruapps-contact@hakaru.net">ติดต่อฝ่ายสนับสนุน</a><a href="#top">กลับไปด้านบน</a></nav><p>© 2026 hakaru</p></footer>
+</main>
+</div>
+<script src="/scripts/sidebar-script.js"></script>
+</body>
+</html>

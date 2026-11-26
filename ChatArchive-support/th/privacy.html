@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>นโยบายความเป็นส่วนตัว - ChatArchive</title>
-    <meta name="description" content="นโยบายความเป็นส่วนตัวของ ChatArchive ไม่เก็บรวบรวมข้อมูลใด ๆ ประมวลผลบนอุปกรณ์ทั้งหมด">
+    <meta name="description" content="นโยบายความเป็นส่วนตัวของ ChatArchive: ประวัติแชตอยู่บน Mac ของคุณ การใช้เครือข่ายจำกัดเฉพาะรูปสติกเกอร์และการเปิดใช้งานใบอนุญาต พร้อมอธิบายสิ่งที่เกิดขึ้นเมื่อคุณใช้การเชื่อมต่อ AI (MCP)">
     <meta property="og:type" content="website">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -382,6 +382,9 @@ body {
 
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/th/privacy">
+<style data-manual-tables>.content{min-width:0;overflow-wrap:anywhere}.content .table-wrap{overflow-x:auto;margin:24px 0}.content table{border-collapse:collapse;min-width:560px;width:100%}.content th,.content td{padding:12px;border:1px solid #49516c;text-align:left;vertical-align:top}.content caption{padding:12px;font-weight:bold;text-align:left}.content .table-wrap:focus-visible{outline:3px solid #e94560}</style>
+<style data-manual-layout>.content-pane{min-width:0}.container{min-width:0;overflow-wrap:anywhere}.hero>div{min-width:0}@media(max-width:480px){header.hero{display:block}header.hero img{margin-bottom:14px}}</style>
+<style data-manual-content>.content h2{font-size:1.4em;margin:36px 0 16px;padding-bottom:8px;border-bottom:1px solid #49516c}.content h3{margin:24px 0 12px}.content p{margin:0 0 16px}.content ul,.content ol{padding-left:24px;margin:0 0 16px}.content li{margin:8px 0}.content a{color:#ff8a9e}</style>
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -592,6 +595,7 @@ body {
     </button>
     <div class="sidebar-app-links show">
       <a href="/ChatArchive-support/th/">Support</a>
+      <a href="/ChatArchive-support/manual/th/">คู่มือ</a>
       <a href="/ChatArchive-support/th/blog/">Blog</a>
       <a href="/ChatArchive-support/th/privacy" class="active">Privacy</a>
       <a href="/ChatArchive-support/th/terms">Terms</a>
@@ -943,54 +947,8 @@ body {
         </div>
         
         <div class="content">
-            <h2>นโยบายความเป็นส่วนตัว</h2>
-            <p class="last-updated">อัปเดตล่าสุด: กุมภาพันธ์ 2025</p>
-
-            <p>ChatArchive (ต่อไปนี้เรียกว่า "แอป") ได้รับการออกแบบโดยให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้เป็นอันดับแรก นโยบายความเป็นส่วนตัวนี้อธิบายวิธีจัดการข้อมูลภายในแอป</p>
-
-            <h2>1. การเก็บรวบรวมข้อมูล</h2>
-            <p>แอปนี้ไม่เก็บรวบรวมข้อมูลส่วนบุคคลหรือข้อมูลแชทใด ๆ</p>
-            <ul>
-                <li>ไม่เก็บรวบรวมข้อมูลวิเคราะห์</li>
-                <li>ไม่ส่งรายงานข้อขัดข้องโดยอัตโนมัติ</li>
-                <li>ไม่เก็บตัวระบุโฆษณา</li>
-                <li>ไม่ติดตามพฤติกรรมผู้ใช้</li>
-            </ul>
-
-            <h2>2. การสื่อสารผ่านเครือข่าย</h2>
-            <p>แอปนี้ไม่มีการสื่อสารผ่านเครือข่ายใด ๆ การประมวลผลข้อมูลทั้งหมดทำบนอุปกรณ์ของคุณ ทุกฟีเจอร์สามารถใช้งานได้แม้ไม่มีการเชื่อมต่ออินเทอร์เน็ต</p>
-
-            <h2>3. การประมวลผลข้อมูล</h2>
-            <p>แอปนี้อาจเข้าถึงข้อมูลต่อไปนี้ ข้อมูลทั้งหมดจะถูกประมวลผลบนอุปกรณ์ของคุณเท่านั้นและไม่เคยถูกส่งออกภายนอก</p>
-            <ul>
-                <li><strong>ไฟล์ฐานข้อมูลแชท</strong>: เข้าถึงฐานข้อมูลท้องถิ่นของแอปข้อความบน macOS แบบอ่านอย่างเดียว</li>
-                <li><strong>ไฟล์สื่อ</strong>: เข้าถึงรูปภาพ สติกเกอร์ ฯลฯ ที่แคชไว้ในเครื่อง</li>
-                <li><strong>ไฟล์ .chatarchive</strong>: ประมวลผลไฟล์เก็บถาวรที่ผู้ใช้ส่งออกและนำเข้า</li>
-            </ul>
-
-            <h2>4. การจัดการคีย์เข้ารหัส</h2>
-            <p>คีย์เข้ารหัสที่ใช้ถอดรหัสฐานข้อมูลแชทได้รับการจัดการอย่างปลอดภัยดังนี้:</p>
-            <ul>
-                <li>คีย์เข้ารหัสใช้เฉพาะในหน่วยความจำระหว่างการประมวลผล</li>
-                <li>ไม่เคยบันทึกลงดิสก์หรือที่จัดเก็บถาวรอื่นใด</li>
-                <li>จะถูกปลดปล่อยจากหน่วยความจำเมื่อปิดแอป</li>
-            </ul>
-
-            <h2>5. การจัดเก็บข้อมูล</h2>
-            <p>ข้อมูลแชทที่แอปประมวลผลจะถูกเก็บไว้บนพื้นที่จัดเก็บในเครื่องของอุปกรณ์คุณเท่านั้น ไม่มีการซิงค์อัตโนมัติไปยัง iCloud หรือบริการคลาวด์อื่นใด</p>
-
-            <h2>6. การแบ่งปันกับบุคคลที่สาม</h2>
-            <p>เราไม่ให้ แบ่งปัน หรือขายข้อมูลผู้ใช้แก่บุคคลที่สามใด ๆ</p>
-
-            <h2>7. ความเป็นส่วนตัวของเด็ก</h2>
-            <p>แอปนี้ไม่จงใจเก็บรวบรวมข้อมูลจากเด็กอายุต่ำกว่า 13 ปี</p>
-
-            <h2>8. การเปลี่ยนแปลงนโยบายความเป็นส่วนตัว</h2>
-            <p>นโยบายความเป็นส่วนตัวนี้อาจได้รับการอัปเดตตามความจำเป็น เมื่อมีการเปลี่ยนแปลง เวอร์ชันล่าสุดจะถูกเผยแพร่บนหน้านี้</p>
-
-            <h2>9. ติดต่อเรา</h2>
-            <p>หากมีคำถามเกี่ยวกับความเป็นส่วนตัว โปรดติดต่อเราผ่าน<a href="https://forms.gle/PLACEHOLDER" target="_blank" rel="noopener">แบบฟอร์มติดต่อ</a></p>
-        </div>
+<h2>ความเป็นส่วนตัว</h2><p>อัปเดตล่าสุด: 26 พฤศจิกายน 2026 · ครอบคลุม ChatArchive 2.1.0</p><p><strong>ChatArchive จัดเก็บประวัติแชตของคุณไว้บน Mac เท่านั้น นักพัฒนาไม่เก็บรวบรวมบทสนทนา รายชื่อติดต่อ หรือข้อมูลการใช้งานของคุณ และแอปไม่มีการเชื่อมต่อเพื่อการวิเคราะห์หรือโฆษณา</strong> แต่ไม่ได้หมายความว่าแอปจะไม่สื่อสารผ่านเครือข่ายเลย การเชื่อมต่อเครือข่ายเกิดขึ้นในกรณีต่อไปนี้</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">กรณีที่มีการเชื่อมต่อเครือข่าย</caption><thead><tr><th scope="col">การทำงาน</th><th scope="col">ลักษณะการทำงาน</th></tr></thead><tbody><tr><th scope="row">การอ่านและการค้นหา</th><td>บทสนทนาที่จัดเก็บไว้ถูกประมวลผลบน Mac ของคุณ ไม่มีปลายทางที่แชตจะถูกอัปโหลดไป</td></tr><tr><th scope="row">การนำเข้าจาก iCloud และการนำเข้าอัตโนมัติรายวัน</th><td>macOS ดาวน์โหลดข้อมูลสำรอง LINE จาก iCloud การทำงานของ Apple ID และ iCloud อยู่ภายใต้บริการของ Apple</td></tr><tr><th scope="row">รูปสติกเกอร์</th><td>คำขอไปยัง CDN สติกเกอร์ของ LINE มี ID ของสติกเกอร์ เซิร์ฟเวอร์ยังได้รับข้อมูลการเชื่อมต่อทั่วไป เช่น ที่อยู่ IP ของคุณ</td></tr><tr><th scope="row">บริการใบอนุญาต</th><td>การเปิดใช้งานจะส่งคีย์และชื่อคอมพิวเตอร์ของ Mac ไปยัง Lemon Squeezy การตรวจสอบและการยกเลิกการเปิดใช้งานจะส่งคีย์และ ID อินสแตนซ์การเปิดใช้งาน ตัวช่วยเบื้องหลังสำหรับการนำเข้ารายวันและการเชื่อมต่อ AI ไม่เชื่อมต่อเครือข่ายใดๆ เพียงอ่านไฟล์สถานะใบอนุญาตบน Mac เท่านั้น</td></tr><tr><th scope="row">การเชื่อมต่อ AI (MCP)</th><td>เซิร์ฟเวอร์ MCP ทำงานบน Mac ของคุณ และตอบเฉพาะแอป AI ที่คุณตั้งค่าไว้ (Claude Desktop, Claude Code, Codex เป็นต้น) โดยไม่เชื่อมต่อเครือข่าย</td></tr><tr><th scope="row">ลิงก์และไฟล์ที่บันทึก</th><td>การเปิดเว็บไซต์ การซื้อ หรือการบันทึกลงโฟลเดอร์ที่ซิงค์กับคลาวด์ อาจใช้บริการภายนอก</td></tr></tbody></table></div><h2>เมื่อคุณถามผู้ช่วย AI</h2><p>หากคุณตั้งค่าการเชื่อมต่อ AI และถามแอป AI ของคุณ เนื้อหาแชตที่ AI อ่านจากเซิร์ฟเวอร์ MCP จะถูกส่งผ่านแอป AI นั้นไปยังผู้ให้บริการ (Anthropic, OpenAI เป็นต้น) และได้รับการจัดการภายใต้ข้อกำหนดและนโยบายความเป็นส่วนตัวของผู้ให้บริการนั้น ตัว ChatArchive เองไม่ได้ส่งข้อมูลใดๆ ไปยังบริษัทเหล่านั้น คุณเป็นผู้เลือกเองว่าจะเชื่อมต่อแอป AI ใด</p><ul><li>เซิร์ฟเวอร์ MCP เป็นแบบอ่านอย่างเดียว และไม่แก้ไขประวัติแชตของคุณ</li><li>แชตที่ตั้งเป็น ไม่ส่งให้ AI จะถูกถือว่าไม่มีอยู่สำหรับเครื่องมือ MCP ทุกตัว (รวมถึงการค้นหา) และจะไม่ถูกเขียนลง Markdown รายวัน บัญชีทางการจะถูกตั้งเป็น ไม่ส่งให้ AI ไว้ตั้งแต่แรก</li><li>หากคุณไม่ได้ลงทะเบียน ChatArchive ในแอป AI ใดเลย ประวัติแชตของคุณจะไม่ไปถึง AI</li></ul><p>เครื่องที่เปิดใช้งานแล้วอาจตรวจสอบใบอนุญาตเมื่อเปิดแอป หากผ่านไป <strong>7</strong> วันนับจากการเปิดใช้งานหรือการตรวจสอบที่สำเร็จครั้งล่าสุด หากเชื่อมต่อไม่สำเร็จ จะคงสถานะการเปิดใช้งานเดิมไว้ แต่หากได้รับการตอบกลับว่าใบอนุญาตไม่ถูกต้อง ฟีเจอร์แบบชำระเงินอาจถูกปิดใช้งาน ข้อมูลรับรองใบอนุญาตถูกเก็บไว้ใน Keychain ของ macOS</p><h2>รูปแบบและตำแหน่งการจัดเก็บ</h2><p>ประวัติที่นำเข้าจะถูกบันทึกโดยอัตโนมัติที่ <code>~/Library/Application Support/ChatArchive/chatarchive.sqlite</code> และอาจมีไฟล์ประกอบ <code>-wal</code> และ <code>-shm</code> โฟลเดอร์เดียวกันยังเก็บแคชสติกเกอร์ (<code>StickerCache/</code>) การตั้งค่าระบบอัตโนมัติ (<code>automation.json</code>) บันทึกการซิงค์ (<code>sync.log</code>) และสถานะใบอนุญาตที่ตัวช่วยเบื้องหลังใช้ (<code>license-state.json</code>)</p><p>ไฟล์ที่ส่งออกและ Markdown รายวันจะถูกบันทึกในตำแหน่งที่คุณเลือก ไฟล์เหล่านี้เป็นสำเนาอิสระและจะคงอยู่จนกว่าคุณจะลบ ไฟล์ที่บันทึกลงโฟลเดอร์ที่ซิงค์กับคลาวด์อาจถูกอัปโหลดโดยบริการนั้น</p><p>ฐานข้อมูลในเครื่องและไฟล์ที่ส่งออกไม่มีการเข้ารหัสหรือรหัสผ่านเฉพาะของ ChatArchive ให้ป้องกันด้วยบัญชีผู้ใช้ Mac การเข้ารหัสดิสก์ เช่น FileVault และตำแหน่งสำรองข้อมูลที่เหมาะสม</p><h2>การสำรองและการลบข้อมูล</h2><h3>ก่อนย้าย Mac หรือดำเนินการสำคัญ</h3><ol><li>ปิด ChatArchive ให้สนิท</li><li>ใน Finder ใช้ ไป → ไปยังโฟลเดอร์ แล้วป้อน <code>~/Library/Application Support/ChatArchive/</code></li><li>คัดลอกทั้งโฟลเดอร์ไปยังตำแหน่งที่ปลอดภัยพร้อมระบุวันที่ รวมถึงไฟล์ประกอบของฐานข้อมูลและแคชสติกเกอร์</li></ol><h3>การลบประวัติในเครื่อง</h3><p>ไม่มีคำสั่งลบทีละแชต ให้ปิดการนำเข้าอัตโนมัติรายวันในการตั้งค่า ปิด ChatArchive แล้วย้ายโฟลเดอร์ ChatArchive ใน Application Support ไปที่ถังขยะใน Finder ลบไฟล์ส่งออก Markdown รายวัน และสำเนาสำรองแยกต่างหากหากจำเป็น และนำ chatarchive ออกจากแอป AI ที่คุณลงทะเบียนไว้</p><p>การลบเฉพาะแอปอาจทิ้งไฟล์ไว้ใน Application Support และใบอนุญาตไว้ใน Keychain การลบไฟล์ของ ChatArchive ไม่ได้ลบแชต LINE ต้นฉบับหรือข้อมูลสำรองใน iCloud ของคุณ ถังขยะ การสำรองข้อมูลของระบบ และสำเนาบนคลาวด์ต่างมีระยะเวลาการเก็บรักษาของตัวเอง ขั้นตอนนี้จึงไม่ใช่การลบข้อมูลอย่างปลอดภัยถาวร</p><p><a href="/ChatArchive-support/manual/th/"><strong>อ่านคู่มือ ChatArchive ฉบับเต็ม</strong></a></p><h2>ติดต่อฝ่ายสนับสนุน</h2><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p><p style="font-size:0.85em;opacity:0.8">LINE เป็นเครื่องหมายการค้าหรือเครื่องหมายการค้าจดทะเบียนของ LY Corporation ChatArchive เป็นแอปอิสระและไม่มีส่วนเกี่ยวข้องกับ LY Corporation</p>
+</div>
 
         <footer>
             <p>&copy; 2025 ChatArchive. All rights reserved.</p>

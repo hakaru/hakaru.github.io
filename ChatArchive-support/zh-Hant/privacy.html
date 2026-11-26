@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>隱私權政策 - ChatArchive</title>
-    <meta name="description" content="本機儲存與網路活動">
+    <meta name="description" content="ChatArchive 隱私權政策：聊天記錄只保存在你的 Mac 上，網路連線僅限貼圖圖片與授權啟用。同時說明使用 AI 連動（MCP）時的資料處理方式。">
     <meta property="og:type" content="website">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -606,10 +606,10 @@ body {
       <span class="arrow">&#9654;</span>
     </button>
     <div class="sidebar-app-links show">
-      <a href="/ChatArchive-support/zh-Hant/">支援（英文）</a>
+      <a href="/ChatArchive-support/zh-Hant/">支援</a>
       <a href="/ChatArchive-support/manual/zh-Hant/">手冊</a>
       <a href="/ChatArchive-support/zh-Hant/blog/">部落格</a>
-      <a href="/ChatArchive-support/zh-Hant/privacy">隱私權（英文）</a>
+      <a href="/ChatArchive-support/zh-Hant/privacy">隱私權</a>
       <a href="/ChatArchive-support/zh-Hant/terms">條款</a>
     </div>
   </div>
@@ -959,10 +959,8 @@ body {
         </div>
         
         <div class="content">
-<h2>隱私權（英文）</h2><p>2026 年 11 月 15 日確認 · 已驗證發行版 1.0.0 (1) · 2.0 介面功能另行標示</p><p><strong>在本機處理聊天，不表示 App 完全不會通訊。</strong>檢視的實作有以下行為。</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">可能發生通訊的情況</caption><thead><tr><th scope="col">操作</th><th scope="col">行為</th></tr></thead><tbody><tr><th scope="row">閱讀與搜尋聊天</th><td>已儲存對話在 Mac 上處理；檢視的路徑中未發現上傳聊天的端點。</td></tr><tr><th scope="row">iCloud 匯入</th><td>macOS 可能從 iCloud 下載 LINE 備份。Apple 帳號與 iCloud 活動由 Apple 服務處理。</td></tr><tr><th scope="row">授權服務</th><td>啟用時將金鑰與 Mac 電腦名稱傳給 Lemon Squeezy；驗證及停用時傳送金鑰與啟用執行個體識別碼。</td></tr><tr><th scope="row">2.0 貼圖載入</th><td>對 LINE CDN 的請求會識別貼圖；伺服器也會收到 IP 位址等一般連線資訊。</td></tr><tr><th scope="row">連結與儲存檔案</th><td>開啟網站、購買 App 或存入同步資料夾可能涉及其他服務。</td></tr></tbody></table></div><p>已啟用的安裝在啟用或上次驗證成功後經過 <strong>7</strong> 天，可能於啟動時再次驗證。檢視的實作在網路失敗時保留先前狀態，但無效授權回應可能停用付費匯出。這不代表永久離線啟用的承諾。</p><p>授權憑證保存在 macOS 鑰匙圈，對話資料庫則是另一個本機檔案。已匯入文字不必再次取得來源即可閱讀，但首次 iCloud 下載、啟用，以及未快取的 2.0 貼圖可能需要連線。</p><h2>封存資料的儲存位置</h2><p>匯入紀錄會自動儲存在 <code>~/Library/Application Support/ChatArchive/chatarchive.sqlite</code>。一般匯入不會要求選擇資料庫位置。資料庫可能有 <code>-wal</code> 和 <code>-shm</code> 伴隨檔案，備份時請一起保留整個資料夾。</p><p>2.0 將下載的貼圖 PNG 儲存在 <code>~/Library/Application Support/ChatArchive/StickerCache/</code>。匯出檔儲存於對話框中選定的位置，是獨立副本，不會隨再次匯入而更新。</p><p>本機資料庫與閱讀用匯出檔沒有 ChatArchive 專屬加密或 App 密碼。請使用 Mac 帳號、裝置加密及合適的備份位置保護它們。存入雲端同步資料夾的檔案可能由該服務上傳。</p><p>App 資料庫是工作用資料庫，不是相容 LINE 的還原套件。舊資料提到 <code>.chatarchive</code> 或 <code>.linearchive</code>，不代表本次檢視的 Mac 介面提供匯入或還原指令。</p><h2>備份與移除資料</h2><h3>再次匯入或移轉 Mac 前</h3><ol><li>完全結束 ChatArchive。</li><li>在 Finder 使用「前往」→「前往檔案夾」，輸入 <code>~/Library/Application Support/ChatArchive/</code>。</li><li>將整個資料夾複製到有日期標記且受保護的備份位置，包含資料庫伴隨檔案與貼圖快取。</li><li>重要閱讀副本與原始備份請另行保管。繼續前確認備份副本確實存在。</li></ol><p>此程序保存本機檔案；檢視的 UI 沒有支援的資料庫還原精靈或資料庫合併功能。移轉或復原時，請保留原始副本不變，並向支援確認版本相容性。另一台 Mac 可能也需要另外啟用授權。</p><h3>移除本機紀錄</h3><p>檢視的介面沒有逐一聊天刪除指令。結束並完成必要備份後，可在 Finder 將 Application Support 內的 ChatArchive 資料夾移到垃圾桶。實際刪除檔案後，本機工作資料庫即被移除；之後啟動會建立新的空資料庫。需要時請另外移除匯出檔與備份副本。</p><p>只刪除 App 不一定會刪除其 Application Support 檔案或鑰匙圈授權。移除 ChatArchive 檔案不會刪除原來的 LINE 對話或 iCloud 備份。垃圾桶、系統備份及雲端副本各有保留機制；這不是安全抹除功能。</p><p><a href="/ChatArchive-support/manual/zh-Hant/"><strong>閱讀完整 ChatArchive 手冊</strong></a></p><h2>聯絡支援</h2><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p>
-
-
-        </div>
+<h2>隱私權</h2><p>最後更新：2026 年 11 月 26 日 · 適用於 ChatArchive 2.1.0</p><p><strong>ChatArchive 只會將聊天記錄儲存在你的 Mac 上。開發者不會收集你的對話、聯絡人或使用資料，App 也不會進行任何分析或廣告相關的連線。</strong>但這並不代表 App 完全不連線。以下情況會產生網路連線。</p><div class="table-wrap" role="region" aria-labelledby="privacy-network" tabindex="0"><table><caption id="privacy-network">產生網路連線的情況</caption><thead><tr><th scope="col">操作</th><th scope="col">行為</th></tr></thead><tbody><tr><th scope="row">閱讀與搜尋</th><td>已儲存的對話在你的 Mac 上處理，沒有任何上傳聊天內容的目的地。</td></tr><tr><th scope="row">iCloud 匯入與每日自動匯入</th><td>macOS 會從 iCloud 下載 LINE 的備份。Apple ID 與 iCloud 的運作由 Apple 的服務負責處理。</td></tr><tr><th scope="row">貼圖圖片</th><td>向 LINE 貼圖 CDN 發出的請求會包含貼圖 ID，伺服器也會收到 IP 位址等一般連線資訊。</td></tr><tr><th scope="row">授權服務</th><td>啟用時，會將授權碼與 Mac 的電腦名稱傳送至 Lemon Squeezy。驗證與停用時，會傳送授權碼與啟用實例 ID。用於每日匯入與 AI 連動的背景輔助程式不會進行任何網路連線，只會讀取 Mac 上的授權狀態檔案。</td></tr><tr><th scope="row">AI 連動（MCP）</th><td>MCP 伺服器在你的 Mac 上執行，只回應你設定的 AI App（Claude Desktop、Claude Code、Codex 等），不會連線到網路。</td></tr><tr><th scope="row">連結與儲存的檔案</th><td>開啟網站、購買，或儲存到雲端同步資料夾時，可能會使用外部服務。</td></tr></tbody></table></div><h2>向 AI 助理提問時</h2><p>若你設定了 AI 連動並向 AI App 提問，AI 從 MCP 伺服器讀取的對話內容，會經由該 AI App 傳送給其提供者（Anthropic、OpenAI 等），並依該提供者的條款與隱私權政策處理。ChatArchive 本身不會傳送任何資料給這些公司。要連接哪些 AI App，由你自己決定。</p><ul><li>MCP 伺服器為唯讀，絕不會修改你的聊天記錄。</li><li>設為「不提供給 AI」的聊天，在所有 MCP 工具（包含搜尋）中都視為不存在，也不會輸出到每日 Markdown。官方帳號預設為不提供給 AI。</li><li>若你沒有在任何 AI App 中註冊 ChatArchive，聊天記錄就絕不會傳到 AI。</li></ul><p>已啟用的安裝，在啟用或上次成功驗證後經過 <strong>7</strong> 天，可能會於啟動時驗證授權。若連線失敗，會沿用先前的啟用狀態；若收到授權無效的回應，付費功能可能會被停用。授權憑證保存在 macOS 的鑰匙圈中。</p><h2>儲存格式與位置</h2><p>匯入的記錄會自動儲存至 <code>~/Library/Application Support/ChatArchive/chatarchive.sqlite</code>，並可能附帶 <code>-wal</code> 與 <code>-shm</code> 檔案。同一個資料夾中也存放貼圖快取（<code>StickerCache/</code>）、自動化設定（<code>automation.json</code>）、同步記錄（<code>sync.log</code>），以及背景輔助程式使用的授權狀態（<code>license-state.json</code>）。</p><p>匯出的檔案與每日 Markdown 會存放在你選擇的位置。它們是獨立的副本，在你刪除之前都會保留。存到雲端同步資料夾的檔案，可能會被該服務上傳。</p><p>本機資料庫與匯出檔案沒有 ChatArchive 專屬的加密或 App 密碼。請透過 Mac 帳號、FileVault 等磁碟加密，以及適當的備份位置來保護它們。</p><h2>備份與刪除資料</h2><h3>更換 Mac 或進行重大操作之前</h3><ol><li>完全結束 ChatArchive。</li><li>在 Finder 中使用「前往」→「前往檔案夾」，輸入 <code>~/Library/Application Support/ChatArchive/</code>。</li><li>將整個資料夾（包含資料庫的附帶檔案與貼圖快取）複製到受保護、並標上日期的位置。</li></ol><h3>刪除本機記錄</h3><p>沒有逐一刪除聊天的指令。請在設定中關閉每日自動匯入，結束 ChatArchive，然後在 Finder 中將 Application Support 裡的 ChatArchive 資料夾移到垃圾桶。如有需要，請另外刪除匯出檔案、每日 Markdown 與備份副本，並從你註冊過的 AI App 中移除 chatarchive。</p><p>只刪除 App 時，Application Support 中的檔案與鑰匙圈中的授權可能會殘留。刪除 ChatArchive 的檔案，不會刪除 LINE 中原本的聊天或 iCloud 備份。垃圾桶、系統備份與雲端副本各有其保存方式，因此這並非安全抹除的程序。</p><p><a href="/ChatArchive-support/manual/zh-Hant/"><strong>閱讀完整的 ChatArchive 使用手冊</strong></a></p><h2>聯絡支援</h2><p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p><p style="font-size:0.85em;opacity:0.8">LINE 是 LY Corporation 的商標或註冊商標。ChatArchive 是與 LY Corporation 無關的獨立 App。</p>
+</div>
 
         <footer>
             <p>&copy; 2025 ChatArchive. All rights reserved.</p>
