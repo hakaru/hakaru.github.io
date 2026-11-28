@@ -284,7 +284,7 @@
 <main class="manual" id="top">
 <header class="manual-header">
     <div class="manual-brand"><img src="/assets/tonrad-icon.png" width="76" height="76" alt=""><div><h1>Tonrad 使用手冊</h1><p class="manual-subtitle">適用於 iPhone 和 iPad 的音輪風琴</p></div></div>
-    <p class="manual-updated">更新於 2026 年 11 月 16 日 · 版本 0.1.0 / 0.2.0</p>
+    <p class="manual-updated">更新於 2026 年 11 月 29 日 · 版本 0.1.0 – 0.4.0</p>
     <nav class="manual-languages" aria-label="手冊語言"><a class="sidebar-lang-btn" data-lang="en" lang="en" hreflang="en" href="/Tonrad-support/manual/en/">English</a><a class="sidebar-lang-btn" data-lang="ja" lang="ja" hreflang="ja" href="/Tonrad-support/manual/ja/">日本語</a><a class="sidebar-lang-btn" data-lang="de" lang="de" hreflang="de" href="/Tonrad-support/manual/de/">Deutsch</a><a class="sidebar-lang-btn" data-lang="es" lang="es" hreflang="es" href="/Tonrad-support/manual/es/">Español</a><a class="sidebar-lang-btn" data-lang="fr" lang="fr" hreflang="fr" href="/Tonrad-support/manual/fr/">Français</a><a class="sidebar-lang-btn" data-lang="it" lang="it" hreflang="it" href="/Tonrad-support/manual/it/">Italiano</a><a class="sidebar-lang-btn" data-lang="ko" lang="ko" hreflang="ko" href="/Tonrad-support/manual/ko/">한국어</a><a class="sidebar-lang-btn" data-lang="nl" lang="nl" hreflang="nl" href="/Tonrad-support/manual/nl/">Nederlands</a><a class="sidebar-lang-btn" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/Tonrad-support/manual/pt-BR/">Português (Brasil)</a><a class="sidebar-lang-btn" data-lang="sv" lang="sv" hreflang="sv" href="/Tonrad-support/manual/sv/">Svenska</a><span class="sidebar-lang-btn active" data-lang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</span></nav>
 </header>
 <nav class="manual-toc" id="contents" aria-labelledby="contents-title"><h2 id="contents-title">目錄</h2><ol><li><a href="#before-you-start">開始之前</a></li>
@@ -296,6 +296,7 @@
 <li><a href="#rotary-reverb">旋轉揚聲器與彈簧殘響</a></li>
 <li><a href="#settings">SET：輸出、PANIC 與音訊資訊</a></li>
 <li><a href="#midi">USB MIDI 鍵盤 — 0.2.0</a></li>
+<li><a href="#bluetooth-midi">Bluetooth MIDI 鍵盤 — 0.4.0</a></li>
 <li><a href="#zones">一台鍵盤，三個分區 — 0.2.0</a></li>
 <li><a href="#midi-learn">踏板、旋鈕與 MIDI LEARN — 0.2.0</a></li>
 <li><a href="#saving">會儲存哪些設定</a></li>
@@ -306,9 +307,9 @@
 <li><a href="#troubleshooting">疑難排解</a></li></ol></nav>
 <section id="before-you-start" aria-labelledby="before-you-start-title">
 <h2 id="before-you-start-title">開始之前</h2>
-<p>Tonrad 是可獨立運作的音輪風琴，適用於執行 iOS/iPadOS 18 或以上版本的 iPhone 和 iPad。請將裝置橫放：此 App 僅支援橫向操作。三個畫面分別是 <strong>HOME</strong>、<strong>DRAWBARS</strong> 和 <strong>SET</strong>。App 介面提供日文及英文；本手冊提供 11 種語言。</p>
-<div class="note"><strong>請確認您的版本。</strong>截至 2026 年 11 月 16 日，App Store 上的版本為 0.2.0。標示 <strong>0.2.0</strong> 的功能無法在 0.1.0 中使用，請更新 App。變更短促腳踏音長度的 0.3.0 尚未推出。HOME、DRAWBARS 和 SET 的螢幕截圖顯示的是 0.1.0。</div>
-<div class="table-wrap"><table><thead><tr><th>功能</th><th>0.1.0</th><th>0.2.0</th></tr></thead><tbody><tr><td>螢幕鍵盤與音色控制</td><td>有</td><td>有</td></tr><tr><td>USB MIDI、鍵盤分區及 MIDI LEARN</td><td>無</td><td>有</td></tr><tr><td>其他 App 在前景時繼續發聲</td><td>無</td><td>有</td></tr><tr><td>保留揚聲器音色，只停止旋轉</td><td>無</td><td>HOME → ROTOR</td></tr><tr><td>旁通旋轉揚聲器</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td></tr></tbody></table></div>
+<p>Tonrad 是可獨立運作的音輪風琴，適用於執行 iOS/iPadOS 18 或以上版本的 iPhone 和 iPad。請將裝置橫放：此 App 僅支援橫向操作。三個畫面分別是 <strong>HOME</strong>、<strong>DRAWBARS</strong> 和 <strong>SET</strong>。自 0.4.0 起，App 介面提供與本手冊相同的 11 種語言；0.3.0 及之前的版本提供日文及英文。</p>
+<div class="note"><strong>請確認您的版本。</strong>截至 2026 年 11 月 29 日，App Store 上的版本為 0.3.0。標示 <strong>0.2.0</strong> 的功能無法在 0.1.0 中使用，請更新 App。標示 <strong>0.4.0</strong> 的功能自 0.4.0 起提供，0.4.0 尚未推出。HOME、DRAWBARS 和 SET 的螢幕截圖顯示的是 0.1.0。</div>
+<div class="table-wrap"><table><thead><tr><th>功能</th><th>0.1.0</th><th>0.2.0</th><th>0.4.0</th></tr></thead><tbody><tr><td>螢幕鍵盤與音色控制</td><td>有</td><td>有</td><td>有</td></tr><tr><td>USB MIDI、鍵盤分區及 MIDI LEARN</td><td>無</td><td>有</td><td>有</td></tr><tr><td>其他 App 在前景時繼續發聲</td><td>無</td><td>有</td><td>有</td></tr><tr><td>保留揚聲器音色，只停止旋轉</td><td>無</td><td>HOME → ROTOR</td><td>HOME → ROTOR</td></tr><tr><td>旁通旋轉揚聲器</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td><td>SET → AUDIO → SPEAKER OFF</td></tr><tr><td>在 App 內配對 Bluetooth MIDI</td><td>無</td><td>無</td><td>有</td></tr><tr><td>11 種語言的 App 介面</td><td>無</td><td>無</td><td>有</td></tr></tbody></table></div>
 <p>沒有預設音色、錄音、帳號、廣告或 App 內購買。Tonrad 無法作為 Audio Unit 外掛運作。App Store 版本沒有 PRESET 和 TUNE 畫面。</p>
 
 </section>
@@ -363,7 +364,13 @@
 <section id="midi" aria-labelledby="midi-title">
 <h2 id="midi-title">USB MIDI 鍵盤 — 0.2.0</h2>
 <ol><li>使用合適的資料傳輸線或轉接器，將 USB MIDI 鍵盤連接至 iPhone 或 iPad。耗電較高的裝置可能需要使用有獨立供電的集線器。</li><li>開啟 <strong>SET → MIDI</strong>，檢查已連接裝置清單。</li><li>預設情況下，UPPER 使用 <strong>CH 1</strong> 傳送，LOWER 使用 <strong>CH 2</strong>，PEDAL 使用 <strong>CH 3</strong>。</li><li>如有需要，可在 SET 設定各聲部的接收通道。各通道會保持不同：選擇已由另一聲部使用的通道時，兩者的通道配置會互換。</li><li>使用 <strong>OCT</strong>，可將下方說明的分區移調 <strong>−3 至 +3 個八度</strong>。此設定適用於從 UPPER 輸入通道分派的音符，不適用於螢幕鍵盤或直接從 LOWER/PEDAL 通道輸入的音符。</li></ol>
-<p>Tonrad 會接收 iOS 提供的 MIDI 輸入。App 內沒有 Bluetooth MIDI 配對畫面。0.2.0 可在您查看其他 App 時繼續處理音訊和 MIDI。0.1.0 不接收 MIDI 輸入，切換到背景時會停止音訊。</p>
+<p>Tonrad 會接收 iOS 提供的 MIDI 輸入。0.3.0 及之前的版本，App 內沒有 Bluetooth MIDI 配對畫面；0.4.0 新增此畫面（請參閱下一節）。0.2.0 可在您查看其他 App 時繼續處理音訊和 MIDI。0.1.0 不接收 MIDI 輸入，切換到背景時會停止音訊。</p>
+
+</section>
+<section id="bluetooth-midi" aria-labelledby="bluetooth-midi-title">
+<h2 id="bluetooth-midi-title">Bluetooth MIDI 鍵盤 — 0.4.0</h2>
+<ol><li>開啟 Bluetooth MIDI 鍵盤的電源，並讓它進入可連接的狀態。部分鍵盤需要按下配對按鈕，請參閱鍵盤的說明書。</li><li>在 Tonrad 中開啟 <strong>SET</strong>，捲動到 <strong>MIDI</strong> 區塊的最下方，然後點一下 <strong>BLUETOOTH MIDI</strong>。iOS 的 Bluetooth MIDI 畫面會開啟。</li><li>第一次開啟時，iOS 會詢問是否允許 Tonrad 使用藍牙。請允許。Tonrad 只會使用藍牙來連接 MIDI 鍵盤。</li><li>在列表中點一下鍵盤的名稱。顯示為已連接後，點一下<strong>完成</strong>。</li><li>確認名稱出現在 <strong>SET → MIDI</strong> 的<strong>已連接的裝置</strong>中，然後開始彈奏。</li></ol>
+<p>以這種方式連接的鍵盤，用法與 USB 鍵盤相同：頻道、鍵盤分區和 MIDI LEARN 的運作方式都一樣。如果鍵盤在關閉電源或超出範圍後沒有反應，請再次開啟 <strong>BLUETOOTH MIDI</strong> 並點一下鍵盤的名稱。如果您未允許使用藍牙，Tonrad 將無法找到鍵盤；請在 iOS 的「設定」App 中允許 Tonrad 使用藍牙。USB 鍵盤和螢幕鍵盤不需要這項權限。</p>
 
 </section>
 <section id="zones" aria-labelledby="zones-title">

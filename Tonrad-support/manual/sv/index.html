@@ -284,7 +284,7 @@
 <main class="manual" id="top">
 <header class="manual-header">
     <div class="manual-brand"><img src="/assets/tonrad-icon.png" width="76" height="76" alt=""><div><h1>Användarhandbok för Tonrad</h1><p class="manual-subtitle">Tonhjulsorgel för iPhone och iPad</p></div></div>
-    <p class="manual-updated">Uppdaterad 16 november 2026 · Versioner 0.1.0 / 0.2.0</p>
+    <p class="manual-updated">Uppdaterad 29 november 2026 · Versioner 0.1.0 – 0.4.0</p>
     <nav class="manual-languages" aria-label="Handbokens språk"><a class="sidebar-lang-btn" data-lang="en" lang="en" hreflang="en" href="/Tonrad-support/manual/en/">English</a><a class="sidebar-lang-btn" data-lang="ja" lang="ja" hreflang="ja" href="/Tonrad-support/manual/ja/">日本語</a><a class="sidebar-lang-btn" data-lang="de" lang="de" hreflang="de" href="/Tonrad-support/manual/de/">Deutsch</a><a class="sidebar-lang-btn" data-lang="es" lang="es" hreflang="es" href="/Tonrad-support/manual/es/">Español</a><a class="sidebar-lang-btn" data-lang="fr" lang="fr" hreflang="fr" href="/Tonrad-support/manual/fr/">Français</a><a class="sidebar-lang-btn" data-lang="it" lang="it" hreflang="it" href="/Tonrad-support/manual/it/">Italiano</a><a class="sidebar-lang-btn" data-lang="ko" lang="ko" hreflang="ko" href="/Tonrad-support/manual/ko/">한국어</a><a class="sidebar-lang-btn" data-lang="nl" lang="nl" hreflang="nl" href="/Tonrad-support/manual/nl/">Nederlands</a><a class="sidebar-lang-btn" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/Tonrad-support/manual/pt-BR/">Português (Brasil)</a><span class="sidebar-lang-btn active" data-lang="sv" lang="sv" aria-current="page">Svenska</span><a class="sidebar-lang-btn" data-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant" href="/Tonrad-support/manual/zh-Hant/">繁體中文</a></nav>
 </header>
 <nav class="manual-toc" id="contents" aria-labelledby="contents-title"><h2 id="contents-title">Innehåll</h2><ol><li><a href="#before-you-start">Innan du börjar</a></li>
@@ -296,6 +296,7 @@
 <li><a href="#rotary-reverb">Roterande högtalare och fjäderreverb</a></li>
 <li><a href="#settings">SET: utgångsnivå, PANIC och ljudinformation</a></li>
 <li><a href="#midi">USB-MIDI-klaviaturer — 0.2.0</a></li>
+<li><a href="#bluetooth-midi">Bluetooth-MIDI-klaviaturer — 0.4.0</a></li>
 <li><a href="#zones">En klaviatur, tre zoner — 0.2.0</a></li>
 <li><a href="#midi-learn">Pedaler, rattar och MIDI LEARN — 0.2.0</a></li>
 <li><a href="#saving">Vad som sparas</a></li>
@@ -306,9 +307,9 @@
 <li><a href="#troubleshooting">Felsökning</a></li></ol></nav>
 <section id="before-you-start" aria-labelledby="before-you-start-title">
 <h2 id="before-you-start-title">Innan du börjar</h2>
-<p>Tonrad är en fristående tonhjulsorgel för iPhone och iPad med iOS/iPadOS 18 eller senare. Vrid enheten till liggande läge: appen fungerar bara i den riktningen. De tre vyerna är <strong>HOME</strong>, <strong>DRAWBARS</strong> och <strong>SET</strong>. Appens gränssnitt finns på japanska och engelska; den här handboken finns på 11 språk.</p>
-<div class="note"><strong>Kontrollera din version.</strong> Den 16 november 2026 är versionen i App Store 0.2.0. Funktioner märkta <strong>0.2.0</strong> finns inte i 0.1.0; uppdatera appen för att använda dem. Version 0.3.0, som ändrar den korta pedaltonens längd, är ännu inte tillgänglig. Skärmbilderna av HOME, DRAWBARS och SET visar 0.1.0.</div>
-<div class="table-wrap"><table><thead><tr><th>Funktion</th><th>0.1.0</th><th>0.2.0</th></tr></thead><tbody><tr><td>Skärmklaviaturer och ljudreglage</td><td>Ja</td><td>Ja</td></tr><tr><td>USB MIDI, klaviaturzoner och MIDI LEARN</td><td>Nej</td><td>Ja</td></tr><tr><td>Ljud medan en annan app visas i förgrunden</td><td>Nej</td><td>Ja</td></tr><tr><td>Stoppa rotationen och behålla högtalarklangen</td><td>Nej</td><td>HOME → ROTOR</td></tr><tr><td>Koppla förbi den roterande högtalaren</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td></tr></tbody></table></div>
+<p>Tonrad är en fristående tonhjulsorgel för iPhone och iPad med iOS/iPadOS 18 eller senare. Vrid enheten till liggande läge: appen fungerar bara i den riktningen. De tre vyerna är <strong>HOME</strong>, <strong>DRAWBARS</strong> och <strong>SET</strong>. Från och med 0.4.0 finns appens gränssnitt på samma 11 språk som den här handboken; till och med 0.3.0 på japanska och engelska.</p>
+<div class="note"><strong>Kontrollera din version.</strong> Den 29 november 2026 är versionen i App Store 0.3.0. Funktioner märkta <strong>0.2.0</strong> finns inte i 0.1.0; uppdatera appen för att använda dem. Funktioner märkta <strong>0.4.0</strong> kommer med version 0.4.0, som ännu inte är tillgänglig. Skärmbilderna av HOME, DRAWBARS och SET visar 0.1.0.</div>
+<div class="table-wrap"><table><thead><tr><th>Funktion</th><th>0.1.0</th><th>0.2.0</th><th>0.4.0</th></tr></thead><tbody><tr><td>Skärmklaviaturer och ljudreglage</td><td>Ja</td><td>Ja</td><td>Ja</td></tr><tr><td>USB MIDI, klaviaturzoner och MIDI LEARN</td><td>Nej</td><td>Ja</td><td>Ja</td></tr><tr><td>Ljud medan en annan app visas i förgrunden</td><td>Nej</td><td>Ja</td><td>Ja</td></tr><tr><td>Stoppa rotationen och behålla högtalarklangen</td><td>Nej</td><td>HOME → ROTOR</td><td>HOME → ROTOR</td></tr><tr><td>Koppla förbi den roterande högtalaren</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td><td>SET → AUDIO → SPEAKER OFF</td></tr><tr><td>Parkoppling med Bluetooth MIDI i appen</td><td>Nej</td><td>Nej</td><td>Ja</td></tr><tr><td>Appens gränssnitt på 11 språk</td><td>Nej</td><td>Nej</td><td>Ja</td></tr></tbody></table></div>
 <p>Det finns inga förinställningar, inspelningsfunktioner, konton, annonser eller köp inuti appen. Tonrad kan inte köras som ett Audio Unit-insticksprogram. PRESET och TUNE finns inte som vyer i App Store-utgåvan.</p>
 
 </section>
@@ -363,7 +364,13 @@
 <section id="midi" aria-labelledby="midi-title">
 <h2 id="midi-title">USB-MIDI-klaviaturer — 0.2.0</h2>
 <ol><li>Anslut en USB-MIDI-klaviatur till din iPhone eller iPad med en lämplig datakabel eller adapter. En enhet som behöver mer ström kan kräva en hubb med egen strömförsörjning.</li><li>Öppna <strong>SET → MIDI</strong> och kontrollera listan över anslutna enheter.</li><li>Med standardinställningarna sänder du på <strong>CH 1</strong> för UPPER, <strong>CH 2</strong> för LOWER eller <strong>CH 3</strong> för PEDAL.</li><li>Ställ vid behov in mottagningskanalen för varje stämma i SET. Kanalerna förblir olika: om du väljer en kanal som används av en annan stämma byter de kanaltilldelning med varandra.</li><li>Använd <strong>OCT</strong> för att förskjuta <strong>−3 till +3 oktaver</strong> inom zonerna som beskrivs nedan. Det gäller noter som dirigeras från UPPER-ingångskanalen, inte skärmklaviaturerna eller noter som kommer direkt på LOWER-/PEDAL-kanalen.</li></ol>
-<p>Tonrad tar emot de MIDI-ingångar som iOS gör tillgängliga. Appen har ingen vy för parkoppling med Bluetooth MIDI. I 0.2.0 kan ljud och MIDI fortsätta medan du tittar på en annan app. Version 0.1.0 tar inte emot MIDI och stoppar ljudet när appen flyttas till bakgrunden.</p>
+<p>Tonrad tar emot de MIDI-ingångar som iOS gör tillgängliga. Till och med 0.3.0 har appen ingen vy för parkoppling med Bluetooth MIDI; 0.4.0 lägger till en (se nästa avsnitt). I 0.2.0 kan ljud och MIDI fortsätta medan du tittar på en annan app. Version 0.1.0 tar inte emot MIDI och stoppar ljudet när appen flyttas till bakgrunden.</p>
+
+</section>
+<section id="bluetooth-midi" aria-labelledby="bluetooth-midi-title">
+<h2 id="bluetooth-midi-title">Bluetooth-MIDI-klaviaturer — 0.4.0</h2>
+<ol><li>Slå på Bluetooth-MIDI-klaviaturen och gör den redo att ansluta. På vissa klaviaturer måste du trycka på en parkopplingsknapp; se klaviaturens handbok.</li><li>Öppna <strong>SET</strong> i Tonrad, rulla till slutet av rutan <strong>MIDI</strong> och tryck på <strong>BLUETOOTH MIDI</strong>. iOS vy för Bluetooth MIDI öppnas.</li><li>Första gången frågar iOS om Tonrad får använda Bluetooth. Tillåt det. Tonrad använder Bluetooth bara för att ansluta MIDI-klaviaturer.</li><li>Tryck på klaviaturens namn i listan. När den visas som ansluten trycker du på <strong>Klar</strong>.</li><li>Kontrollera att namnet visas under <strong>Anslutna enheter</strong> i <strong>SET → MIDI</strong> och spela.</li></ol>
+<p>En klaviatur som ansluts på det här sättet används som en USB-klaviatur: kanalerna, zonerna och MIDI LEARN fungerar på samma sätt. Om klaviaturen slutar svara efter att den har stängts av eller hamnat utom räckhåll öppnar du <strong>BLUETOOTH MIDI</strong> igen och trycker på dess namn. Om du inte tillät Bluetooth kan Tonrad inte hitta klaviaturen; tillåt Bluetooth för Tonrad i iOS-appen Inställningar. USB-klaviaturer och skärmklaviaturerna behöver inte den här behörigheten.</p>
 
 </section>
 <section id="zones" aria-labelledby="zones-title">

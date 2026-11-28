@@ -284,7 +284,7 @@
 <main class="manual" id="top">
 <header class="manual-header">
     <div class="manual-brand"><img src="/assets/tonrad-icon.png" width="76" height="76" alt=""><div><h1>Tonrad User Manual</h1><p class="manual-subtitle">Tonewheel organ for iPhone and iPad</p></div></div>
-    <p class="manual-updated">Updated November 16, 2026 · Versions 0.1.0 / 0.2.0</p>
+    <p class="manual-updated">Updated November 29, 2026 · Versions 0.1.0 – 0.4.0</p>
     <nav class="manual-languages" aria-label="Manual language"><span class="sidebar-lang-btn active" data-lang="en" lang="en" aria-current="page">English</span><a class="sidebar-lang-btn" data-lang="ja" lang="ja" hreflang="ja" href="/Tonrad-support/manual/ja/">日本語</a><a class="sidebar-lang-btn" data-lang="de" lang="de" hreflang="de" href="/Tonrad-support/manual/de/">Deutsch</a><a class="sidebar-lang-btn" data-lang="es" lang="es" hreflang="es" href="/Tonrad-support/manual/es/">Español</a><a class="sidebar-lang-btn" data-lang="fr" lang="fr" hreflang="fr" href="/Tonrad-support/manual/fr/">Français</a><a class="sidebar-lang-btn" data-lang="it" lang="it" hreflang="it" href="/Tonrad-support/manual/it/">Italiano</a><a class="sidebar-lang-btn" data-lang="ko" lang="ko" hreflang="ko" href="/Tonrad-support/manual/ko/">한국어</a><a class="sidebar-lang-btn" data-lang="nl" lang="nl" hreflang="nl" href="/Tonrad-support/manual/nl/">Nederlands</a><a class="sidebar-lang-btn" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/Tonrad-support/manual/pt-BR/">Português (Brasil)</a><a class="sidebar-lang-btn" data-lang="sv" lang="sv" hreflang="sv" href="/Tonrad-support/manual/sv/">Svenska</a><a class="sidebar-lang-btn" data-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant" href="/Tonrad-support/manual/zh-Hant/">繁體中文</a></nav>
 </header>
 <nav class="manual-toc" id="contents" aria-labelledby="contents-title"><h2 id="contents-title">Contents</h2><ol><li><a href="#before-you-start">Before you start</a></li>
@@ -296,6 +296,7 @@
 <li><a href="#rotary-reverb">Rotary speaker and spring reverb</a></li>
 <li><a href="#settings">SET: output, PANIC and audio information</a></li>
 <li><a href="#midi">USB MIDI keyboards — 0.2.0</a></li>
+<li><a href="#bluetooth-midi">Bluetooth MIDI keyboards — 0.4.0</a></li>
 <li><a href="#zones">One keyboard, three zones — 0.2.0</a></li>
 <li><a href="#midi-learn">Pedals, knobs and MIDI LEARN — 0.2.0</a></li>
 <li><a href="#saving">What is saved</a></li>
@@ -306,9 +307,9 @@
 <li><a href="#troubleshooting">Troubleshooting</a></li></ol></nav>
 <section id="before-you-start" aria-labelledby="before-you-start-title">
 <h2 id="before-you-start-title">Before you start</h2>
-<p>Tonrad is a standalone tonewheel organ for iPhone and iPad running iOS/iPadOS 18 or later. Turn your device sideways: the app works in landscape only. Its three screens are <strong>HOME</strong>, <strong>DRAWBARS</strong> and <strong>SET</strong>. The app interface is available in Japanese and English; this manual is available in 11 languages.</p>
-<div class="note"><strong>Check your version.</strong> As of November 16, 2026, the App Store version is 0.2.0. Features marked <strong>0.2.0</strong> are not available in 0.1.0; update the app to use them. Version 0.3.0, which changes the pedal-tap length, is not yet available. The HOME, DRAWBARS and SET screenshots show 0.1.0.</div>
-<div class="table-wrap"><table><thead><tr><th>Feature</th><th>0.1.0</th><th>0.2.0</th></tr></thead><tbody><tr><td>Onscreen keyboards and sound controls</td><td>Yes</td><td>Yes</td></tr><tr><td>USB MIDI, keyboard zones and MIDI LEARN</td><td>No</td><td>Yes</td></tr><tr><td>Audio while another app is in front</td><td>No</td><td>Yes</td></tr><tr><td>Stop rotation while keeping the speaker sound</td><td>No</td><td>HOME → ROTOR</td></tr><tr><td>Bypass the rotary speaker</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td></tr></tbody></table></div>
+<p>Tonrad is a standalone tonewheel organ for iPhone and iPad running iOS/iPadOS 18 or later. Turn your device sideways: the app works in landscape only. Its three screens are <strong>HOME</strong>, <strong>DRAWBARS</strong> and <strong>SET</strong>. From 0.4.0 the app interface is available in the same 11 languages as this manual; up to 0.3.0 it is in Japanese and English.</p>
+<div class="note"><strong>Check your version.</strong> As of November 29, 2026, the App Store version is 0.3.0. Features marked <strong>0.2.0</strong> are not available in 0.1.0; update the app to use them. Features marked <strong>0.4.0</strong> arrive with version 0.4.0, which is not yet available. The HOME, DRAWBARS and SET screenshots show 0.1.0.</div>
+<div class="table-wrap"><table><thead><tr><th>Feature</th><th>0.1.0</th><th>0.2.0</th><th>0.4.0</th></tr></thead><tbody><tr><td>Onscreen keyboards and sound controls</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>USB MIDI, keyboard zones and MIDI LEARN</td><td>No</td><td>Yes</td><td>Yes</td></tr><tr><td>Audio while another app is in front</td><td>No</td><td>Yes</td><td>Yes</td></tr><tr><td>Stop rotation while keeping the speaker sound</td><td>No</td><td>HOME → ROTOR</td><td>HOME → ROTOR</td></tr><tr><td>Bypass the rotary speaker</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td><td>SET → AUDIO → SPEAKER OFF</td></tr><tr><td>Bluetooth MIDI pairing inside the app</td><td>No</td><td>No</td><td>Yes</td></tr><tr><td>App interface in 11 languages</td><td>No</td><td>No</td><td>Yes</td></tr></tbody></table></div>
 <p>There are no presets, recording, accounts, ads or in-app purchases. Tonrad does not run as an Audio Unit plug-in. PRESET and TUNE are not screens in the App Store edition.</p>
 
 </section>
@@ -363,7 +364,13 @@
 <section id="midi" aria-labelledby="midi-title">
 <h2 id="midi-title">USB MIDI keyboards — 0.2.0</h2>
 <ol><li>Connect a USB MIDI keyboard to the iPhone or iPad with a suitable data cable or adapter. A device that needs more power may require a powered hub.</li><li>Open <strong>SET → MIDI</strong> and check the connected-device list.</li><li>By default, send on <strong>CH 1</strong> for UPPER, <strong>CH 2</strong> for LOWER or <strong>CH 3</strong> for PEDAL.</li><li>Set the receiving channel for each part in SET if needed. Channels stay distinct: choosing a channel used by another part exchanges their assignments.</li><li>Use <strong>OCT</strong> for <strong>−3 to +3 octaves</strong> of shift within the zones described below. It applies to notes routed from the UPPER input channel, not to the onscreen keyboards or direct LOWER/PEDAL-channel notes.</li></ol>
-<p>Tonrad receives the MIDI inputs available to iOS. There is no Bluetooth MIDI pairing screen inside the app. In 0.2.0, audio and MIDI can continue while you view another app. Version 0.1.0 accepts no MIDI input and stops its audio when moved to the background.</p>
+<p>Tonrad receives the MIDI inputs available to iOS. Up to 0.3.0 there is no Bluetooth MIDI pairing screen inside the app; 0.4.0 adds one (see the next section). In 0.2.0, audio and MIDI can continue while you view another app. Version 0.1.0 accepts no MIDI input and stops its audio when moved to the background.</p>
+
+</section>
+<section id="bluetooth-midi" aria-labelledby="bluetooth-midi-title">
+<h2 id="bluetooth-midi-title">Bluetooth MIDI keyboards — 0.4.0</h2>
+<ol><li>Switch on the Bluetooth MIDI keyboard and make it ready to connect. Some keyboards need a pairing button to be pressed; see the keyboard's manual.</li><li>In Tonrad, open <strong>SET</strong>, scroll to the end of the <strong>MIDI</strong> box and tap <strong>BLUETOOTH MIDI</strong>. The iOS Bluetooth MIDI screen opens.</li><li>The first time, iOS asks whether Tonrad may use Bluetooth. Allow it. Tonrad uses Bluetooth only to connect MIDI keyboards.</li><li>Tap the keyboard's name in the list. When it is shown as connected, tap <strong>Done</strong>.</li><li>Check that the name appears under <strong>Connected devices</strong> in <strong>SET → MIDI</strong>, then play.</li></ol>
+<p>A keyboard connected this way is used like a USB keyboard: the channels, zones and MIDI LEARN work the same way. If the keyboard stops responding after it was switched off or moved out of range, open <strong>BLUETOOTH MIDI</strong> again and tap its name. If you did not allow Bluetooth, Tonrad cannot find the keyboard; allow Bluetooth for Tonrad in the iOS Settings app. USB keyboards and the onscreen keyboards do not need this permission.</p>
 
 </section>
 <section id="zones" aria-labelledby="zones-title">

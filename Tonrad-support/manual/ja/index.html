@@ -284,7 +284,7 @@
 <main class="manual" id="top">
 <header class="manual-header">
     <div class="manual-brand"><img src="/assets/tonrad-icon.png" width="76" height="76" alt=""><div><h1>Tonrad ユーザーマニュアル</h1><p class="manual-subtitle">iPhone・iPadで弾くトーンホイールオルガン</p></div></div>
-    <p class="manual-updated">2026年11月16日更新 · バージョン 0.1.0 / 0.2.0</p>
+    <p class="manual-updated">2026年11月29日更新 · バージョン 0.1.0 – 0.4.0</p>
     <nav class="manual-languages" aria-label="マニュアルの言語"><a class="sidebar-lang-btn" data-lang="en" lang="en" hreflang="en" href="/Tonrad-support/manual/en/">English</a><span class="sidebar-lang-btn active" data-lang="ja" lang="ja" aria-current="page">日本語</span><a class="sidebar-lang-btn" data-lang="de" lang="de" hreflang="de" href="/Tonrad-support/manual/de/">Deutsch</a><a class="sidebar-lang-btn" data-lang="es" lang="es" hreflang="es" href="/Tonrad-support/manual/es/">Español</a><a class="sidebar-lang-btn" data-lang="fr" lang="fr" hreflang="fr" href="/Tonrad-support/manual/fr/">Français</a><a class="sidebar-lang-btn" data-lang="it" lang="it" hreflang="it" href="/Tonrad-support/manual/it/">Italiano</a><a class="sidebar-lang-btn" data-lang="ko" lang="ko" hreflang="ko" href="/Tonrad-support/manual/ko/">한국어</a><a class="sidebar-lang-btn" data-lang="nl" lang="nl" hreflang="nl" href="/Tonrad-support/manual/nl/">Nederlands</a><a class="sidebar-lang-btn" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/Tonrad-support/manual/pt-BR/">Português (Brasil)</a><a class="sidebar-lang-btn" data-lang="sv" lang="sv" hreflang="sv" href="/Tonrad-support/manual/sv/">Svenska</a><a class="sidebar-lang-btn" data-lang="zh-Hant" lang="zh-Hant" hreflang="zh-Hant" href="/Tonrad-support/manual/zh-Hant/">繁體中文</a></nav>
 </header>
 <nav class="manual-toc" id="contents" aria-labelledby="contents-title"><h2 id="contents-title">目次</h2><ol><li><a href="#before-you-start">はじめに</a></li>
@@ -296,6 +296,7 @@
 <li><a href="#rotary-reverb">ロータリースピーカーとリバーブ</a></li>
 <li><a href="#settings">SET：出力、PANIC、オーディオ情報</a></li>
 <li><a href="#midi">USB MIDI 鍵盤をつなぐ — 0.2.0</a></li>
+<li><a href="#bluetooth-midi">Bluetooth MIDI 鍵盤をつなぐ — 0.4.0</a></li>
 <li><a href="#zones">1台の鍵盤を3つに分ける — 0.2.0</a></li>
 <li><a href="#midi-learn">ペダル・つまみと MIDI LEARN — 0.2.0</a></li>
 <li><a href="#saving">保存されるもの</a></li>
@@ -306,9 +307,9 @@
 <li><a href="#troubleshooting">困ったときは</a></li></ol></nav>
 <section id="before-you-start" aria-labelledby="before-you-start-title">
 <h2 id="before-you-start-title">はじめに</h2>
-<p>Tonrad は、iOS／iPadOS 18 以降の iPhone・iPad で使える単体のトーンホイールオルガンです。端末を横向きにして使います。画面は <strong>HOME</strong>、<strong>DRAWBARS</strong>、<strong>SET</strong> の3つ。アプリの表示言語は日本語と英語、このマニュアルは11言語に対応しています。</p>
-<div class="note"><strong>お使いのバージョンを確認してください。</strong>2026年11月16日時点で、App Store の公開版は 0.2.0 です。<strong>0.2.0</strong> と書かれた機能は 0.1.0 では使えないので、アプリをアップデートしてください。足鍵盤を重ねる音の長さを変えた 0.3.0 は、まだ公開されていません。HOME・DRAWBARS・SET の画面写真は 0.1.0 のものです。</div>
-<div class="table-wrap"><table><thead><tr><th>機能</th><th>0.1.0</th><th>0.2.0</th></tr></thead><tbody><tr><td>画面鍵盤と音色の調整</td><td>対応</td><td>対応</td></tr><tr><td>USB MIDI・鍵盤の分割・MIDI LEARN</td><td>非対応</td><td>対応</td></tr><tr><td>ほかのアプリを前に出している間の演奏</td><td>非対応</td><td>対応</td></tr><tr><td>スピーカーの音色を保って回転だけ止める</td><td>非対応</td><td>HOME → ROTOR</td></tr><tr><td>ロータリースピーカー全体を通さない</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td></tr></tbody></table></div>
+<p>Tonrad は、iOS／iPadOS 18 以降の iPhone・iPad で使える単体のトーンホイールオルガンです。端末を横向きにして使います。画面は <strong>HOME</strong>、<strong>DRAWBARS</strong>、<strong>SET</strong> の3つ。アプリの表示言語は、0.4.0 からこのマニュアルと同じ11言語、0.3.0 までは日本語と英語です。</p>
+<div class="note"><strong>お使いのバージョンを確認してください。</strong>2026年11月29日時点で、App Store の公開版は 0.3.0 です。<strong>0.2.0</strong> と書かれた機能は 0.1.0 では使えないので、アプリをアップデートしてください。<strong>0.4.0</strong> と書かれた機能は 0.4.0 から使えます。0.4.0 は、まだ公開されていません。HOME・DRAWBARS・SET の画面写真は 0.1.0 のものです。</div>
+<div class="table-wrap"><table><thead><tr><th>機能</th><th>0.1.0</th><th>0.2.0</th><th>0.4.0</th></tr></thead><tbody><tr><td>画面鍵盤と音色の調整</td><td>対応</td><td>対応</td><td>対応</td></tr><tr><td>USB MIDI・鍵盤の分割・MIDI LEARN</td><td>非対応</td><td>対応</td><td>対応</td></tr><tr><td>ほかのアプリを前に出している間の演奏</td><td>非対応</td><td>対応</td><td>対応</td></tr><tr><td>スピーカーの音色を保って回転だけ止める</td><td>非対応</td><td>HOME → ROTOR</td><td>HOME → ROTOR</td></tr><tr><td>ロータリースピーカー全体を通さない</td><td>HOME → SPEAKER</td><td>SET → AUDIO → SPEAKER OFF</td><td>SET → AUDIO → SPEAKER OFF</td></tr><tr><td>アプリ内での Bluetooth MIDI の接続</td><td>非対応</td><td>非対応</td><td>対応</td></tr><tr><td>アプリの表示言語が11言語</td><td>非対応</td><td>非対応</td><td>対応</td></tr></tbody></table></div>
 <p>プリセット、録音、アカウント、広告、アプリ内課金はありません。Audio Unit プラグインとしては使えません。App Store 版に PRESET と TUNE の画面はありません。</p>
 
 </section>
@@ -364,7 +365,13 @@
 <section id="midi" aria-labelledby="midi-title">
 <h2 id="midi-title">USB MIDI 鍵盤をつなぐ — 0.2.0</h2>
 <ol><li>データ通信に対応したケーブルやアダプターで、USB MIDI 鍵盤を iPhone・iPad につなぎます。必要な電力が大きい機器には、電源付きハブが必要な場合があります。</li><li><strong>SET → MIDI</strong> の「つながっている機器」に名前が出ているか確認します。</li><li>初期設定では、<strong>CH 1</strong> が UPPER、<strong>CH 2</strong> が LOWER、<strong>CH 3</strong> が PEDAL です。</li><li>必要なら SET で各段の受信チャンネルを変更します。チャンネルは重複せず、ほかの段が使っている番号を選ぶと、その段と番号が入れ替わります。</li><li><strong>OCT</strong> は、次の節で説明する分割した音域を <strong>−3〜+3オクターブ</strong> 動かします。UPPER の入力チャンネルから振り分けた音に働き、画面鍵盤や LOWER／PEDAL の専用チャンネルから直接送った音には働きません。</li></ol>
-<p>Tonrad は iOS から利用できる MIDI 入力を受け取ります。アプリ内に Bluetooth MIDI の接続画面はありません。0.2.0 では、ほかのアプリを前に出していても音声と MIDI が動作します。0.1.0 は MIDI 入力に対応せず、バックグラウンドへ移すと音声が止まります。</p>
+<p>Tonrad は iOS から利用できる MIDI 入力を受け取ります。0.3.0 までは、アプリ内に Bluetooth MIDI の接続画面はありません。0.4.0 で加わります（次の節）。0.2.0 では、ほかのアプリを前に出していても音声と MIDI が動作します。0.1.0 は MIDI 入力に対応せず、バックグラウンドへ移すと音声が止まります。</p>
+
+</section>
+<section id="bluetooth-midi" aria-labelledby="bluetooth-midi-title">
+<h2 id="bluetooth-midi-title">Bluetooth MIDI 鍵盤をつなぐ — 0.4.0</h2>
+<ol><li>Bluetooth MIDI 鍵盤の電源を入れ、接続を待つ状態にします。ペアリング用のボタンを押す必要がある機種もあります。鍵盤の説明書をご覧ください。</li><li>Tonrad で <strong>SET</strong> を開き、<strong>MIDI</strong> の枠の終わりまでスクロールして <strong>BLUETOOTH MIDI</strong> を押します。iOS の Bluetooth MIDI の接続画面が開きます。</li><li>初めて開くときは、Tonrad が Bluetooth を使ってよいかを iOS が尋ねます。許可してください。Tonrad は Bluetooth を MIDI 鍵盤をつなぐためだけに使います。</li><li>一覧に出た鍵盤の名前を押します。接続済みの表示になったら <strong>完了</strong> を押します。</li><li><strong>SET → MIDI</strong> の「つながっている機器」に名前が出ているか確認して、弾きます。</li></ol>
+<p>この方法でつないだ鍵盤は、USB の鍵盤と同じように使えます。チャンネル、鍵盤の分割、MIDI LEARN は同じです。鍵盤の電源を切ったあとや、離れて接続が切れたあとに反応しなくなったら、もう一度 <strong>BLUETOOTH MIDI</strong> を開いて鍵盤の名前を押してください。Bluetooth を許可しなかった場合、Tonrad は鍵盤を見つけられません。iOS の「設定」アプリで、Tonrad に Bluetooth を許可してください。USB の鍵盤と画面鍵盤は、この許可がなくても使えます。</p>
 
 </section>
 <section id="zones" aria-labelledby="zones-title">
