@@ -54,6 +54,14 @@
     font-weight: 400;
     white-space: nowrap;
 }
+#videos .film-playlist {
+    display: inline-block;
+    margin-top: 14px;
+    color: #9affd6;
+    font-size: .93rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
 #videos .film-note { margin: 12px 0; font-size: .88rem; color: #bcc5d7; }
 @media (max-width: 768px) {
     #videos { scroll-margin-top: 72px; }

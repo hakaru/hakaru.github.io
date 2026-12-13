@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>ChatArchive · YouTube</title>
+    <style>
+        body { margin: 0; background: #0c1318; color: #fff; font: 1rem system-ui, sans-serif; }
+        main { width: min(90%, 28rem); margin: 12vh auto; }
+        h1 { font-size: 1.4rem; }
+        a { display: block; padding: 1rem 0; color: #9affd6; border-bottom: 1px solid #ffffff26; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>ChatArchive · YouTube</h1>
+        <a lang="ja" hreflang="ja" href="https://www.youtube.com/playlist?list=PLMjUsx4nbi9I">日本語</a>
+        <a lang="en" hreflang="en" href="https://www.youtube.com/playlist?list=PLDiWkGNgl6CQ">English</a>
+        <a lang="zh-Hant" hreflang="zh-Hant" href="https://www.youtube.com/playlist?list=PLdkW42o1Ev3E">繁體中文</a>
+        <a lang="th" hreflang="th" href="https://www.youtube.com/playlist?list=PLJ0MIxxg43HE">ไทย</a>
+    </main>
+    <script>
+        // Only redirect to a playlist listed above. Links also work without JavaScript.
+        function videoLanguage(locale) {
+            const tag = locale.toLowerCase().replaceAll('_', '-');
+            if (/^zh-(hant|tw|hk|mo)(-|$)/.test(tag)) return 'zh-Hant';
+            const language = tag.split('-')[0];
+            return ['ja', 'en', 'th'].includes(language) ? language : null;
+        }
+        let saved;
+        try { saved = localStorage.getItem('hakaru-lang'); } catch {}
+        const languages = navigator.languages || [navigator.language];
+        const preferred = [saved, ...languages].filter(Boolean).map(videoLanguage).find(Boolean) || 'en';
+        location.replace(document.querySelector('a[lang="' + preferred + '"]').href);
+    </script>
+</body>
+</html>
