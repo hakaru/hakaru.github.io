@@ -480,6 +480,8 @@ body {
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/th/">
     <link rel="stylesheet" href="/ChatArchive-support/assets/affiliates.css">
+    <link rel="stylesheet" href="/ChatArchive-support/assets/videos.css">
+    <script defer src="/ChatArchive-support/assets/videos.js"></script>
 <style data-manual-tables>.content{min-width:0;overflow-wrap:anywhere}.content .table-wrap{overflow-x:auto;margin:24px 0}.content table{border-collapse:collapse;min-width:560px;width:100%}.content th,.content td{padding:12px;border:1px solid #49516c;text-align:left;vertical-align:top}.content caption{padding:12px;font-weight:bold;text-align:left}.content .table-wrap:focus-visible{outline:3px solid #e94560}</style>
 <style data-manual-layout>.content-pane{min-width:0}.container{min-width:0;overflow-wrap:anywhere}.hero>div{min-width:0}@media(max-width:480px){header.hero{display:block}header.hero img{margin-bottom:14px}}</style>
 <style data-manual-content>.content h2{font-size:1.4em;margin:36px 0 16px;padding-bottom:8px;border-bottom:1px solid #49516c}.content h3{margin:24px 0 12px}.content p{margin:0 0 16px}.content ul,.content ol{padding-left:24px;margin:0 0 16px}.content li{margin:8px 0}.content a{color:#ff8a9e}</style>
@@ -1058,6 +1060,29 @@ body {
         </div>
 
 
+        <section id="videos" aria-labelledby="videos-title">
+            <header>
+                <h2 id="videos-title">วิดีโอสาธิตการใช้งาน</h2>
+                <nav aria-label="ภาษาของวิดีโอ">
+                    <a lang="ja" hreflang="ja" href="/ChatArchive-support/#videos">日本語</a>
+                    <a lang="en" hreflang="en" href="/ChatArchive-support/en/#videos">English</a>
+                    <a lang="zh-Hant" hreflang="zh-Hant" href="/ChatArchive-support/zh-Hant/#videos">繁體中文</a>
+                    <a lang="th" hreflang="th" href="/ChatArchive-support/th/#videos" aria-current="page">ไทย</a>
+                </nav>
+            </header>
+            <video controls playsinline preload="none" width="1920" height="1080" aria-label="แนะนำแอป 0:48"
+                   poster="/ChatArchive-support/videos/th/promo.jpg" src="/ChatArchive-support/videos/th/promo.mp4">
+                <track kind="captions" srclang="th" label="ไทย" src="/ChatArchive-support/videos/th/promo.vtt">
+            </video>
+            <div class="film-list">
+                <a href="/ChatArchive-support/videos/th/promo.mp4" aria-current="true">แนะนำแอป <time datetime="PT48S">0:48</time></a>
+                <a href="/ChatArchive-support/videos/th/import.mp4">นำเข้าแชท <time datetime="PT16S">0:16</time></a>
+                <a href="/ChatArchive-support/videos/th/search.mp4">ค้นหาข้อความ <time datetime="PT16S">0:16</time></a>
+                <a href="/ChatArchive-support/videos/th/html.mp4">บันทึก HTML <time datetime="PT16S">0:16</time></a>
+            </div>
+            <p class="film-note">วิดีโอใช้บทสนทนาสมมติ คุณนำเข้า ค้นหา และบันทึกเป็น HTML ทีละแชทได้ฟรี</p>
+        </section>
+
         <div class="content">
 <section id="ai" aria-labelledby="ai-title">
 <h2 id="ai-title" class="section-title">ถาม AI เกี่ยวกับประวัติแชต LINE ของคุณ</h2>
@@ -1206,7 +1231,7 @@ body {
 
     var pageLang = getCurrentPageLang();
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;
@@ -1287,7 +1312,7 @@ body {
     }
 
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;
@@ -1375,7 +1400,7 @@ body {
     }
 
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;

@@ -434,6 +434,8 @@ body {
 <style data-manual-layout>.content-pane{min-width:0}.container{min-width:0;overflow-wrap:anywhere}.hero>div{min-width:0}@media(max-width:480px){header.hero{display:block}header.hero img{margin-bottom:14px}}</style>
 <style data-manual-content>.content h2{font-size:1.4em;margin:36px 0 16px;padding-bottom:8px;border-bottom:1px solid #49516c}.content h3{margin:24px 0 12px}.content p{margin:0 0 16px}.content ul,.content ol{padding-left:24px;margin:0 0 16px}.content li{margin:8px 0}.content a{color:#ff8a9e}</style>
     <link rel="stylesheet" href="/ChatArchive-support/assets/affiliates.css">
+    <link rel="stylesheet" href="/ChatArchive-support/assets/videos.css">
+    <script defer src="/ChatArchive-support/assets/videos.js"></script>
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -1008,6 +1010,29 @@ body {
 
 
         
+        <section id="videos" aria-labelledby="videos-title">
+            <header>
+                <h2 id="videos-title">See ChatArchive in action</h2>
+                <nav aria-label="Video language">
+                    <a lang="ja" hreflang="ja" href="/ChatArchive-support/#videos">日本語</a>
+                    <a lang="en" hreflang="en" href="/ChatArchive-support/en/#videos" aria-current="page">English</a>
+                    <a lang="zh-Hant" hreflang="zh-Hant" href="/ChatArchive-support/zh-Hant/#videos">繁體中文</a>
+                    <a lang="th" hreflang="th" href="/ChatArchive-support/th/#videos">ไทย</a>
+                </nav>
+            </header>
+            <video controls playsinline preload="none" width="1920" height="1080" aria-label="Overview 0:48"
+                   poster="/ChatArchive-support/videos/en/promo.jpg" src="/ChatArchive-support/videos/en/promo.mp4">
+                <track kind="captions" srclang="en" label="English" src="/ChatArchive-support/videos/en/promo.vtt">
+            </video>
+            <div class="film-list">
+                <a href="/ChatArchive-support/videos/en/promo.mp4" aria-current="true">Overview <time datetime="PT48S">0:48</time></a>
+                <a href="/ChatArchive-support/videos/en/import.mp4">Import <time datetime="PT16S">0:16</time></a>
+                <a href="/ChatArchive-support/videos/en/search.mp4">Search <time datetime="PT16S">0:16</time></a>
+                <a href="/ChatArchive-support/videos/en/html.mp4">Save as HTML <time datetime="PT16S">0:16</time></a>
+            </div>
+            <p class="film-note">The demos use fictional chats. Import, search and single-chat HTML export are free.</p>
+        </section>
+
         <div class="content">
 <section id="ai" aria-labelledby="ai-title">
 <h2 id="ai-title" class="section-title">Ask AI about your LINE chat history</h2>
@@ -1158,7 +1183,7 @@ body {
 
     var pageLang = getCurrentPageLang();
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;
@@ -1239,7 +1264,7 @@ body {
     }
 
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;
@@ -1327,7 +1352,7 @@ body {
     }
 
     var userLang = detectLang();
-    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+    if (location.hash !== "#videos" && !savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
         var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
         if (langAlt && langAlt.href) {
             window.location.href = langAlt.href;
