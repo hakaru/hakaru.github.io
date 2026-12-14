@@ -1,0 +1,44 @@
+/* A few older support pages wrap the same content in several sidebar panes.
+   Let the video fit the available space and apply the sidebar offset once. */
+.content-pane:has(.film-cover) { min-width: 0; }
+.content-pane .content-pane:has(.film-cover) { margin-left: 0; padding-top: 0; }
+a.film-cover[data-trailer="SonicDNACollector"] ~ .content table { overflow-wrap: anywhere; }
+a.film-cover {
+  display: block;
+  width: min(100%, 38rem);
+  margin: 1.25rem auto 2rem;
+  border-radius: .85rem;
+  overflow: hidden;
+  background: #171c24;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 6px 22px #0002;
+  scroll-margin-top: 5rem;
+}
+.film-cover img { display:block; width:100%; height:auto; aspect-ratio:16/9; }
+.film-cover span {
+  display:flex; align-items:center; gap:.6rem; padding:.75rem 1rem;
+  font: 600 .94rem/1.45 system-ui, sans-serif;
+}
+.film-cover time { margin-left:auto; color:#c9d1dd; font-size:.82rem; font-variant-numeric:tabular-nums; }
+a[data-trailer] svg { color:#ed5569; flex:none; }
+a.film-cover:hover { background:#273346; color:white; text-decoration:none; }
+a.film-cover:focus-visible { outline:3px solid #ec6276; outline-offset:4px; }
+html:has(.film-viewer[open]) { overflow:hidden; }
+dialog.film-viewer {
+  position:fixed; margin:auto; padding:0; border:none; border-radius:.9rem;
+  width:min(94vw, 64rem, calc((100dvh - 4rem) * 16 / 9)); max-width:96vw; max-height:98dvh;
+  background:#11151c; color:white; box-shadow:0 24px 100px #0006;
+  font: 500 1rem/1.25 system-ui, sans-serif;
+}
+.film-viewer::backdrop { background:#040916d9; }
+.film-bar { display:flex; align-items:center; gap:12px; padding:4px 8px 4px 16px; }
+.film-bar strong { min-width:0; overflow-wrap:anywhere; font-size:clamp(.81rem,3vw,1rem); }
+.film-bar a { color:#e0e7f6; font-size:.85rem; white-space:nowrap; margin-left:auto; }
+.film-bar button {
+  display:grid; place-items:center; flex:none; width:44px; height:44px;
+  padding:0; border:none; border-radius:50%; background:transparent; color:white;
+  font:normal 1.7rem/1 system-ui; cursor:pointer;
+}
+.film-bar button:hover { background:#303947; }
+.film-viewer iframe { display:block; width:100%; aspect-ratio:16/9; border:0; background:black; }
