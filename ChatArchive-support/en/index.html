@@ -1004,7 +1004,7 @@ body {
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     Download
                 </a>
-                <a href="/ChatArchive-support/manual/en/#license" class="btn-license">Purchase and activate an export license</a>
+                <a href="/ChatArchive-support/manual/en/#license" class="btn-license">Purchase and license activation</a>
             </div>
         </div>
 
@@ -1031,7 +1031,7 @@ body {
                 <a href="/ChatArchive-support/videos/en/html.mp4">Save as HTML <time datetime="PT16S">0:16</time></a>
             </div>
             <a class="film-playlist" href="https://www.youtube.com/playlist?list=PLDiWkGNgl6CQ">View playlist on YouTube <span aria-hidden="true">↗</span></a>
-            <p class="film-note">The demos use fictional chats. Import, search and single-chat HTML export are free.</p>
+            <p class="film-note">The demos use fictional chats. ChatArchive is a US$6 one-time purchase, and everything shown here is included.</p>
         </section>
 
         <div class="content">
@@ -1052,7 +1052,7 @@ body {
 <p><strong>Codex</strong> (works in both the Codex CLI and the Codex app from ChatGPT)</p>
 <pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
 <p>For Claude Desktop you add a few lines to its config file. See <a href="/ChatArchive-support/manual/en/#ai-mcp">Setting Up AI Access (MCP)</a> in the manual. In the app, Settings (⌘,) → Automation &amp; AI → <strong>Detailed Setup Guide…</strong> shows the same steps with your actual path and copy buttons.</p>
-<p>AI access requires the paid version. When you ask the AI something, the conversations it reads are sent to that AI's provider (such as Anthropic or OpenAI). ChatArchive itself sends nothing to those companies.</p>
+<p>AI access works once your license is activated. When you ask the AI something, the conversations it reads are sent to that AI's provider (such as Anthropic or OpenAI). ChatArchive itself sends nothing to those companies.</p>
 </section>
 </div>
 
@@ -1076,7 +1076,7 @@ body {
 <div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>Daily Markdown</h3><p>Writes one file per day as <code>YYYY/MM/YYYY-MM-DD.md</code> into a folder you choose, ready to read in Obsidian and similar apps.</p></div>
 <div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>History is never deleted</h3><p>Later imports only add. Messages that disappeared from the backup, and history imported by earlier versions, are kept.</p></div>
 </div>
-<p>A small background helper checks every hour and runs the import once the set time has passed, so it can run up to about an hour after that time. If the iCloud backup has not changed since the last run, it does nothing. The first time, macOS may ask you to allow it under Login Items. Daily auto import and daily Markdown require the paid version.</p>
+<p>A small background helper checks every hour and runs the import once the set time has passed, so it can run up to about an hour after that time. If the iCloud backup has not changed since the last run, it does nothing. The first time, macOS may ask you to allow it under Login Items. Daily auto import and daily Markdown work once your license is activated.</p>
 </section>
 <section id="howto" aria-labelledby="howto-title">
 <h2 id="howto-title" class="section-title">Getting started</h2>
@@ -1084,7 +1084,7 @@ body {
 <div class="step"><div class="step-number">1</div><div class="step-content"><h3>Back up your chats in LINE on iPhone</h3><p>In LINE, go to Home → Settings (gear) → Chat backup → Back up now. Turn on Auto backup as well so your latest history is always available. LINE must be turned on under iPhone Settings → [your name] → iCloud → iCloud Drive.</p></div></div>
 <div class="step"><div class="step-number">2</div><div class="step-content"><h3>Turn on iCloud Drive on this Mac</h3><p>Sign in with the same Apple ID as your iPhone and turn on iCloud Drive in System Settings → [your name] → iCloud. Even with Optimize Mac Storage on, ChatArchive downloads the file it needs.</p></div></div>
 <div class="step"><div class="step-number">3</div><div class="step-content"><h3>Import</h3><p>Open File → Import from LINE… or Import from LINE in the sidebar, then choose Import from iCloud Backup. If several backups are found, choose the one you want. The first import can take a few minutes; later imports add only new messages.</p></div></div>
-<div class="step"><div class="step-number">4</div><div class="step-content"><h3>Daily sync and AI access (optional)</h3><p>In Settings (⌘,) → Automation &amp; AI you can turn on a daily sync that imports new messages at a set time, and let AI assistants such as Claude or Codex search and read your chat history (MCP). Requires the paid version.</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>Daily sync and AI access (optional)</h3><p>In Settings (⌘,) → Automation &amp; AI you can turn on a daily sync that imports new messages at a set time, and let AI assistants such as Claude or Codex search and read your chat history (MCP). Both work once your license is activated.</p></div></div>
 </div>
 <h3>Import from LINE for Mac</h3>
 <p>If you're signed in to LINE on this Mac, you can also choose File → Import from LINE… (⌘⇧I) → Import from LINE for Mac. End any LINE call, keep the screen unlocked, and click “I’m not on a call — continue”. Existing history is kept, and newly added chats are set to Don't Share with AI.</p>
@@ -1100,12 +1100,15 @@ body {
 </div>
 </section>
 <section id="pricing" aria-labelledby="pricing-title">
-<h2 id="pricing-title" class="section-title">Free and paid features</h2>
+<h2 id="pricing-title" class="section-title">Pricing</h2>
+<p>ChatArchive is a <strong>one-time purchase of US$6</strong> (no subscription). When you buy it, you receive the download and a license key. Enter the license key in ChatArchive's Activate License screen and every feature is available, including:</p>
 <ul>
-<li><strong>Free:</strong> importing from the iCloud backup or LINE for Mac (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
-<li><strong>Paid version:</strong> AI access (MCP), daily auto import, daily Markdown, exporting all chats (text and HTML), Markdown (ZIP) export</li>
+<li>Importing from the iCloud backup or LINE for Mac (including adding new messages), reading and full-text search</li>
+<li>Daily auto import and daily Markdown</li>
+<li>AI access (MCP)</li>
+<li>Exporting one chat or all chats (text and HTML), and Markdown (ZIP) export</li>
 </ul>
-<p>Buy from the <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad product page</a>, then enter the license key you receive in ChatArchive's Activate License screen. See <a href="/ChatArchive-support/manual/en/#license">Purchase and license activation</a>. Requires macOS 14.0 or later.</p>
+<p>Buy from the <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad product page</a>. See <a href="/ChatArchive-support/manual/en/#license">Purchase and license activation</a>. Requires macOS 14.0 or later.</p>
 </section>
 <section id="privacy" aria-labelledby="privacy-title">
 <h2 id="privacy-title" class="section-title">Local storage and network activity</h2>
@@ -1124,7 +1127,7 @@ body {
 <details class="faq-item"><summary>Does it work with LINE on Android?</summary><div class="faq-answer"><p>No. ChatArchive reads the chat backup that LINE on iPhone saves to iCloud. Android (Google Drive) backups and whole-device iPhone backups made in Finder are not supported.</p></div></details>
 <details class="faq-item"><summary>Will importing again erase my current history?</summary><div class="faq-answer"><p>No. Since 2.1, imports add only new messages and never create duplicates. Messages deleted on the iPhone, or missing from the backup, stay in ChatArchive. History imported with 2.0 is matched and kept.</p></div></details>
 <details class="faq-item"><summary>chatarchive doesn't appear in my AI app</summary><div class="faq-answer"><p>Quit the AI app completely and reopen it, and check that the path you set matches where ChatArchive actually is. If ChatArchive is not in Applications, or you moved or renamed it, the path is different. Remove the server and set it up again.</p></div></details>
-<details class="faq-item"><summary>The AI says "This is a paid feature"</summary><div class="faq-answer"><p>Activate your license in ChatArchive's License Management, then open ChatArchive once. If you get "ChatArchive database not found", import your chat history first.</p></div></details>
+<details class="faq-item"><summary>The AI says "This is a paid feature"</summary><div class="faq-answer"><p>This appears when your license has not been activated yet. Enter the license key you received with your purchase in ChatArchive's License Management, then open ChatArchive once. If you get "ChatArchive database not found", import your chat history first.</p></div></details>
 <details class="faq-item"><summary>I don't want the AI to see a certain chat</summary><div class="faq-answer"><p>Set that chat to Don't Share with AI in the chat list. It is removed from every MCP tool (including search) and from the daily Markdown.</p></div></details>
 <details class="faq-item"><summary>Are photos and videos saved?</summary><div class="faq-answer"><p>No. Photos, videos, audio and files are shown as type labels; the files themselves are not saved. ChatArchive is for reading, searching and asking AI about the text of your chats.</p></div></details>
 </div>

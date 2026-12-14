@@ -1008,7 +1008,7 @@ body {
                     <li><a href="#chatarchive">ChatArchiveでMacに保存する手順</a></li>
                     <li><a href="#daily">毎日の自動取り込みと日別Markdown</a></li>
                     <li><a href="#usage">保存したトークの活用</a></li>
-                    <li><a href="#pricing">無料でできること・有料版</a></li>
+                    <li><a href="#pricing">料金</a></li>
                     <li><a href="#privacy">プライバシー</a></li>
                     <li><a href="#faq">よくある質問</a></li>
                 </ol>
@@ -1097,8 +1097,8 @@ body {
                 <p><strong>注意:</strong> この方法はmacOSとLINEのバージョンやビルドに大きく左右され、アップデートで使えなくなることがあります。動作を確認した環境は、2026年12月3日時点の Apple Silicon（M3 Ultra）/ macOS 27.0.1 / LINE 26.6.0（build 4004）です。ほかの環境での動作は保証できません。読み込めるのはMac版LINEに残っているデータだけで、削除済みの履歴やiPhoneにしかない履歴は戻りません。iCloudから読み込んだ履歴とは自動でまとめられず、新しく読み込んだチャットは最初「AI に渡さない」に設定されます。</p>
             </div>
 
-            <h2 id="daily">4. 毎日の自動取り込みと日別Markdown（有料版）</h2>
-            <p>手で読み込むのを忘れても、有料版なら毎日自動で取り込めます。設定（⌘,）の<strong>「自動化と AI」</strong>タブにある<strong>「毎日の自動取り込み」</strong>で、<strong>「毎日自動で iCloud バックアップから取り込む」</strong>をオンにし、<strong>「実行時刻」</strong>を選びます。</p>
+            <h2 id="daily">4. 毎日の自動取り込みと日別Markdown</h2>
+            <p>ライセンス認証を済ませておけば、手で読み込むのを忘れても毎日自動で取り込めます。設定（⌘,）の<strong>「自動化と AI」</strong>タブにある<strong>「毎日の自動取り込み」</strong>で、<strong>「毎日自動で iCloud バックアップから取り込む」</strong>をオンにし、<strong>「実行時刻」</strong>を選びます。</p>
             <ul>
                 <li>小さな補助プログラムが1時間ごとに確認し、Macが起動していれば設定時刻を過ぎたあとに取り込みます。そのため、最大1時間ほど遅れることがあります。</li>
                 <li>iCloudのバックアップが前回から変わっていなければ、何もしません。</li>
@@ -1111,9 +1111,9 @@ body {
             <h3>全トークを横断して検索</h3>
             <p>全文検索を使えば、全トークルームをまとめて検索できます。「あの店の名前なんだっけ？」「去年の旅行の日程は？」といった情報も、すぐに見つかります。スタンプも画像で表示されます。</p>
             <h3>HTML・Markdownに書き出す</h3>
-            <p><strong>「ファイル → HTML・Markdown に書き出す…」</strong>から、ブラウザで読めるHTML（スタンプ画像入り）か、1チャット1ファイルのMarkdown（ZIP、Obsidian向け）で書き出せます。1つのチャットのHTML書き出しは無料、全チャットのHTMLとMarkdown（ZIP）は有料版の機能です。</p>
+            <p><strong>「ファイル → HTML・Markdown に書き出す…」</strong>から、ブラウザで読めるHTML（スタンプ画像入り）か、1チャット1ファイルのMarkdown（ZIP、Obsidian向け）で書き出せます。全チャットのHTMLとMarkdown（ZIP）の書き出しは、ライセンス認証のあとに使えます。</p>
             <h3>AIに聞く（Claude・Codex）</h3>
-            <p>有料版では、ChatArchiveに内蔵されたMCPサーバーを通じて、AIアシスタントが保存したトークを読めるようになります。対応しているのは Claude Desktop、Claude Code、Codex（CLIとCodexアプリ）で、設定方法は「自動化と AI」に表示されます。AIができるのはチャット一覧・メッセージの読み取り・全文検索・1日分の会話の読み取り・同期状態の確認で、データを書き換えることはありません。</p>
+            <p>ライセンス認証のあとは、ChatArchiveに内蔵されたMCPサーバーを通じて、AIアシスタントが保存したトークを読めるようになります。対応しているのは Claude Desktop、Claude Code、Codex（CLIとCodexアプリ）で、設定方法は「自動化と AI」に表示されます。AIができるのはチャット一覧・メッセージの読み取り・全文検索・1日分の会話の読み取り・同期状態の確認で、データを書き換えることはありません。</p>
             <p>たとえば、こんなふうに聞けます。</p>
             <ul>
                 <li>「昨日の LINE の会話を要約して」</li>
@@ -1125,12 +1125,14 @@ body {
             </div>
             <p><a href="/ChatArchive-support/blog/line-backup-notebooklm.html">→ 書き出したトーク履歴をNotebookLMで分析する方法</a></p>
 
-            <h2 id="pricing">6. 無料でできること・有料版</h2>
+            <h2 id="pricing">6. 料金</h2>
+            <p>ChatArchiveは <strong>US$6の買い切り</strong>です（月額なし）。<a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroadの商品ページ</a>で購入すると、ダウンロードとライセンスキーが届きます。ライセンスキーをChatArchiveの「ライセンス認証」に入力すると、次のものを含むすべての機能が使えます。</p>
             <ul>
-                <li><strong>無料:</strong> iCloudバックアップからの読み込み（新しいメッセージの追加を含む）、閲覧、全文検索、1つのチャットのテキスト保存・HTML書き出し</li>
-                <li><strong>有料版:</strong> AIアシスタント連携（MCP）、毎日の自動取り込み、日別Markdown、全チャットの書き出し（テキスト・HTML）、Markdown（ZIP）書き出し</li>
+                <li>iCloudバックアップからの読み込み（新しいメッセージの追加を含む）、閲覧、全文検索</li>
+                <li>毎日の自動取り込み、日別Markdown</li>
+                <li>AIアシスタント連携（MCP）</li>
+                <li>チャットの書き出し（1つのチャット・全チャット、テキスト・HTML）、Markdown（ZIP）書き出し</li>
             </ul>
-            <p>有料版は <strong>US$6の買い切り</strong>です。<a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroadの商品ページ</a>で購入し、届いたライセンスキーをChatArchiveの「ライセンス認証」に入力します。</p>
 
             <h2 id="privacy">7. プライバシー</h2>
             <p>トーク履歴はMacの中（<code>~/Library/Application Support/ChatArchive/</code>）に保存され、ChatArchiveがどこかへアップロードすることはありません。保存場所は「ファイル → 保存先を Finder で表示」で開けます。</p>
@@ -1153,9 +1155,9 @@ body {
             <h3>Q: 写真や動画も保存されますか？</h3>
             <p>スタンプは画像で表示されますが、写真や動画などのファイルそのものは保存されません。トークの中では「[画像]」のように、種類だけが表示されます。</p>
             <h3>Q: どのくらい頻繁に読み込めばいいですか？</h3>
-            <p>iPhoneのLINEで「自動バックアップ」をオンにしておき、有料版の「毎日の自動取り込み」を使えば、手で読み込む必要はありません。無料で使う場合は、ときどき「iCloud バックアップから読み込む」を押してください。前回からの差分だけが追加されます。</p>
-            <h3>Q: 無料で試せますか？</h3>
-            <p>はい。iCloudバックアップからの読み込み、閲覧、全文検索は無料で使えます。自動取り込みやAI連携、全チャットの書き出しを使うときに、有料版（US$6）を購入してください。</p>
+            <p>iPhoneのLINEで「自動バックアップ」をオンにしておき、「毎日の自動取り込み」を使えば、手で読み込む必要はありません。自動取り込みを使わない場合は、ときどき「iCloud バックアップから読み込む」を押してください。前回からの差分だけが追加されます。</p>
+            <h3>Q: 料金はいくらですか？</h3>
+            <p>US$6の買い切りです（月額なし）。購入すると、ダウンロードとライセンスキーが届きます。ライセンスキーをChatArchiveの「ライセンス認証」に入力すると、自動取り込み・日別Markdown・AI連携（MCP）・全チャットの書き出しを含むすべての機能が使えます。</p>
 
             <h2>関連記事</h2>
             <ul>

@@ -1023,7 +1023,7 @@ body {
                     <li><a href="#chatarchive">用 ChatArchive 把聊天記錄保存到 Mac</a></li>
                     <li><a href="#daily">每日自動匯入與每日 Markdown</a></li>
                     <li><a href="#usage">保存後可以怎麼活用</a></li>
-                    <li><a href="#pricing">免費功能與付費功能</a></li>
+                    <li><a href="#pricing">價格</a></li>
                     <li><a href="#privacy">隱私權</a></li>
                     <li><a href="#faq">常見問題</a></li>
                 </ol>
@@ -1121,14 +1121,14 @@ body {
             </div>
 
             <h3>從 Mac 版 LINE 匯入（視環境而定）</h3>
-            <p>如果您也在 Mac 上使用 LINE，可以選擇<strong>「檔案 &rarr; 從 LINE 匯入…」</strong>（&#8984;&#8679;I）&rarr;<strong>「從 LINE for Mac 匯入」</strong>（免費）。請在 Mac 上登入 LINE、結束 LINE 通話並保持螢幕解鎖，出現確認時按<strong>「目前未通話，繼續」</strong>。若 macOS 要求檔案存取權限，請允許（「系統設定」&rarr;「隱私權與安全性」&rarr;「檔案與檔案夾」）。</p>
+            <p>如果您也在 Mac 上使用 LINE，可以選擇<strong>「檔案 &rarr; 從 LINE 匯入…」</strong>（&#8984;&#8679;I）&rarr;<strong>「從 LINE for Mac 匯入」</strong>。請在 Mac 上登入 LINE、結束 LINE 通話並保持螢幕解鎖，出現確認時按<strong>「目前未通話，繼續」</strong>。若 macOS 要求檔案存取權限，請允許（「系統設定」&rarr;「隱私權與安全性」&rarr;「檔案與檔案夾」）。</p>
 
             <div class="info-box warning">
                 <p><strong>注意：</strong>此方式高度取決於 macOS 與 LINE 的版本及組建，更新後可能無法使用。已於 2026年12月3日 在 Apple Silicon（M3 Ultra）／macOS 27.0.1／LINE 26.6.0（組建4004）實機確認，不保證其他環境。只能讀取 Mac 版 LINE 中仍存在的資料 &#8212; 無法還原已刪除的記錄，也無法取得只在 iPhone 上的記錄。以此方式匯入的聊天不會自動與 iCloud 匯入的記錄合併，新聊天預設為「不提供給 AI」。</p>
             </div>
 
-            <h2 id="daily">4. 每日自動匯入與每日 Markdown（付費）</h2>
-            <p>使用付費版，就不必記得手動匯入。開啟設定（&#8984;,）&rarr;<strong>「自動化與 AI」</strong>，在<strong>「每日自動匯入」</strong>中打開<strong>「每天自動從 iCloud 備份匯入」</strong>，並在<strong>「執行時間」</strong>選擇時間。</p>
+            <h2 id="daily">4. 每日自動匯入與每日 Markdown</h2>
+            <p>啟用授權後，就不必記得手動匯入。開啟設定（&#8984;,）&rarr;<strong>「自動化與 AI」</strong>，在<strong>「每日自動匯入」</strong>中打開<strong>「每天自動從 iCloud 備份匯入」</strong>，並在<strong>「執行時間」</strong>選擇時間。</p>
             <ul>
                 <li>一個小型輔助程式每小時檢查一次，只要 Mac 開機，超過設定時間後就會執行 &#8212; 因此最多可能延遲約 1 小時。</li>
                 <li>如果 iCloud 備份與上次相比沒有變化，就不會做任何事。</li>
@@ -1144,10 +1144,10 @@ body {
             <p>全文搜尋會同時搜尋所有聊天室。朋友推薦過的餐廳、去年的旅行日期 &#8212; 幾秒就能找到。貼圖也會以圖片顯示。</p>
 
             <h3>匯出為 HTML 或 Markdown</h3>
-            <p>使用<strong>「檔案 &rarr; 匯出為 HTML／Markdown…」</strong>，可將聊天儲存為任何瀏覽器都能開啟的 HTML（內嵌貼圖），或打包成 ZIP 的 Markdown（每個聊天一個 .md 檔，可直接用於 Obsidian）。將單一聊天匯出為 HTML 為免費功能；匯出所有聊天為 HTML 及 Markdown（ZIP）匯出為付費功能。</p>
+            <p>使用<strong>「檔案 &rarr; 匯出為 HTML／Markdown…」</strong>，可將聊天儲存為任何瀏覽器都能開啟的 HTML（內嵌貼圖），或打包成 ZIP 的 Markdown（每個聊天一個 .md 檔，可直接用於 Obsidian）。匯出所有聊天為 HTML 及 Markdown（ZIP）匯出，在啟用授權後即可使用。</p>
 
             <h3>向 AI 詢問您的聊天內容（Claude、Codex）</h3>
-            <p>付費版內建 MCP 伺服器，讓 AI 助理可以讀取您的聊天記錄。ChatArchive 在「自動化與 AI」中提供 Claude Desktop、Claude Code 與 Codex（CLI 及 Codex App）的設定方式。AI 可以列出聊天、讀取訊息、全文搜尋、讀取某一天的對話，以及查看同步狀態。全部為唯讀，不會更改您的資料。</p>
+            <p>ChatArchive 內建 MCP 伺服器（啟用授權後即可使用），讓 AI 助理可以讀取您的聊天記錄。ChatArchive 在「自動化與 AI」中提供 Claude Desktop、Claude Code 與 Codex（CLI 及 Codex App）的設定方式。AI 可以列出聊天、讀取訊息、全文搜尋、讀取某一天的對話，以及查看同步狀態。全部為唯讀，不會更改您的資料。</p>
             <p>可以這樣問：</p>
             <ul>
                 <li>「幫我摘要昨天的 LINE 對話。」</li>
@@ -1160,12 +1160,14 @@ body {
             </div>
             <p><a href="/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm.html">&#x2192; 用 NotebookLM 分析匯出的 LINE 聊天記錄</a></p>
 
-            <h2 id="pricing">6. 免費功能與付費功能</h2>
+            <h2 id="pricing">6. 價格</h2>
+            <p>ChatArchive 為<strong>一次買斷 US$6</strong>（無月費）。在 <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad 商品頁面</a>購買後，會收到下載檔案與授權碼。在 ChatArchive 的<strong>「授權啟用」</strong>畫面輸入授權碼後，即可使用所有功能，包括：</p>
             <ul>
-                <li><strong>免費：</strong>從 iCloud 備份或 Mac 版 LINE 匯入（包含新增訊息）、閱讀、全文搜尋、將單一聊天儲存為文字或 HTML</li>
-                <li><strong>付費版：</strong>AI 連動（MCP）、每日自動匯入、每日 Markdown、匯出所有聊天（文字與 HTML）、Markdown（ZIP）匯出</li>
+                <li>從 iCloud 備份或 Mac 版 LINE 匯入（包含新增訊息）、閱讀、全文搜尋</li>
+                <li>每日自動匯入與每日 Markdown</li>
+                <li>AI 連動（MCP）</li>
+                <li>匯出單一聊天或所有聊天（文字與 HTML）、Markdown（ZIP）匯出</li>
             </ul>
-            <p>付費版為<strong>一次買斷 US$6</strong>。請在 <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad 商品頁面</a>購買，再於 ChatArchive 的<strong>「授權啟用」</strong>畫面輸入收到的授權碼。</p>
 
             <h2 id="privacy">7. 隱私權</h2>
             <p>聊天記錄儲存在您的 Mac 上（<code>~/Library/Application Support/ChatArchive/</code>），ChatArchive 絕不會將其上傳到任何地方。若要開啟檔案夾，請選擇「檔案 &rarr; 在 Finder 中顯示儲存位置」。</p>
@@ -1193,10 +1195,10 @@ body {
             <p>貼圖會以圖片顯示，但照片與影片的檔案本身不會被保存，在聊天中會顯示為「[圖片]」等標記。</p>
 
             <h3>Q：應該多久匯入一次？</h3>
-            <p>在 iPhone 的 LINE 開啟「自動備份」，並使用付費版的每日自動匯入，就不必手動匯入。免費版則可不定期按「從 iCloud 備份匯入」 &#8212; 只會加入上次之後的變化。</p>
+            <p>在 iPhone 的 LINE 開啟「自動備份」，並使用每日自動匯入，就不必手動匯入。若不使用自動匯入，可不定期按「從 iCloud 備份匯入」 &#8212; 只會加入上次之後的變化。</p>
 
-            <h3>Q：可以免費試用嗎？</h3>
-            <p>可以。匯入、閱讀與全文搜尋都是免費的。需要自動匯入、AI 連動或匯出所有聊天時，再購買付費版（US$6）即可。</p>
+            <h3>Q：價格是多少？</h3>
+            <p>US$6 一次買斷（無月費）。購買後會收到下載檔案與授權碼。在 ChatArchive 的「授權啟用」畫面輸入授權碼後，即可使用自動匯入、每日 Markdown、AI 連動（MCP）、匯出所有聊天等所有功能。</p>
 
             <h2>相關文章</h2>
             <ul>

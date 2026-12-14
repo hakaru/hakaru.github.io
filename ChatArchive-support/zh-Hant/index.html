@@ -1066,7 +1066,7 @@ body {
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     下載
                 </a>
-                <a href="/ChatArchive-support/manual/zh-Hant/#license" class="btn-license">購買與啟用匯出授權</a>
+                <a href="/ChatArchive-support/manual/zh-Hant/#license" class="btn-license">購買與授權啟用</a>
             </div>
         </div>
 
@@ -1095,7 +1095,7 @@ body {
                 <a href="/ChatArchive-support/videos/zh-Hant/html.mp4">匯出 HTML <time datetime="PT16S">0:16</time></a>
             </div>
             <a class="film-playlist" href="https://www.youtube.com/playlist?list=PLdkW42o1Ev3E">在 YouTube 查看播放清單 <span aria-hidden="true">↗</span></a>
-            <p class="film-note">影片使用虛構對話。匯入、搜尋及單一聊天室的 HTML 匯出皆免費。</p>
+            <p class="film-note">影片使用虛構對話。ChatArchive 為 US$6 一次買斷，影片中的功能全部都能使用。</p>
         </section>
 
         <div class="content">
@@ -1116,7 +1116,7 @@ body {
 <p><strong>Codex</strong>（Codex CLI 與 ChatGPT 的 Codex App 皆可使用）</p>
 <pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
 <p>Claude Desktop 需要在設定檔中加入幾行內容，請參閱使用手冊的〈<a href="/ChatArchive-support/manual/zh-Hant/#ai-mcp">AI 助理連動（MCP）設定方法</a>〉。在 App 中開啟「設定」（⌘,）→「自動化與 AI」→<strong>「詳細設定方法…」</strong>，也能看到相同的步驟，並附上你實際的路徑與複製按鈕。</p>
-<p>AI 連動為付費版功能。向 AI 提問時，AI 讀取的對話內容會傳送給該 AI 的提供者（例如 Anthropic 或 OpenAI）。ChatArchive 本身不會傳送任何資料給這些公司。</p>
+<p>AI 連動在啟用授權後即可使用。向 AI 提問時，AI 讀取的對話內容會傳送給該 AI 的提供者（例如 Anthropic 或 OpenAI）。ChatArchive 本身不會傳送任何資料給這些公司。</p>
 </section>
 </div>
 
@@ -1140,7 +1140,7 @@ body {
 <div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>每日 Markdown</h3><p>每天一個檔案，以 <code>YYYY/MM/YYYY-MM-DD.md</code> 的形式寫入你選擇的資料夾，可直接用 Obsidian 等 App 閱讀。</p></div>
 <div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>聊天記錄絕不刪除</h3><p>之後的匯入只會新增。從備份中消失的訊息，以及舊版本匯入的記錄，都會保留下來。</p></div>
 </div>
-<p>小型背景輔助程式每小時檢查一次，超過設定時間後便執行匯入，因此最多可能比設定時間晚約一小時。若 iCloud 備份自上次執行後沒有變化，則不會進行任何動作。第一次使用時，macOS 可能會要求你在「登入項目」中允許。每日自動匯入與每日 Markdown 為付費版功能。</p>
+<p>小型背景輔助程式每小時檢查一次，超過設定時間後便執行匯入，因此最多可能比設定時間晚約一小時。若 iCloud 備份自上次執行後沒有變化，則不會進行任何動作。第一次使用時，macOS 可能會要求你在「登入項目」中允許。每日自動匯入與每日 Markdown 在啟用授權後即可使用。</p>
 </section>
 <section id="howto" aria-labelledby="howto-title">
 <h2 id="howto-title" class="section-title">開始使用</h2>
@@ -1148,7 +1148,7 @@ body {
 <div class="step"><div class="step-number">1</div><div class="step-content"><h3>在 iPhone 的 LINE 備份聊天記錄</h3><p>在 LINE 中點選「主頁」→ 設定（齒輪）→「聊天備份」→「立即備份」。同時開啟「自動備份」，隨時都能匯入最新的記錄。需要在 iPhone 的「設定」→（你的名稱）→ iCloud → iCloud 雲碟 中開啟 LINE。</p></div></div>
 <div class="step"><div class="step-number">2</div><div class="step-content"><h3>在 Mac 上開啟 iCloud 雲碟</h3><p>使用與 iPhone 相同的 Apple ID 登入，並在「系統設定」→（你的名稱）→ iCloud 中開啟 iCloud 雲碟。即使開啟了「最佳化 Mac 儲存空間」，ChatArchive 也會下載所需的檔案。</p></div></div>
 <div class="step"><div class="step-number">3</div><div class="step-content"><h3>匯入</h3><p>從「檔案 → 從 LINE 匯入…」或側邊欄的「從 LINE 匯入」開啟，按下「從 iCloud 備份匯入」。若找到多個備份，請選擇要使用的那一個。第一次可能需要幾分鐘，之後只會加入新的訊息。</p></div></div>
-<div class="step"><div class="step-number">4</div><div class="step-content"><h3>每日自動同步與 AI 連動（選用）</h3><p>在「設定」（⌘,）→「自動化與 AI」中，可以開啟每天在固定時間匯入新訊息的自動同步，也可以設定讓 Claude、Codex 等 AI 搜尋與查閱聊天記錄（MCP）。此為付費版功能。</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>每日自動同步與 AI 連動（選用）</h3><p>在「設定」（⌘,）→「自動化與 AI」中，可以開啟每天在固定時間匯入新訊息的自動同步，也可以設定讓 Claude、Codex 等 AI 搜尋與查閱聊天記錄（MCP）。兩者皆在啟用授權後即可使用。</p></div></div>
 </div>
 <h3>從 Mac 版 LINE 匯入</h3>
 <p>如果你在這台 Mac 上已登入 LINE，也可以選擇「檔案 → 從 LINE 匯入…」（⌘⇧I）→「從 LINE for Mac 匯入」。請先結束 LINE 通話、保持螢幕解鎖，再按「目前未通話，繼續」。既有的記錄會完整保留，新加入的聊天會預設為「不提供給 AI」。</p>
@@ -1164,12 +1164,15 @@ body {
 </div>
 </section>
 <section id="pricing" aria-labelledby="pricing-title">
-<h2 id="pricing-title" class="section-title">免費功能與付費功能</h2>
+<h2 id="pricing-title" class="section-title">價格</h2>
+<p>ChatArchive 為 <strong>US$6 一次買斷</strong>（無月費）。購買後會收到下載檔案與授權碼。在 ChatArchive 的「授權啟用」畫面輸入授權碼後，即可使用所有功能，包括：</p>
 <ul>
-<li><strong>免費：</strong>從 iCloud 備份或 Mac 版 LINE 匯入（包含新增訊息）、閱讀、全文搜尋、將單一聊天儲存為文字或 HTML</li>
-<li><strong>付費版：</strong>AI 連動（MCP）、每日自動匯入、每日 Markdown、匯出所有聊天（文字與 HTML）、Markdown（ZIP）匯出</li>
+<li>從 iCloud 備份或 Mac 版 LINE 匯入（包含新增訊息）、閱讀、全文搜尋</li>
+<li>每日自動匯入與每日 Markdown</li>
+<li>AI 連動（MCP）</li>
+<li>匯出單一聊天或所有聊天（文字與 HTML）及 Markdown（ZIP）匯出</li>
 </ul>
-<p>請在 <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad 商品頁面</a>購買，再於 ChatArchive 的「授權啟用」畫面輸入收到的授權碼。請參閱〈<a href="/ChatArchive-support/manual/zh-Hant/#license">購買與授權啟用</a>〉。需要 macOS 14.0 或以上版本。</p>
+<p>請在 <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad 商品頁面</a>購買。請參閱〈<a href="/ChatArchive-support/manual/zh-Hant/#license">購買與授權啟用</a>〉。需要 macOS 14.0 或以上版本。</p>
 </section>
 <section id="privacy" aria-labelledby="privacy-title">
 <h2 id="privacy-title" class="section-title">本機儲存與網路連線</h2>
@@ -1188,7 +1191,7 @@ body {
 <details class="faq-item"><summary>支援 Android 版 LINE 嗎？</summary><div class="faq-answer"><p>不支援。ChatArchive 讀取的是 iPhone 版 LINE 存到 iCloud 的聊天備份。不支援 Android（Google 雲端硬碟）備份，以及用 Finder 製作的 iPhone 整機備份。</p></div></details>
 <details class="faq-item"><summary>再次匯入會清除目前的聊天記錄嗎？</summary><div class="faq-answer"><p>不會。從 2.1 版起，匯入只會加入新訊息，也不會產生重複。在 iPhone 上刪除的訊息或備份中沒有的訊息，都會保留在 ChatArchive 中。以 2.0 版匯入的記錄也會被比對並保留。</p></div></details>
 <details class="faq-item"><summary>AI App 中沒有出現 chatarchive</summary><div class="faq-answer"><p>請完全結束 AI App 再重新開啟，並確認設定的路徑與 ChatArchive 實際所在的位置相同。若 ChatArchive 不在「應用程式」資料夾中，或你移動、重新命名了它，路徑就會不同。請先移除伺服器，再重新設定。</p></div></details>
-<details class="faq-item"><summary>AI 回覆「這是付費功能」</summary><div class="faq-answer"><p>請在 ChatArchive 的「授權管理」中啟用授權，然後開啟 ChatArchive 一次。若出現「ChatArchive database not found」，請先匯入聊天記錄。</p></div></details>
+<details class="faq-item"><summary>AI 回覆「這是付費功能」</summary><div class="faq-answer"><p>這是尚未啟用授權時出現的訊息。請在 ChatArchive 的「授權管理」中輸入購買時收到的授權碼並啟用授權，然後開啟 ChatArchive 一次。若出現「ChatArchive database not found」，請先匯入聊天記錄。</p></div></details>
 <details class="faq-item"><summary>不想讓 AI 看到某個聊天</summary><div class="faq-answer"><p>在聊天列表中將該聊天設為「不提供給 AI」。它會從所有 MCP 工具（包含搜尋）以及每日 Markdown 中排除。</p></div></details>
 <details class="faq-item"><summary>照片和影片會被保存嗎？</summary><div class="faq-answer"><p>不會。照片、影片、語音與檔案只會顯示類型標籤，檔案本身不會保存。ChatArchive 的用途是閱讀、搜尋聊天文字，以及向 AI 詢問聊天內容。</p></div></details>
 </div>

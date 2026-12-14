@@ -1072,7 +1072,7 @@ body {
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     ダウンロード
                 </a>
-                <a href="/ChatArchive-support/manual/ja/#license" class="btn-license">購入とエクスポートライセンスの認証</a>
+                <a href="/ChatArchive-support/manual/ja/#license" class="btn-license">購入とライセンスの認証</a>
             </div>
         </div>
 
@@ -1099,7 +1099,7 @@ body {
                 <a href="/ChatArchive-support/videos/ja/html.mp4">HTML保存 <time datetime="PT16S">0:16</time></a>
             </div>
             <a class="film-playlist" href="https://www.youtube.com/playlist?list=PLMjUsx4nbi9I">YouTube で再生リストを見る <span aria-hidden="true">↗</span></a>
-            <p class="film-note">架空のトークを使った操作例です。読み込みと検索、1件ずつのHTML保存は無料です。</p>
+            <p class="film-note">架空のトークを使った操作例です。ChatArchive は US$6 の買い切りで、ここに映っている機能はすべて使えます。</p>
         </section>
 
         <div class="content">
@@ -1120,7 +1120,7 @@ body {
 <p><strong>Codex</strong>（Codex CLI と ChatGPT の Codex アプリの両方で使えます）</p>
 <pre style="overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:12px 14px;margin:0 0 16px"><code>codex mcp add chatarchive -- /Applications/ChatArchive.app/Contents/Helpers/chatarchive mcp</code></pre>
 <p>Claude Desktop は設定ファイルに数行を追加します。手順はマニュアルの<a href="/ChatArchive-support/manual/ja/#ai-mcp">AI アシスタント連携（MCP）の設定方法</a>を見てください。アプリの設定（⌘,）→「自動化と AI」→<strong>「詳しい設定方法…」</strong>でも、実際のパス入りの手順をコピーできます。</p>
-<p>AI 連携は有料版の機能です。AI に質問したとき、AI が読み取った会話の内容はその AI の提供元（Anthropic や OpenAI など）に送られます。ChatArchive 自体がそれらの会社へデータを送ることはありません。</p>
+<p>AI 連携は、ライセンス認証のあとに使えます。AI に質問したとき、AI が読み取った会話の内容はその AI の提供元（Anthropic や OpenAI など）に送られます。ChatArchive 自体がそれらの会社へデータを送ることはありません。</p>
 </section>
 </div>
 
@@ -1144,7 +1144,7 @@ body {
 <div class="feature-card"><div class="feature-icon">&#x1F4C5;</div><h3>日別 Markdown</h3><p>選んだフォルダへ <code>YYYY/MM/YYYY-MM-DD.md</code> の形で 1 日 1 ファイルを書き出します。Obsidian などでそのまま読めます。</p></div>
 <div class="feature-card"><div class="feature-icon">&#x1F6E1;</div><h3>履歴は消えない</h3><p>2 回目からは追加だけ。バックアップから消えたメッセージや、以前の版で取り込んだ履歴も削除しません。</p></div>
 </div>
-<p>自動取り込みは、裏で動く小さな補助プログラムが 1 時間ごとに確認し、設定時刻を過ぎていれば実行します。そのため設定時刻から最大 1 時間ほど遅れることがあります。iCloud のバックアップが前回から変わっていなければ、何もしません。初回はシステム設定の「ログイン項目」で許可を求められる場合があります。自動取り込みと日別 Markdown は有料版の機能です。</p>
+<p>自動取り込みは、裏で動く小さな補助プログラムが 1 時間ごとに確認し、設定時刻を過ぎていれば実行します。そのため設定時刻から最大 1 時間ほど遅れることがあります。iCloud のバックアップが前回から変わっていなければ、何もしません。初回はシステム設定の「ログイン項目」で許可を求められる場合があります。自動取り込みと日別 Markdown は、ライセンス認証のあとに使えます。</p>
 </section>
 <section id="howto" aria-labelledby="howto-title">
 <h2 id="howto-title" class="section-title">はじめかた</h2>
@@ -1152,7 +1152,7 @@ body {
 <div class="step"><div class="step-number">1</div><div class="step-content"><h3>iPhone の LINE でトークをバックアップ</h3><p>LINE の「ホーム」→ 設定（歯車）→「トークのバックアップ」→「今すぐバックアップ」をタップします。「自動バックアップ」もオンにしておくと、いつでも最新の履歴を読み込めます。iPhone の設定 →（自分の名前）→ iCloud → iCloud Drive で、LINE がオンになっている必要があります。</p></div></div>
 <div class="step"><div class="step-number">2</div><div class="step-content"><h3>Mac で iCloud Drive をオン</h3><p>iPhone と同じ Apple ID でサインインし、システム設定 →（自分の名前）→ iCloud で iCloud Drive をオンにします。「Mac ストレージを最適化」がオンでも、必要なファイルは ChatArchive がダウンロードします。</p></div></div>
 <div class="step"><div class="step-number">3</div><div class="step-content"><h3>読み込む</h3><p>「ファイル → LINE から読み込む…」またはサイドバーの「LINE から読み込む」を開き、「iCloud バックアップから読み込む」を押します。バックアップ候補が複数ある場合は対象を選びます。初回は数分かかることがあります。2 回目からは新しいメッセージだけを追加します。</p></div></div>
-<div class="step"><div class="step-number">4</div><div class="step-content"><h3>毎日の自動同期と AI 連携（任意）</h3><p>設定（⌘,）の「自動化と AI」で、毎日決まった時刻に新しいメッセージを取り込む自動同期をオンにできます。Claude や Codex などの AI からトーク履歴を検索・参照する設定（MCP）もここで行えます。有料版の機能です。</p></div></div>
+<div class="step"><div class="step-number">4</div><div class="step-content"><h3>毎日の自動同期と AI 連携（任意）</h3><p>設定（⌘,）の「自動化と AI」で、毎日決まった時刻に新しいメッセージを取り込む自動同期をオンにできます。Claude や Codex などの AI からトーク履歴を検索・参照する設定（MCP）もここで行えます。どちらもライセンス認証のあとに使えます。</p></div></div>
 </div>
 <h3>Mac 版 LINE から読み込む</h3>
 <p>このMacでLINEにログインしている場合は、「ファイル → LINE から読み込む…」（⌘⇧I）→「LINE for Mac から読み込む」でも読み込めます。LINEの通話を終了し、画面のロックを解除したまま、「通話していないので続ける」を押してください。既存の履歴は保持され、新しく追加されたチャットは「AI に渡さない」設定になります。</p>
@@ -1168,12 +1168,15 @@ body {
 </div>
 </section>
 <section id="pricing" aria-labelledby="pricing-title">
-<h2 id="pricing-title" class="section-title">無料でできること・有料版でできること</h2>
+<h2 id="pricing-title" class="section-title">料金</h2>
+<p>ChatArchive は <strong>US$6 の買い切り</strong>です（月額なし）。購入すると、ダウンロードとライセンスキーが届きます。ライセンスキーを ChatArchive の「ライセンス認証」に入力すると、次のものを含むすべての機能が使えます。</p>
 <ul>
-<li><strong>無料：</strong>iCloud バックアップ・Mac 版 LINE からの読み込み（差分の追加を含む）、閲覧、全文検索、一つのチャットのテキスト保存・HTML 書き出し</li>
-<li><strong>有料版：</strong>AI アシスタント連携（MCP）、毎日の自動取り込み、日別 Markdown、全チャットの書き出し（テキスト・HTML）、Markdown（ZIP）書き出し</li>
+<li>iCloud バックアップ・Mac 版 LINE からの読み込み（差分の追加を含む）、閲覧、全文検索</li>
+<li>毎日の自動取り込みと日別 Markdown</li>
+<li>AI アシスタント連携（MCP）</li>
+<li>チャットの書き出し（一つのチャット・全チャット、テキスト・HTML）と Markdown（ZIP）書き出し</li>
 </ul>
-<p>購入は <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad の商品ページ</a>から行い、届いたライセンスキーを ChatArchive の「ライセンス認証」に入力します。詳しくは<a href="/ChatArchive-support/manual/ja/#license">購入とライセンスの認証</a>を見てください。動作環境は macOS 14.0 以降です。</p>
+<p>購入は <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad の商品ページ</a>から行います。詳しくは<a href="/ChatArchive-support/manual/ja/#license">購入とライセンスの認証</a>を見てください。動作環境は macOS 14.0 以降です。</p>
 </section>
 <section id="privacy" aria-labelledby="privacy-title">
 <h2 id="privacy-title" class="section-title">ローカル保存とネットワーク通信</h2>
@@ -1192,7 +1195,7 @@ body {
 <details class="faq-item"><summary>Android の LINE に対応していますか？</summary><div class="faq-answer"><p>いいえ。iPhone の LINE が iCloud に作るトークのバックアップを読み込みます。Android（Google ドライブ）のバックアップや、Finder で作る iPhone 全体のバックアップには対応していません。</p></div></details>
 <details class="faq-item"><summary>もう一度読み込むと、今の履歴は消えますか？</summary><div class="faq-answer"><p>消えません。2.1 からは新しいメッセージだけを追加し、同じメッセージを重複させません。iPhone 側で消えたメッセージや、バックアップに含まれないメッセージも ChatArchive には残ります。2.0 で取り込んだ履歴も照合して引き継ぎます。</p></div></details>
 <details class="faq-item"><summary>AI アプリに chatarchive が表示されません</summary><div class="faq-answer"><p>AI アプリを完全に終了してから起動し直し、設定したパスが ChatArchive の実際の場所と同じか確認してください。ChatArchive を「アプリケーション」以外に置いている場合や、移動・名前変更した場合は、パスが変わります。いったん解除して設定し直してください。</p></div></details>
-<details class="faq-item"><summary>AI が「有料機能です」と答えます</summary><div class="faq-answer"><p>ChatArchive の「ライセンス管理」でライセンスを認証し、ChatArchive を一度起動してください。「ChatArchive database not found」と出る場合は、先にトーク履歴を読み込んでください。</p></div></details>
+<details class="faq-item"><summary>AI が「有料機能です」と答えます</summary><div class="faq-answer"><p>ライセンスがまだ認証されていないときに出るメッセージです。ChatArchive の「ライセンス管理」で購入時に届いたライセンスキーを認証し、ChatArchive を一度起動してください。「ChatArchive database not found」と出る場合は、先にトーク履歴を読み込んでください。</p></div></details>
 <details class="faq-item"><summary>特定のトークを AI に見せたくありません</summary><div class="faq-answer"><p>チャット一覧でそのチャットを「AI に渡さない」にしてください。MCP のすべての機能（検索を含む）と日別 Markdown から除外されます。</p></div></details>
 <details class="faq-item"><summary>写真や動画も保存されますか？</summary><div class="faq-answer"><p>いいえ。写真・動画・音声・ファイルは種類のラベルとして表示され、本体は保存しません。ChatArchive はトークの文章を読み返し、検索し、AI に尋ねるためのアプリです。</p></div></details>
 </div>

@@ -1012,7 +1012,7 @@ body {
                     <li><a href="#chatarchive">Saving Your Chats to a Mac with ChatArchive</a></li>
                     <li><a href="#daily">Daily Auto Import and Daily Markdown</a></li>
                     <li><a href="#usage">What You Can Do with Your Archive</a></li>
-                    <li><a href="#pricing">Free and Paid Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
                     <li><a href="#privacy">Privacy</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ol>
@@ -1116,8 +1116,8 @@ body {
                 <p><strong>Note:</strong> This method depends heavily on the macOS and LINE version and build, and an update can break it. It was verified on December 3, 2026 with Apple Silicon (M3 Ultra) / macOS 27.0.1 / LINE 26.6.0 (build 4004). Other setups aren't guaranteed. It can only read what is still in LINE for Mac &#8212; it won't bring back deleted history or history that exists only on your iPhone. Chats imported this way aren't merged automatically with your iCloud imports, and new chats start out set to "Don't Share with AI."</p>
             </div>
 
-            <h2 id="daily">4. Daily Auto Import and Daily Markdown (Paid)</h2>
-            <p>With the paid version you don't have to remember to import. Open Settings (&#8984;,) &rarr; <strong>Automation &amp; AI</strong>, and under <strong>Daily Auto Import</strong> turn on <strong>Import from iCloud backup automatically every day</strong> and pick a time in <strong>Run at</strong>.</p>
+            <h2 id="daily">4. Daily Auto Import and Daily Markdown</h2>
+            <p>Once your license is activated, you don't have to remember to import. Open Settings (&#8984;,) &rarr; <strong>Automation &amp; AI</strong>, and under <strong>Daily Auto Import</strong> turn on <strong>Import from iCloud backup automatically every day</strong> and pick a time in <strong>Run at</strong>.</p>
             <ul>
                 <li>A small helper checks every hour and runs once the set time has passed, as long as your Mac is on &#8212; so it can be up to about an hour late.</li>
                 <li>If the iCloud backup hasn't changed since last time, it does nothing.</li>
@@ -1133,10 +1133,10 @@ body {
             <p>Full-text search looks through all your chat rooms together. That restaurant someone recommended, last year's travel dates &#8212; you'll find them in seconds. Stickers show up as images, too.</p>
 
             <h3>Export to HTML or Markdown</h3>
-            <p>Use <strong>File &rarr; Export to HTML / Markdown&hellip;</strong> to save chats as HTML you can open in any browser (with stickers embedded), or as Markdown in a ZIP with one .md file per chat, ready for Obsidian. Exporting a single chat to HTML is free; exporting all chats to HTML and Markdown (ZIP) export are paid features.</p>
+            <p>Use <strong>File &rarr; Export to HTML / Markdown&hellip;</strong> to save chats as HTML you can open in any browser (with stickers embedded), or as Markdown in a ZIP with one .md file per chat, ready for Obsidian. Exporting all chats to HTML and Markdown (ZIP) export work once your license is activated.</p>
 
             <h3>Ask an AI About Your Chats (Claude, Codex)</h3>
-            <p>The paid version includes a built-in MCP server that lets an AI assistant read your archive. ChatArchive shows setup instructions for Claude Desktop, Claude Code and Codex (CLI and the Codex app) under Automation &amp; AI. The AI can list chats, read messages, run full-text searches, read one day's conversations and check sync status. It is read-only and never changes your data.</p>
+            <p>ChatArchive includes a built-in MCP server, available once your license is activated, that lets an AI assistant read your archive. ChatArchive shows setup instructions for Claude Desktop, Claude Code and Codex (CLI and the Codex app) under Automation &amp; AI. The AI can list chats, read messages, run full-text searches, read one day's conversations and check sync status. It is read-only and never changes your data.</p>
             <p>You can ask things like:</p>
             <ul>
                 <li>"Summarize yesterday's LINE conversations."</li>
@@ -1149,12 +1149,14 @@ body {
             </div>
             <p><a href="/ChatArchive-support/en/blog/line-backup-notebooklm.html">&#x2192; How to Analyze Exported LINE Chats with NotebookLM</a></p>
 
-            <h2 id="pricing">6. Free and Paid Features</h2>
+            <h2 id="pricing">6. Pricing</h2>
+            <p>ChatArchive is a <strong>one-time purchase of US$6</strong> (no subscription). Buy it on the <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad product page</a> and you receive the download and a license key. Enter the license key under <strong>Activate License</strong> in ChatArchive and every feature is available, including:</p>
             <ul>
-                <li><strong>Free:</strong> importing from the iCloud backup (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
-                <li><strong>Paid:</strong> AI access (MCP), daily auto import, daily Markdown, exporting all chats (text and HTML), Markdown (ZIP) export</li>
+                <li>Importing from the iCloud backup (including adding new messages), reading, full-text search</li>
+                <li>Daily auto import and daily Markdown</li>
+                <li>AI access (MCP)</li>
+                <li>Exporting one chat or all chats (text and HTML), Markdown (ZIP) export</li>
             </ul>
-            <p>The paid version is a <strong>one-time purchase of US$6</strong>. Buy it on the <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad product page</a>, then enter the license key you receive under <strong>Activate License</strong> in ChatArchive.</p>
 
             <h2 id="privacy">7. Privacy</h2>
             <p>Your chat history is stored on your Mac (<code>~/Library/Application Support/ChatArchive/</code>), and ChatArchive never uploads it anywhere. To open the folder, choose File &rarr; Show Storage Location in Finder.</p>
@@ -1182,10 +1184,10 @@ body {
             <p>Stickers are shown as images, but photo and video files themselves aren't saved. In the chat, they appear as a label such as "[Image]".</p>
 
             <h3>Q: How often should I import?</h3>
-            <p>Turn on Auto backup in iPhone LINE and use the paid Daily Auto Import, and you won't need to import by hand. On the free version, click Import from iCloud Backup now and then &#8212; only what changed since last time is added.</p>
+            <p>Turn on Auto backup in iPhone LINE and use Daily Auto Import, and you won't need to import by hand. If you don't use auto import, click Import from iCloud Backup now and then &#8212; only what changed since last time is added.</p>
 
-            <h3>Q: Can I try it for free?</h3>
-            <p>Yes. Importing from the iCloud backup, reading and full-text search are free. Buy the paid version (US$6) when you want auto import, AI access or exporting all chats.</p>
+            <h3>Q: How much does it cost?</h3>
+            <p>US$6, one-time (no subscription). When you buy it, you receive the download and a license key. Enter the license key under Activate License in ChatArchive and every feature is available, including auto import, daily Markdown, AI access (MCP) and exporting all chats.</p>
 
             <h2>Related Articles</h2>
             <ul>
