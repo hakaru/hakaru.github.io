@@ -374,10 +374,10 @@ def main():
         with open(file_path, encoding="utf-8") as f:
             html = f.read()
 
-        # Skip if already transformed (unless --force is passed to
-        # re-apply the sidebar after a sidebar-config.json change).
-        force = "--force" in sys.argv
-        if "content-pane" in html and not force:
+        # Skip if already transformed. Re-running the transform would stack
+        # a second sidebar, content-pane and script on the page; to refresh
+        # sidebars after a sidebar-config.json change, run update-sidebar.py.
+        if "content-pane" in html:
             skipped += 1
             continue
 
