@@ -1,10 +1,12 @@
 /* Shared presentation for the 2026 concept collection in all 11 locales. */
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
-.collection-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 28px; }
+.container { padding-top: clamp(24px, 5vh, 60px); }
+.collection-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 20px; }
 .collection-nav a { display: inline-flex; align-items: center; min-height: 36px; font-size: 13px; }
 .collection-nav a[aria-current="page"] { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
-.collection-label { color: #a5c9ff; font-size: 13px; font-weight: 600; letter-spacing: .05em; margin-bottom: 8px; }
-.container > h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.25; overflow-wrap: anywhere; }
+.container > .badge { margin: 0 10px 0 0; }
+.collection-label { display: inline-block; margin: 0; color: #a5c9ff; font-size: 13px; font-weight: 600; letter-spacing: .05em; }
+.container > h1 { text-wrap: balance; font-size: clamp(28px, 5vw, 40px); line-height: 1.25; overflow-wrap: anywhere; }
 .container > .tagline { color: #fff; font-size: clamp(22px, 4vw, 30px); font-weight: 600; line-height: 1.45; margin: 20px 0; }
 .model-line { color: #a5c9ff; font-size: 14px; margin: 10px 0 16px; }
 .collection-intro { color: #c5cddd; max-width: 680px; }
@@ -24,5 +26,13 @@ a:focus-visible { outline: 3px solid #a5c9ff; outline-offset: 4px; }
     .collection-nav { gap: 4px 12px; }
     .collection-nav a { min-height: 44px; }
     .duo-features { grid-template-columns: 1fr; }
+}
+@media (max-width: 360px) {
+    .container { padding-top: 16px; }
+    .back-link { margin-bottom: 10px; }
+    .collection-nav { gap: 0 10px; margin-bottom: 10px; }
+    .container > .badge { margin-right: 6px; }
+    .collection-label { font-size: 12px; }
+    .container > h1 { margin-top: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

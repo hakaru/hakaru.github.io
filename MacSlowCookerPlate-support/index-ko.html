@@ -59,7 +59,10 @@ footer {
 }
 footer a { color: #888; }
   </style>
-  <link href="collection.css" rel="stylesheet"/>
+  <link href="collection.css?v=film" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
+  <link rel="stylesheet" href="/assets/trailers/cooking-plate.css"/>
+  <script defer src="/assets/trailers/trailers.js"></script>
   <link href="https://hakaru.net/MacSlowCookerPlate-support/index-ko" rel="canonical"/>
   <link href="https://hakaru.net/MacSlowCookerPlate-support/" hreflang="en" rel="alternate"/>
   <link href="https://hakaru.net/MacSlowCookerPlate-support/index-ja" hreflang="ja" rel="alternate"/>
@@ -123,6 +126,16 @@ footer a { color: #888; }
    <h1>
     MacSlowCooker Cooking Plate
    </h1>
+   <a class="film-cover plate-film" id="video" href="https://youtu.be/GKHAhsD3Nkc" data-trailer="MacSlowCooker Cooking Plate" data-close="닫기"
+      aria-label="패러디 영상 보기 · MacSlowCooker Cooking Plate · 영어 음성 · 영어 및 일본어 자막 · 3:00">
+    <img src="/assets/trailers/cooking-plate.webp" width="1440" height="810" alt="" fetchpriority="high"/>
+    <span>
+     <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+     <strong>패러디 영상 보기</strong>
+     <small>영어 음성 · 영어 및 일본어 자막</small>
+     <time datetime="PT3M">3:00</time>
+    </span>
+   </a>
    <p class="tagline">
     M5 Ultra. 맛도 로컬에서.
    </p>
@@ -132,7 +145,7 @@ footer a { color: #888; }
    <p class="collection-intro">
     M5 Max 또는 M5 Ultra Mac Studio를 위한 가상의 주방 가전. 로컬 LLM이 저녁 메뉴를 짜고, 그 위에는 무쇠 냄비를 상상합니다. 추론은 실제지만 조리 기능은 상상입니다.
    </p>
-   <img alt="MacSlowCooker Cooking Plate" class="product-img" height="1024" src="assets/cooking-plate-2026.png" width="1536"/>
+   <img alt="MacSlowCooker Cooking Plate" class="product-img" height="1024" loading="lazy" src="assets/cooking-plate-2026.png" width="1536"/>
    <h2 id="cluster" style="margin-top:36px">
     클러스터 에디션
    </h2>
