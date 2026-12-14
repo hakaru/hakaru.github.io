@@ -27,7 +27,12 @@
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
       frame.allowFullscreen = true
       frame.referrerPolicy = 'strict-origin-when-cross-origin'
-      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'
+      const embed = new URL('https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0')
+      if (link.dataset.captions) {
+        embed.searchParams.set('cc_lang_pref', link.dataset.captions)
+        embed.searchParams.set('cc_load_policy', '1')
+      }
+      frame.src = embed.href
       dialog.append(frame)
       dialog.showModal()
       event.preventDefault()

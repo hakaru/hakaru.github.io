@@ -48,11 +48,12 @@ h1 { margin: 36px 0 8px; }
 }
 .featured-film img { display: block; width: 100%; height: auto; }
 .featured-film-caption {
-    display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px;
+    display: grid; align-items: center; grid-template-columns: auto 1fr auto; column-gap: 10px;
     padding: 12px 16px; font-size: 13px; color: var(--muted);
 }
 .featured-film-caption strong { font-size: 15px; color: var(--text); }
-.featured-film-caption time { margin-left: auto; font-variant-numeric: tabular-nums; }
+.featured-film-caption > span { grid-row: 2; grid-column: 2 / -1; text-wrap: balance; }
+.featured-film-caption time { grid-row: 1; grid-column: 3; font-variant-numeric: tabular-nums; }
 .featured-film:hover strong { color: var(--accent); }
 .featured-film:hover { background: #25334a; }
 @media (min-width: 760px) {
@@ -66,7 +67,7 @@ h1 { margin: 36px 0 8px; }
     .featured-film { grid-area: 2 / 2 / 4 / 3; width: 100%; margin: 0; align-self: center; }
 }
 @media (max-width: 360px) {
-    .featured-film-caption { gap: 4px 6px; font-size: 12px; padding: 12px; }
+    .featured-film-caption { column-gap: 6px; font-size: 12px; padding: 12px; }
     .featured-film-caption strong { font-size: 14px; }
 }
 .new-apps {
