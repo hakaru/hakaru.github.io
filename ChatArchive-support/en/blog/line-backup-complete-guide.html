@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The Complete Guide to Backing Up All LINE Chat History on Mac</title>
-    <meta name="description" content="Learn how to back up all your LINE chat history on Mac at once. Compare standard export vs ChatArchive bulk backup.">
-    <meta property="og:title" content="The Complete Guide to Backing Up All LINE Chat History on Mac">
-    <meta property="og:description" content="Learn how to back up all your LINE chat history on Mac at once. Compare standard export methods with ChatArchive's one-click bulk backup.">
+    <title>The Complete Guide to Backing Up All LINE Chat History on Mac (2026, iCloud Backup)</title>
+    <meta name="description" content="How to keep your iPhone LINE chat history on your Mac for good: why LINE's own backup isn't an archive, importing from the iCloud backup with ChatArchive, daily auto import, daily Markdown and AI access.">
+    <meta property="og:title" content="The Complete Guide to Backing Up All LINE Chat History on Mac (2026, iCloud Backup)">
+    <meta property="og:description" content="How to keep your iPhone LINE chat history on your Mac for good: why LINE's own backup isn't an archive, importing from the iCloud backup with ChatArchive, daily auto import, daily Markdown and AI access.">
     <meta property="og:type" content="article">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -19,13 +19,13 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "The Complete Guide to Backing Up All LINE Chat History on Mac",
+        "headline": "The Complete Guide to Backing Up All LINE Chat History on Mac (2026, iCloud Backup)",
         "datePublished": "2026-03-08",
-        "dateModified": "2026-03-08",
+        "dateModified": "2026-12-14",
         "author": { "@type": "Person", "name": "hakaru" },
         "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide.html" },
-        "description": "Learn how to back up all your LINE chat history on Mac at once. Compare standard export vs ChatArchive bulk backup.",
+        "description": "How to keep your iPhone LINE chat history on your Mac for good: why LINE's own backup isn't an archive, importing from the iCloud backup with ChatArchive, daily auto import, daily Markdown and AI access.",
         "inLanguage": "en"
     }
     </script>
@@ -432,6 +432,11 @@ body {
 
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/th/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide">
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -993,209 +998,194 @@ body {
                 <a href="/ChatArchive-support/en/">Home</a> &gt; <a href="/ChatArchive-support/en/blog/">Blog</a> &gt; Complete Guide to Backing Up LINE Chat History
             </nav>
             <h1>The Complete Guide to Backing Up All LINE Chat History on Mac</h1>
-            <p class="article-meta">Published: March 8, 2026 &middot; Reading time: 8 min</p>
+            <p class="article-meta">Published: March 8, 2026 &middot; Updated: December 14, 2026 &middot; Reading time: 10 min</p>
         </div>
         <div class="content">
-            <p>Your LINE chat history is a record of your daily life &#8212; casual conversations with family, travel plans with friends, important work discussions. Losing all of that in an instant would be devastating.</p>
-            <p>Yet it happens more often than you might think. <strong>Failed backups during phone transfers</strong>, <strong>account suspensions or hijacking</strong>, and <strong>device failures</strong> can all wipe out years of chat history. LINE's built-in backup options have significant limitations, and there is no official way to bulk-backup all your chats at once.</p>
-            <p>This guide covers LINE's standard backup methods, explains their limitations, and walks you through <strong>how to back up all your LINE chat history on Mac in one step</strong> using ChatArchive.</p>
+            <p>Your LINE chat history is a record of your daily life &#8212; casual conversations with family, travel plans with friends, important work discussions. Losing all of that at once would be hard to recover from.</p>
+            <p>And it happens more often than you might think. <strong>Failed backups during phone transfers</strong>, <strong>account suspensions or hijacking</strong>, and <strong>broken phones</strong> can all wipe out years of messages. This guide explains why LINE's own backup isn't a long-term archive, and walks you through <strong>keeping your iPhone LINE chats on your Mac</strong> with ChatArchive.</p>
 
             <nav class="toc">
                 <h2>Table of Contents</h2>
                 <ol>
                     <li><a href="#risk">The Risk of Losing LINE Chat History</a></li>
-                    <li><a href="#standard">LINE's Standard Backup Methods and Their Limits</a></li>
-                    <li><a href="#difficulty">Why Bulk Backup Is Difficult</a></li>
-                    <li><a href="#chatarchive">Step-by-Step: Bulk Backup with ChatArchive</a></li>
-                    <li><a href="#usage">How to Use Your Backup Data</a></li>
-                    <li><a href="#privacy">Privacy and Security</a></li>
+                    <li><a href="#standard">Where LINE's Built-in Backup Falls Short</a></li>
+                    <li><a href="#chatarchive">Saving Your Chats to a Mac with ChatArchive</a></li>
+                    <li><a href="#daily">Daily Auto Import and Daily Markdown</a></li>
+                    <li><a href="#usage">What You Can Do with Your Archive</a></li>
+                    <li><a href="#pricing">Free and Paid Features</a></li>
+                    <li><a href="#privacy">Privacy</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ol>
             </nav>
 
             <h2 id="risk">1. The Risk of Losing LINE Chat History</h2>
-            <p>You might think "it won't happen to me," but the risk of losing LINE chat history is more common than you'd expect.</p>
+            <p>You might think "it won't happen to me," but there are plenty of ordinary ways to lose your chats.</p>
 
             <h3>Phone Transfers and Device Failures</h3>
-            <p>When switching from iPhone to Android (or vice versa), only the last 14 days of chat history can be transferred. If your phone gets water-damaged or stops working, any messages received after your last backup are gone forever.</p>
+            <p>When switching between iPhone and Android, only the last 14 days of chat history carry over. If your phone gets water-damaged or stops working, anything that arrived after your last backup is gone.</p>
 
             <h3>Account Suspension or Hijacking</h3>
-            <p>If LINE determines that your account has violated its terms of service, your account may be suspended and you'll lose access to all chat history. If your account is hijacked and the password is changed, you may not even be able to log in.</p>
+            <p>If LINE decides your account has violated its terms, it may be suspended and you lose access to your chats. If someone takes over your account and changes the password, you may not be able to log in at all.</p>
 
-            <h3>Backup Restoration Failures</h3>
-            <p>Sometimes iCloud or Google Drive backups don't complete properly, or errors occur during restoration. A backup that shows "completed" may actually contain corrupted data that cannot be restored.</p>
+            <h3>Restore Failures</h3>
+            <p>Backups sometimes don't finish properly, and restores sometimes fail. A backup that says "completed" is not a guarantee that it will restore when you need it.</p>
 
             <div class="info-box warning">
-                <p><strong>Important:</strong> LINE does not store your chat history on its servers. Your messages exist only on your device and in cloud backups (iCloud / Google Drive). If you lose both, recovery is impossible.</p>
+                <p><strong>Important:</strong> LINE does not keep your chat history on its servers. Your messages exist only on your device and in your cloud backup (iCloud / Google Drive). Lose both, and they can't be recovered.</p>
             </div>
 
-            <h2 id="standard">2. LINE's Standard Backup Methods and Their Limits</h2>
-            <p>LINE offers several backup options, but each comes with significant constraints.</p>
+            <h2 id="standard">2. Where LINE's Built-in Backup Falls Short</h2>
+            <p>LINE does have backup features, but none of them is designed to keep years of conversations in a form you can actually read.</p>
 
-            <h3>Method A: Automatic Backup to iCloud / Google Drive</h3>
-            <p>From LINE's settings, you can automatically back up chat history to iCloud (iPhone) or Google Drive (Android).</p>
+            <h3>Chat Backup to iCloud / Google Drive</h3>
             <ul>
-                <li><span class="check">&#x2713;</span> Automatic periodic backups</li>
-                <li><span class="check">&#x2713;</span> Restores when transferring between the same OS</li>
-                <li><span class="cross">&#x2717;</span> <strong>Cross-platform transfers (iPhone &#x2194; Android) limited to 14 days</strong></li>
-                <li><span class="cross">&#x2717;</span> Cannot browse or search backup data directly</li>
-                <li><span class="cross">&#x2717;</span> Consumes cloud storage space</li>
-                <li><span class="cross">&#x2717;</span> Encrypted and unreadable outside the LINE app</li>
+                <li><span class="check">&#x2713;</span> Can run automatically</li>
+                <li><span class="check">&#x2713;</span> Restores when you move to a new phone on the same OS</li>
+                <li><span class="cross">&#x2717;</span> <strong>Built for restoring a phone, and only the latest backup is kept</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>You can't browse or search what's inside</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>iPhone &#x2194; Android transfers keep only the last 14 days</strong></li>
             </ul>
+            <p>Each new backup replaces the previous one. Nothing preserves how your chats looked at an earlier point, so a message that disappears from your phone disappears from the next backup too.</p>
 
-            <h3>Method B: Text File Export</h3>
-            <p>You can export conversations from each chat room as .txt files.</p>
+            <h3>Exporting a Chat as Text</h3>
             <ul>
                 <li><span class="check">&#x2713;</span> Plain text, readable anywhere</li>
-                <li><span class="check">&#x2713;</span> Suitable for long-term storage</li>
-                <li><span class="cross">&#x2717;</span> <strong>Must be done manually, one chat room at a time</strong></li>
-                <li><span class="cross">&#x2717;</span> Images, stickers, and videos are not included</li>
-                <li><span class="cross">&#x2717;</span> 100 chat rooms means 100 manual operations</li>
+                <li><span class="cross">&#x2717;</span> <strong>One chat room at a time, by hand</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>100 chat rooms means 100 exports</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>To keep new messages, you have to do it all again</strong></li>
             </ul>
-
-            <h3>Method C: PC LINE Export</h3>
-            <p>LINE for Windows / Mac also has a "Save Chat" feature, but it requires the same one-by-one manual process.</p>
 
             <div class="info-box note">
-                <p><strong>Summary:</strong> None of LINE's built-in features support backing up all chats at once. For users with many chat rooms, manual export is simply not a practical option.</p>
+                <p><strong>In short:</strong> LINE's backup is a restore copy of your latest state, and text export is a manual, per-chat job. If you want every chat kept &#8212; including everything that arrives from now on &#8212; you need somewhere else to keep it.</p>
             </div>
 
-            <h2 id="difficulty">3. Why Bulk Backup Is Difficult</h2>
-            <p>Why doesn't LINE offer a bulk backup feature? There are several technical reasons.</p>
+            <h2 id="chatarchive">3. Saving Your Chats to a Mac with ChatArchive</h2>
+            <p><strong>ChatArchive</strong> reads the chat backup that iPhone LINE stores in iCloud and builds up a history on your Mac. You can read your chats in a familiar chat layout and search across all of them.</p>
 
-            <h3>End-to-End Encryption</h3>
-            <p>LINE messages are end-to-end encrypted (Letter Sealing). While this is excellent for security, it makes it extremely difficult for third-party tools to access message content.</p>
-
-            <h3>Encrypted Local Database</h3>
-            <p>LINE for Mac stores its database files in an encrypted format. Simply copying the database files won't let you read their contents. The database must be properly decrypted first.</p>
-
-            <h3>No Public API</h3>
-            <p>LINE does not provide a backup API for end users. This makes it challenging for third-party developers to offer official backup solutions.</p>
-
-            <div class="info-box tip">
-                <p><strong>The solution:</strong> ChatArchive overcomes these technical barriers by <strong>automatically detecting and decrypting</strong> LINE for Mac's local database. It reads all your chats safely without modifying the LINE app in any way.</p>
-            </div>
-
-            <h2 id="chatarchive">4. Step-by-Step: Bulk Backup with ChatArchive</h2>
-            <p><strong>ChatArchive</strong> is a Mac app that lets you back up all your LINE chat history at once. It automatically decrypts LINE's encrypted database and saves all messages, images, and stickers from every chat room.</p>
-
-            <h3>Prerequisites</h3>
+            <h3>What You Need</h3>
             <ul>
-                <li><strong>macOS 14.0 (Sonoma) or later</strong></li>
-                <li><strong>LINE for Mac installed</strong>, logged in, with chat history synced</li>
+                <li>A Mac running <strong>macOS 14.0 or later</strong></li>
+                <li>LINE on your iPhone, and a Mac signed in to iCloud with the same Apple ID</li>
+                <li>ChatArchive from the <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad product page</a>, placed in your Applications folder</li>
             </ul>
+
+            <div class="info-box note">
+                <p><strong>No Full Disk Access needed.</strong> Earlier versions of this guide asked you to grant Full Disk Access. Importing from the iCloud backup doesn't require it.</p>
+            </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Download ChatArchive</h3>
-                    <p>Download ChatArchive from the official site and drag it to your Applications folder. The download is free.</p>
+                    <h3>Back up LINE on your iPhone</h3>
+                    <p>In iPhone LINE, go to Home &rarr; Settings (gear) &rarr; <strong>Chat backup</strong> &rarr; <strong>Back up now</strong>. Turn on <strong>Auto backup</strong> on the same screen. Then check that LINE is switched on under iPhone Settings &rarr; [your name] &rarr; iCloud &rarr; iCloud Drive.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Grant Full Disk Access</h3>
-                    <p>Open <strong>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</strong> and add ChatArchive. This permission is required to access LINE's database files on your Mac.</p>
+                    <h3>Turn on iCloud Drive on your Mac</h3>
+                    <p>Using the same Apple ID, open System Settings &rarr; [your name] &rarr; iCloud and turn on iCloud Drive. Even if "Optimize Mac Storage" is on, ChatArchive downloads the file it needs.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Activate Your License</h3>
-                    <p>Purchase a license and enter the license key in the app to unlock all features.</p>
+                    <h3>Click "Import from iCloud Backup"</h3>
+                    <p>In ChatArchive, choose <strong>File &rarr; Import from LINE&hellip;</strong> or click <strong>Import from LINE</strong> in the sidebar, then click <strong>Import from iCloud Backup</strong>. If more than one backup is found, pick the one to use. The first import can take a few minutes. When it finishes, check the chat and message counts and the storage location.</p>
                 </div>
-            </div>
-
-            <div class="mid-cta">
-                <p>Purchase a license to unlock all features</p>
-                <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-download" target="_blank" rel="noopener">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                    Buy License
-                </a>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">4</div>
                 <div class="blog-step-body">
-                    <h3>Click "Import"</h3>
-                    <p>Click the "Import" button on the main screen. ChatArchive will <strong>automatically detect, decrypt, and import</strong> LINE's encrypted database. No manual file selection required.</p>
-                </div>
-            </div>
-
-            <div class="blog-step">
-                <div class="blog-step-number">5</div>
-                <div class="blog-step-body">
-                    <h3>Import Complete &#8212; Review All Chats</h3>
-                    <p>Within seconds to a few minutes, all your chat rooms will appear in the sidebar. You can browse them in a familiar chat UI and use full-text search across all conversations.</p>
-                </div>
-            </div>
-
-            <div class="blog-step">
-                <div class="blog-step-number">6</div>
-                <div class="blog-step-body">
-                    <h3>Export and Save</h3>
-                    <p>Select export from the menu and choose a save location. All data &#8212; text, images, and stickers &#8212; is saved in <strong>.chatarchive format</strong>. Store this file on an external drive or cloud storage, and your backup is complete.</p>
+                    <h3>Next time, only new messages are added</h3>
+                    <p>Import again and ChatArchive adds only the new messages &#8212; nothing is duplicated. Messages you deleted on your iPhone, or that are no longer in the backup, stay in ChatArchive. <strong>Rebuild everything</strong> on the import screen rebuilds chat names and totals; it doesn't delete history either.</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>Regular backups recommended:</strong> New messages accumulate daily. Consider running a ChatArchive import and export about once a month to keep your backup up to date.</p>
+                <p><strong>Why this matters:</strong> LINE's backup gets overwritten, but the history in ChatArchive only grows. Every time you back up on your iPhone and import on your Mac, your archive gets longer.</p>
             </div>
 
-            <h2 id="usage">5. How to Use Your Backup Data</h2>
-            <p>Data backed up with ChatArchive is more than just insurance &#8212; it's genuinely useful.</p>
+            <h3>Importing from LINE for Mac (depends on your setup)</h3>
+            <p>If you use LINE on your Mac, you can also choose <strong>File &rarr; Import from LINE&hellip;</strong> (&#8984;&#8679;I) &rarr; <strong>Import from LINE for Mac</strong>. Sign in to LINE on the Mac, end any LINE call, and keep the screen unlocked. When asked, click <strong>I&rsquo;m not on a call &#8212; continue</strong>. If macOS asks for access to files, allow it (System Settings &rarr; Privacy &amp; Security &rarr; Files and Folders).</p>
 
-            <h3>Search Across All Conversations</h3>
-            <p>Use ChatArchive's full-text search to find anything across all your chat rooms. Looking for that restaurant name someone mentioned? Need to find last year's travel dates? It takes seconds.</p>
+            <div class="info-box warning">
+                <p><strong>Note:</strong> This method depends heavily on the macOS and LINE version and build, and an update can break it. It was verified on December 3, 2026 with Apple Silicon (M3 Ultra) / macOS 27.0.1 / LINE 26.6.0 (build 4004). Other setups aren't guaranteed. It can only read what is still in LINE for Mac &#8212; it won't bring back deleted history or history that exists only on your iPhone. Chats imported this way aren't merged automatically with your iCloud imports, and new chats start out set to "Don't Share with AI."</p>
+            </div>
 
-            <h3>Insurance Before Phone Transfers</h3>
-            <p>If you're planning to switch from iPhone to Android (or the reverse), backing up with ChatArchive beforehand ensures that no chat history is lost during the transition.</p>
+            <h2 id="daily">4. Daily Auto Import and Daily Markdown (Paid)</h2>
+            <p>With the paid version you don't have to remember to import. Open Settings (&#8984;,) &rarr; <strong>Automation &amp; AI</strong>, and under <strong>Daily Auto Import</strong> turn on <strong>Import from iCloud backup automatically every day</strong> and pick a time in <strong>Run at</strong>.</p>
+            <ul>
+                <li>A small helper checks every hour and runs once the set time has passed, as long as your Mac is on &#8212; so it can be up to about an hour late.</li>
+                <li>If the iCloud backup hasn't changed since last time, it does nothing.</li>
+                <li>The first time, macOS may ask you to allow it under Login Items.</li>
+            </ul>
 
-            <h3>Long-Term Memory Preservation</h3>
-            <p>Save precious conversations with family and friends in a format you can revisit anytime. Just like a photo album, your text-based memories deserve to be preserved.</p>
+            <h3>A Daily Markdown File, Like a Diary</h3>
+            <p>Turn on <strong>Write a Markdown file per day after each sync</strong> on the same screen, and ChatArchive writes one file per day into the folder you choose, as <code>YYYY/MM/YYYY-MM-DD.md</code>. Open the folder in a notes app such as Obsidian and you can look back at who you talked to and what about, day by day. Chats set to "Don't Share with AI" are never written.</p>
 
-            <h3>AI-Powered Analysis</h3>
-            <p>Load your exported data into AI tools like Google NotebookLM for summarization, information extraction, and pattern analysis of your conversations.</p>
-            <p><a href="/ChatArchive-support/en/blog/line-backup-notebooklm.html">&#x2192; How to Analyze LINE Chat History with NotebookLM</a></p>
+            <h2 id="usage">5. What You Can Do with Your Archive</h2>
 
-            <h2 id="privacy">6. Privacy and Security</h2>
-            <p>When backing up chat history, privacy is the number one concern. ChatArchive is designed with this as the top priority.</p>
+            <h3>Search Every Chat at Once</h3>
+            <p>Full-text search looks through all your chat rooms together. That restaurant someone recommended, last year's travel dates &#8212; you'll find them in seconds. Stickers show up as images, too.</p>
 
-            <h3>Fully Local Processing</h3>
-            <p>ChatArchive <strong>performs no internet communication whatsoever</strong>. All data reading, display, and export happens entirely on your Mac. Your chat history is never sent to any external server, period.</p>
+            <h3>Export to HTML or Markdown</h3>
+            <p>Use <strong>File &rarr; Export to HTML / Markdown&hellip;</strong> to save chats as HTML you can open in any browser (with stickers embedded), or as Markdown in a ZIP with one .md file per chat, ready for Obsidian. Exporting a single chat to HTML is free; exporting all chats to HTML and Markdown (ZIP) export are paid features.</p>
 
-            <h3>You Control Where Your Data Is Stored</h3>
-            <p>You decide where to save the exported .chatarchive file. Store it on an encrypted USB drive, keep it in a password-protected folder, or save it to a private cloud &#8212; the security level is entirely up to you.</p>
-
-            <h3>No Impact on Your LINE Account</h3>
-            <p>ChatArchive only reads the local database on your Mac. It does not access LINE's servers, modify your account settings, or interact with LINE in any way.</p>
+            <h3>Ask an AI About Your Chats (Claude, Codex)</h3>
+            <p>The paid version includes a built-in MCP server that lets an AI assistant read your archive. ChatArchive shows setup instructions for Claude Desktop, Claude Code and Codex (CLI and the Codex app) under Automation &amp; AI. The AI can list chats, read messages, run full-text searches, read one day's conversations and check sync status. It is read-only and never changes your data.</p>
+            <p>You can ask things like:</p>
+            <ul>
+                <li>"Summarize yesterday's LINE conversations."</li>
+                <li>"What did I talk about with Alex last month?"</li>
+                <li>"Find the chats where we discussed the trip."</li>
+            </ul>
 
             <div class="info-box note">
-                <p><strong>Privacy by design:</strong> No network communication. No server uploads. No account information collected. ChatArchive operates entirely within the boundaries of your Mac.</p>
+                <p><strong>"Don't Share with AI":</strong> You can set this per chat. Those chats are treated as if they don't exist when the AI looks, and they're left out of the daily Markdown. Use it for any conversation you'd rather keep away from AI.</p>
             </div>
+            <p><a href="/ChatArchive-support/en/blog/line-backup-notebooklm.html">&#x2192; How to Analyze Exported LINE Chats with NotebookLM</a></p>
 
-            <h2 id="faq">7. FAQ</h2>
+            <h2 id="pricing">6. Free and Paid Features</h2>
+            <ul>
+                <li><strong>Free:</strong> importing from the iCloud backup (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
+                <li><strong>Paid:</strong> AI access (MCP), daily auto import, daily Markdown, exporting all chats (text and HTML), Markdown (ZIP) export</li>
+            </ul>
+            <p>The paid version is a <strong>one-time purchase of US$6</strong>. Buy it on the <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad product page</a>, then enter the license key you receive under <strong>Activate License</strong> in ChatArchive.</p>
 
-            <h3>Q: Do I need to be logged in to LINE on my Mac?</h3>
-            <p>Yes. ChatArchive reads LINE's database on your Mac. You need to have logged in to LINE for Mac at least once and have your chat history synced.</p>
+            <h2 id="privacy">7. Privacy</h2>
+            <p>Your chat history is stored on your Mac (<code>~/Library/Application Support/ChatArchive/</code>), and ChatArchive never uploads it anywhere. To open the folder, choose File &rarr; Show Storage Location in Finder.</p>
+            <p>That doesn't mean the app never goes online. It connects to the network in these cases:</p>
+            <ul>
+                <li><strong>iCloud:</strong> macOS downloads the LINE backup from iCloud.</li>
+                <li><strong>Sticker images:</strong> ChatArchive fetches sticker images from LINE's sticker server and caches them on your Mac.</li>
+                <li><strong>License:</strong> the license is checked with Gumroad.</li>
+                <li><strong>AI access (MCP):</strong> when you ask an AI something, the conversations it reads are sent to that AI's provider (Anthropic, OpenAI, and so on).</li>
+            </ul>
+            <p>See the <a href="/ChatArchive-support/en/privacy">Privacy Policy</a> for details.</p>
 
-            <h3>Q: How far back does the backup go?</h3>
-            <p>ChatArchive backs up all chat history that has been synced to LINE for Mac. The exact range depends on your LINE app settings and device state, but it typically includes several years of chat history.</p>
+            <h2 id="faq">8. FAQ</h2>
 
-            <h3>Q: Are images and stickers included in the backup?</h3>
-            <p>Yes. Images and stickers that remain in LINE's cache are saved. Older images whose cache has been cleared will appear as placeholders.</p>
+            <h3>Q: Do I need LINE for Mac?</h3>
+            <p>No. Importing from the iCloud backup doesn't need LINE for Mac at all. Back up your chats in iPhone LINE, turn on iCloud Drive on your Mac, and you're ready.</p>
 
-            <h3>Q: Can I view the backup on a different Mac?</h3>
-            <p>Yes. Import the .chatarchive file into ChatArchive on another Mac and you can browse and search all your conversations immediately.</p>
+            <h3>Q: Does it work with LINE on Android?</h3>
+            <p>No. ChatArchive reads the chat backup that iPhone LINE creates in iCloud. Google Drive backups from Android aren't supported.</p>
 
-            <h3>Q: Does it work with iPhone or Android?</h3>
-            <p>ChatArchive is a macOS-only app. However, since LINE for Mac syncs your smartphone's chat history, you can effectively back up your iPhone or Android chat history through your Mac.</p>
+            <h3>Q: Will importing again erase what I already have?</h3>
+            <p>No. Only new messages are added, with no duplicates. Messages you deleted on your iPhone, or that dropped out of the backup, stay in ChatArchive.</p>
+
+            <h3>Q: Are photos and videos saved?</h3>
+            <p>Stickers are shown as images, but photo and video files themselves aren't saved. In the chat, they appear as a label such as "[Image]".</p>
+
+            <h3>Q: How often should I import?</h3>
+            <p>Turn on Auto backup in iPhone LINE and use the paid Daily Auto Import, and you won't need to import by hand. On the free version, click Import from iCloud Backup now and then &#8212; only what changed since last time is added.</p>
 
             <h3>Q: Can I try it for free?</h3>
-            <p>The download is free. A license purchase is required to unlock all features.</p>
+            <p>Yes. Importing from the iCloud backup, reading and full-text search are free. Buy the paid version (US$6) when you want auto import, AI access or exporting all chats.</p>
 
             <h2>Related Articles</h2>
             <ul>
@@ -1206,15 +1196,15 @@ body {
 
             <div class="cta-box">
                 <h2>Protect Your Chat History &#8212; Back Up Now</h2>
-                <p>Don't wait until a phone transfer or account issue makes it too late.<br>Back up all your LINE chat history with one click using ChatArchive.</p>
+                <p>Don't wait until a phone transfer or account issue makes it too late.<br>Keep all your LINE chat history on your Mac with ChatArchive.</p>
                 <div class="cta-buttons">
-                    <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-download" target="_blank" rel="noopener">
+                    <a href="/ChatArchive-support/manual/en/#license" class="btn-download">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        Buy License
+                        Purchase and activate a license
                     </a>
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-license" target="_blank" rel="noopener">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        Free Download
+                        Download
                     </a>
                 </div>
             </div>

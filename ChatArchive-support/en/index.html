@@ -1083,10 +1083,12 @@ body {
 <div class="steps">
 <div class="step"><div class="step-number">1</div><div class="step-content"><h3>Back up your chats in LINE on iPhone</h3><p>In LINE, go to Home → Settings (gear) → Chat backup → Back up now. Turn on Auto backup as well so your latest history is always available. LINE must be turned on under iPhone Settings → [your name] → iCloud → iCloud Drive.</p></div></div>
 <div class="step"><div class="step-number">2</div><div class="step-content"><h3>Turn on iCloud Drive on this Mac</h3><p>Sign in with the same Apple ID as your iPhone and turn on iCloud Drive in System Settings → [your name] → iCloud. Even with Optimize Mac Storage on, ChatArchive downloads the file it needs.</p></div></div>
-<div class="step"><div class="step-number">3</div><div class="step-content"><h3>Import</h3><p>Open Import from LINE in the sidebar and press Start Import. ChatArchive finds your iCloud backup automatically. The first import can take a few minutes; later imports add only new messages.</p></div></div>
+<div class="step"><div class="step-number">3</div><div class="step-content"><h3>Import</h3><p>Open File → Import from LINE… or Import from LINE in the sidebar, then choose Import from iCloud Backup. If several backups are found, choose the one you want. The first import can take a few minutes; later imports add only new messages.</p></div></div>
 <div class="step"><div class="step-number">4</div><div class="step-content"><h3>Daily sync and AI access (optional)</h3><p>In Settings (⌘,) → Automation &amp; AI you can turn on a daily sync that imports new messages at a set time, and let AI assistants such as Claude or Codex search and read your chat history (MCP). Requires the paid version.</p></div></div>
 </div>
-<p>The 1.0 option to import directly from LINE for Mac is no longer in the regular interface. If you used 1.0, import with the iCloud steps above.</p>
+<h3>Import from LINE for Mac</h3>
+<p>If you're signed in to LINE on this Mac, you can also choose File → Import from LINE… (⌘⇧I) → Import from LINE for Mac. End any LINE call, keep the screen unlocked, and click “I’m not on a call — continue”. Existing history is kept, and newly added chats are set to Don't Share with AI.</p>
+<p>This method depends on the macOS and LINE versions and builds, and an update may stop it from working. It was verified on Apple Silicon (M3 Ultra) / macOS 27.0.1 / LINE 26.6.0 (build 4004) on December 3, 2026. This does not guarantee other environments. If it doesn't work, use the iCloud steps above.</p>
 </section>
 <section id="features" aria-labelledby="features-title">
 <h2 id="features-title" class="section-title">Read, search and export</h2>
@@ -1100,7 +1102,7 @@ body {
 <section id="pricing" aria-labelledby="pricing-title">
 <h2 id="pricing-title" class="section-title">Free and paid features</h2>
 <ul>
-<li><strong>Free:</strong> importing from the iCloud backup (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
+<li><strong>Free:</strong> importing from the iCloud backup or LINE for Mac (including adding new messages), reading, full-text search, saving one chat as text or HTML</li>
 <li><strong>Paid version:</strong> AI access (MCP), daily auto import, daily Markdown, exporting all chats (text and HTML), Markdown (ZIP) export</li>
 </ul>
 <p>Buy from the <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad product page</a>, then enter the license key you receive in ChatArchive's Activate License screen. See <a href="/ChatArchive-support/manual/en/#license">Purchase and license activation</a>. Requires macOS 14.0 or later.</p>

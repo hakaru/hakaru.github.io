@@ -1151,10 +1151,12 @@ body {
 <div class="steps">
 <div class="step"><div class="step-number">1</div><div class="step-content"><h3>iPhone の LINE でトークをバックアップ</h3><p>LINE の「ホーム」→ 設定（歯車）→「トークのバックアップ」→「今すぐバックアップ」をタップします。「自動バックアップ」もオンにしておくと、いつでも最新の履歴を読み込めます。iPhone の設定 →（自分の名前）→ iCloud → iCloud Drive で、LINE がオンになっている必要があります。</p></div></div>
 <div class="step"><div class="step-number">2</div><div class="step-content"><h3>Mac で iCloud Drive をオン</h3><p>iPhone と同じ Apple ID でサインインし、システム設定 →（自分の名前）→ iCloud で iCloud Drive をオンにします。「Mac ストレージを最適化」がオンでも、必要なファイルは ChatArchive がダウンロードします。</p></div></div>
-<div class="step"><div class="step-number">3</div><div class="step-content"><h3>読み込む</h3><p>サイドバーの「LINE から読み込む」を開き、「読み込み開始」を押すと、iCloud のバックアップを自動で見つけて読み込みます。初回は数分かかることがあります。2 回目からは新しいメッセージだけを追加します。</p></div></div>
+<div class="step"><div class="step-number">3</div><div class="step-content"><h3>読み込む</h3><p>「ファイル → LINE から読み込む…」またはサイドバーの「LINE から読み込む」を開き、「iCloud バックアップから読み込む」を押します。バックアップ候補が複数ある場合は対象を選びます。初回は数分かかることがあります。2 回目からは新しいメッセージだけを追加します。</p></div></div>
 <div class="step"><div class="step-number">4</div><div class="step-content"><h3>毎日の自動同期と AI 連携（任意）</h3><p>設定（⌘,）の「自動化と AI」で、毎日決まった時刻に新しいメッセージを取り込む自動同期をオンにできます。Claude や Codex などの AI からトーク履歴を検索・参照する設定（MCP）もここで行えます。有料版の機能です。</p></div></div>
 </div>
-<p>Mac 版 LINE から直接読み込む 1.0 の方法は、現在は通常の画面にありません。1.0 をお使いだった方も、上の iCloud の手順で読み込んでください。</p>
+<h3>Mac 版 LINE から読み込む</h3>
+<p>このMacでLINEにログインしている場合は、「ファイル → LINE から読み込む…」（⌘⇧I）→「LINE for Mac から読み込む」でも読み込めます。LINEの通話を終了し、画面のロックを解除したまま、「通話していないので続ける」を押してください。既存の履歴は保持され、新しく追加されたチャットは「AI に渡さない」設定になります。</p>
+<p>この方法は macOS と LINE のバージョン・ビルドに左右され、更新により使えなくなる場合があります。実機で確認済みの環境は Apple Silicon（M3 Ultra）／macOS 27.0.1／LINE 26.6.0（ビルド4004）です（2026年12月3日）。ほかの環境での動作を保証するものではありません。読み込めない場合は、上の iCloud の手順をお使いください。</p>
 </section>
 <section id="features" aria-labelledby="features-title">
 <h2 id="features-title" class="section-title">見る・探す・書き出す</h2>
@@ -1168,7 +1170,7 @@ body {
 <section id="pricing" aria-labelledby="pricing-title">
 <h2 id="pricing-title" class="section-title">無料でできること・有料版でできること</h2>
 <ul>
-<li><strong>無料：</strong>iCloud バックアップからの読み込み（差分の追加を含む）、閲覧、全文検索、一つのチャットのテキスト保存・HTML 書き出し</li>
+<li><strong>無料：</strong>iCloud バックアップ・Mac 版 LINE からの読み込み（差分の追加を含む）、閲覧、全文検索、一つのチャットのテキスト保存・HTML 書き出し</li>
 <li><strong>有料版：</strong>AI アシスタント連携（MCP）、毎日の自動取り込み、日別 Markdown、全チャットの書き出し（テキスト・HTML）、Markdown（ZIP）書き出し</li>
 </ul>
 <p>購入は <a href="https://hakaru.gumroad.com/l/chatarchive">Gumroad の商品ページ</a>から行い、届いたライセンスキーを ChatArchive の「ライセンス認証」に入力します。詳しくは<a href="/ChatArchive-support/manual/ja/#license">購入とライセンスの認証</a>を見てください。動作環境は macOS 14.0 以降です。</p>

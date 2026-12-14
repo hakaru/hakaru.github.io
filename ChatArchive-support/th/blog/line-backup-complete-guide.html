@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>สำรองแชท LINE บน Mac: คู่มือเก็บประวัติแชท LINE ทั้งหมดฉบับสมบูรณ์ (2026, ข้อมูลสำรอง iCloud)</title>
+    <meta name="description" content="วิธีสำรองแชท LINE จาก iPhone ไว้บน Mac และเก็บประวัติแชท LINE ไว้ตลอดไป: ข้อจำกัดของการสำรองข้อมูลในตัว LINE การนำเข้าจากข้อมูลสำรอง iCloud ด้วย ChatArchive การนำเข้าอัตโนมัติรายวัน Markdown รายวัน และการใช้กับ AI">
+    <meta property="og:title" content="สำรองแชท LINE บน Mac: คู่มือเก็บประวัติแชท LINE ทั้งหมดฉบับสมบูรณ์ (2026)">
+    <meta property="og:description" content="สำรองแชท LINE จาก iPhone ไว้บน Mac และเก็บประวัติแชท LINE ไว้ตลอดไปด้วย ChatArchive: นำเข้าจากข้อมูลสำรอง iCloud นำเข้าอัตโนมัติรายวัน และใช้กับ AI">
+    <meta property="og:type" content="article">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-N0830V28FD');
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "สำรองแชท LINE บน Mac: คู่มือเก็บประวัติแชท LINE ทั้งหมดฉบับสมบูรณ์",
+        "datePublished": "2026-12-14",
+        "dateModified": "2026-12-14",
+        "author": { "@type": "Person", "name": "hakaru" },
+        "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/th/blog/line-backup-complete-guide" },
+        "description": "วิธีสำรองแชท LINE จาก iPhone ไว้บน Mac และเก็บประวัติแชท LINE ไว้ตลอดไป: ข้อจำกัดของการสำรองข้อมูลในตัว LINE การนำเข้าจากข้อมูลสำรอง iCloud ด้วย ChatArchive การนำเข้าอัตโนมัติรายวัน Markdown รายวัน และการใช้กับ AI",
+        "inLanguage": "th"
+    }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh; color: #e0e0e0; line-height: 1.7;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
+        .back-link { display: inline-flex; align-items: center; gap: 8px; color: #a0a0a0; text-decoration: none; font-size: 0.9em; margin-bottom: 30px; transition: color 0.3s; }
+        .back-link:hover { color: #e94560; }
+        .hero { text-align: center; margin-bottom: 40px; }
+        .hero-icon { width: 80px; height: 80px; border-radius: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin-bottom: 16px; }
+        .support-nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 30px 0; padding: 20px 0; border-top: 1px solid rgba(255,255,255,0.1); border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .support-nav a { color: #a0a0a0; text-decoration: none; padding: 6px 14px; border-radius: 8px; font-size: 0.9em; transition: all 0.3s; }
+        .support-nav a:hover, .support-nav a.active { color: #fff; background: rgba(255,255,255,0.1); }
+        .article-header { margin-bottom: 32px; }
+        .article-header h1 { font-size: 1.8em; font-weight: 700; color: #fff; line-height: 1.3; margin-bottom: 12px; }
+        .article-meta { color: #888; font-size: 0.9em; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+        .article-tag { background: rgba(233,69,96,0.15); color: #e94560; padding: 2px 10px; border-radius: 20px; font-size: 0.85em; }
+        .toc { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 24px; margin: 32px 0; }
+        .toc h2 { font-size: 1em; color: #fff; margin-bottom: 12px; }
+        .toc ol { margin-left: 20px; }
+        .toc li { margin-bottom: 6px; }
+        .toc a { color: #a0a0a0; text-decoration: none; font-size: 0.9em; transition: color 0.3s; }
+        .toc a:hover { color: #e94560; }
+        .content h2 { font-size: 1.4em; color: #fff; margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .content h3 { font-size: 1.1em; color: #e0e0e0; margin: 24px 0 12px; }
+        .content p { margin-bottom: 16px; color: #b0b0b0; }
+        .content ul, .content ol { margin: 0 0 16px 24px; color: #b0b0b0; }
+        .content li { margin-bottom: 8px; }
+        .content a { color: #e94560; text-decoration: none; }
+        .content a:hover { text-decoration: underline; }
+        .content strong { color: #e0e0e0; }
+        .blog-step { display: flex; gap: 16px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 20px; margin-bottom: 12px; }
+        .blog-step-number { width: 36px; height: 36px; min-width: 36px; background: linear-gradient(135deg, #e94560, #ff6b6b); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 1em; }
+        .blog-step-body h3 { font-size: 1em; color: #fff; margin: 0 0 8px; }
+        .blog-step-body p { margin-bottom: 0; font-size: 0.95em; }
+        .info-box { border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+        .info-box.tip { background: rgba(46,213,115,0.08); border: 1px solid rgba(46,213,115,0.2); color: #a0d0b0; }
+        .info-box.note { background: rgba(52,152,219,0.08); border: 1px solid rgba(52,152,219,0.2); color: #a0b8d0; }
+        .info-box.warning { background: rgba(243,156,18,0.08); border: 1px solid rgba(243,156,18,0.2); color: #d0b880; }
+        .info-box p { margin-bottom: 0; color: inherit; }
+        .info-box strong { color: inherit; }
+        .feature-list { list-style: none; margin: 0 0 16px 0 !important; }
+        .feature-list li { padding-left: 24px; position: relative; margin-bottom: 8px; }
+        .feature-list li::before { content: '✓'; color: #e94560; position: absolute; left: 0; font-weight: 700; }
+        .check { color: #2ed573; font-weight: 700; }
+        .cross { color: #ff4757; font-weight: 700; }
+        .compare-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; font-size: 0.9em; }
+        .compare-table th { background: rgba(255,255,255,0.08); color: #fff; padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .compare-table td { padding: 10px 14px; border-bottom: 1px solid rgba(255,255,255,0.06); color: #b0b0b0; }
+        .compare-table tr:hover td { background: rgba(255,255,255,0.03); }
+        .mid-cta { background: rgba(233,69,96,0.08); border: 1px solid rgba(233,69,96,0.2); border-radius: 12px; padding: 24px; text-align: center; margin: 24px 0; }
+        .mid-cta p { color: #c0a0a8; margin-bottom: 16px; }
+        .cta-box { background: rgba(233,69,96,0.08); border: 1px solid rgba(233,69,96,0.2); border-radius: 12px; padding: 32px; text-align: center; margin: 40px 0; }
+        .cta-box h2 { font-size: 1.3em; color: #fff; margin-bottom: 12px; border: none; padding: 0; }
+        .cta-box p { color: #a0a0a0; margin-bottom: 20px; }
+        .cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+        .btn-download { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 0.95em; background: linear-gradient(135deg, #e94560, #ff6b6b); color: #fff; transition: opacity 0.3s; }
+        .btn-download:hover { opacity: 0.85; text-decoration: none; }
+        .btn-license { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 0.95em; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #e0e0e0; transition: all 0.3s; }
+        .btn-license:hover { background: rgba(255,255,255,0.12); text-decoration: none; }
+        footer { text-align: center; margin-top: 60px; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); color: #666; font-size: 0.9em; }
+        footer a { color: #888; text-decoration: none; }
+        footer a:hover { color: #e94560; }
+        @media (max-width: 600px) { .article-header h1 { font-size: 1.4em; } .support-nav { gap: 4px; } .support-nav a { padding: 4px 10px; font-size: 0.8em; } .cta-buttons { flex-direction: column; align-items: center; } .compare-table { font-size: 0.8em; } }
+    
+/* Sidebar styles */
+body {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: rgba(10, 10, 30, 0.95);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow-y: auto;
+    z-index: 100;
+}
+.sidebar-logo {
+    padding: 10px 20px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 10px;
+}
+.sidebar-logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+.sidebar-logo a:hover { color: #e94560; }
+.sidebar-app { margin-bottom: 2px; }
+.sidebar-app-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #a0a0a0;
+    font-size: 0.95em;
+    font-weight: 500;
+    transition: all 0.2s;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+}
+.sidebar-app-header:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-header.active { color: #e94560; }
+.sidebar-app-header img { width: 24px; height: 24px; border-radius: 6px; }
+.sidebar-app-header .arrow { margin-left: auto; font-size: 0.7em; transition: transform 0.2s; }
+.sidebar-app-header.expanded .arrow { transform: rotate(90deg); }
+.sidebar-app-links { display: none; padding: 4px 0 8px; }
+.sidebar-app-links.show { display: block; }
+.sidebar-app-links a {
+    display: block;
+    padding: 6px 20px 6px 54px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    transition: all 0.2s;
+}
+.sidebar-app-links a:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-links a.active { color: #e94560; }
+.sidebar-lang {
+    padding: 15px 20px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin-top: 10px;
+}
+.sidebar-lang-btn {
+    display: inline-block;
+    padding: 4px 12px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+.sidebar-lang-btn:hover { color: #fff; }
+.sidebar-lang-btn.active { color: #e94560; font-weight: 600; }
+.content-pane { flex: 1; margin-left: 250px; min-height: 100vh; }
+.content-pane .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
+.sidebar-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 200;
+    background: rgba(10, 10, 30, 0.9);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.3em;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 90;
+}
+@media (max-width: 768px) {
+    .sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+    .sidebar.open { transform: translateX(0); }
+    .sidebar-toggle { display: block; }
+    .sidebar-overlay.show { display: block; }
+    .content-pane { margin-left: 0; padding-top: 60px; }
+}
+
+    
+/* Sidebar styles */
+body {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: rgba(10, 10, 30, 0.95);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow-y: auto;
+    z-index: 100;
+}
+.sidebar-logo {
+    padding: 10px 20px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 10px;
+}
+.sidebar-logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+.sidebar-logo a:hover { color: #e94560; }
+.sidebar-app { margin-bottom: 2px; }
+.sidebar-app-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #a0a0a0;
+    font-size: 0.95em;
+    font-weight: 500;
+    transition: all 0.2s;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+}
+.sidebar-app-header:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-header.active { color: #e94560; }
+.sidebar-app-header img { width: 24px; height: 24px; border-radius: 6px; }
+.sidebar-app-header .arrow { margin-left: auto; font-size: 0.7em; transition: transform 0.2s; }
+.sidebar-app-header.expanded .arrow { transform: rotate(90deg); }
+.sidebar-app-links { display: none; padding: 4px 0 8px; }
+.sidebar-app-links.show { display: block; }
+.sidebar-app-links a {
+    display: block;
+    padding: 6px 20px 6px 54px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    transition: all 0.2s;
+}
+.sidebar-app-links a:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-links a.active { color: #e94560; }
+.sidebar-lang {
+    padding: 15px 20px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin-top: 10px;
+}
+.sidebar-lang-btn {
+    display: inline-block;
+    padding: 4px 12px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+.sidebar-lang-btn:hover { color: #fff; }
+.sidebar-lang-btn.active { color: #e94560; font-weight: 600; }
+.content-pane { flex: 1; margin-left: 250px; min-height: 100vh; }
+.content-pane .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
+.sidebar-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 200;
+    background: rgba(10, 10, 30, 0.9);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.3em;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 90;
+}
+@media (max-width: 768px) {
+    .sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+    .sidebar.open { transform: translateX(0); }
+    .sidebar-toggle { display: block; }
+    .sidebar-overlay.show { display: block; }
+    .content-pane { margin-left: 0; padding-top: 60px; }
+}
+
+    
+/* Sidebar styles */
+body {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: rgba(10, 10, 30, 0.95);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow-y: auto;
+    z-index: 100;
+}
+.sidebar-logo {
+    padding: 10px 20px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 10px;
+}
+.sidebar-logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+.sidebar-logo a:hover { color: #e94560; }
+.sidebar-app { margin-bottom: 2px; }
+.sidebar-app-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #a0a0a0;
+    font-size: 0.95em;
+    font-weight: 500;
+    transition: all 0.2s;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+}
+.sidebar-app-header:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-header.active { color: #e94560; }
+.sidebar-app-header img { width: 24px; height: 24px; border-radius: 6px; }
+.sidebar-app-header .arrow { margin-left: auto; font-size: 0.7em; transition: transform 0.2s; }
+.sidebar-app-header.expanded .arrow { transform: rotate(90deg); }
+.sidebar-app-links { display: none; padding: 4px 0 8px; }
+.sidebar-app-links.show { display: block; }
+.sidebar-app-links a {
+    display: block;
+    padding: 6px 20px 6px 54px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    transition: all 0.2s;
+}
+.sidebar-app-links a:hover { color: #fff; background: rgba(255,255,255,0.05); }
+.sidebar-app-links a.active { color: #e94560; }
+.sidebar-lang {
+    padding: 15px 20px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin-top: 10px;
+}
+.sidebar-lang-btn {
+    display: inline-block;
+    padding: 4px 12px;
+    color: #808080;
+    text-decoration: none;
+    font-size: 0.85em;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+.sidebar-lang-btn:hover { color: #fff; }
+.sidebar-lang-btn.active { color: #e94560; font-weight: 600; }
+.content-pane { flex: 1; margin-left: 250px; min-height: 100vh; }
+.content-pane .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
+.sidebar-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 200;
+    background: rgba(10, 10, 30, 0.9);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.3em;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 90;
+}
+@media (max-width: 768px) {
+    .sidebar { transform: translateX(-100%); transition: transform 0.3s; }
+    .sidebar.open { transform: translateX(0); }
+    .sidebar-toggle { display: block; }
+    .sidebar-overlay.show { display: block; }
+    .content-pane { margin-left: 0; padding-top: 60px; }
+}
+
+    </style>
+    <link rel="canonical" href="https://hakaru.net/ChatArchive-support/th/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/th/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-complete-guide">
+</head>
+<body>
+<button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
+<div class="sidebar-overlay"></div>
+<nav class="sidebar">
+  <div class="sidebar-logo"><a href="/">hakaru</a></div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/analog-rhythm-king-icon.png" alt="AnalogRhythmKing" width="24" height="24">
+      AnalogRhythmKing
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/AnalogRhythmKing-support/">Support</a>
+      <a href="/AnalogRhythmKing-support/manual/en/">Manual</a>
+      <a href="/AnalogRhythmKing-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2mx12-icon.png" alt="M2MX12" width="24" height="24">
+      M2MX12
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2MX12-support/">Support</a>
+      <a href="/M2MX12-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/eraverb-icon.png" alt="EraVerb" width="24" height="24">
+      EraVerb
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/EraVerb-support/">Support</a>
+      <a href="/EraVerb-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/p73-icon.png" alt="P73" width="24" height="24">
+      P73
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/P73-support/">Support</a>
+      <a href="/P73-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/twinfet-icon.png" alt="TwinFET" width="24" height="24">
+      TwinFET
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TwinFET-support/">Support</a>
+      <a href="/TwinFET-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/1Take-support/assets/app-icon.png" alt="1Take" width="24" height="24">
+      1Take
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/1Take-support/">Support</a>
+      <a href="/1Take-support/manual/en/">Manual</a>
+      <a href="/1Take-support/blog/en/">Blog</a>
+      <a href="/1Take-support/changelog">Changelog</a>
+      <a href="/1Take-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/gitinflow-icon.png" alt="GitInflow" width="24" height="24">
+      GitInflow
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/GitInflow-support/">Support</a>
+      <a href="/GitInflow-support/manual/en/">Manual</a>
+      <a href="/GitInflow-support/blog/en/">Blog</a>
+      <a href="/GitInflow-support/changelog">Changelog</a>
+      <a href="/GitInflow-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Collector" width="24" height="24">
+      SonicDNA Collector
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNACollector-support/">Support</a>
+      <a href="/SonicDNACollector-support/manual/en/">Manual</a>
+      <a href="/SonicDNACollector-support/blog/en/">Blog</a>
+      <a href="/SonicDNACollector-support/changelog/">Changelog</a>
+      <a href="/SonicDNACollector-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Engine" width="24" height="24">
+      SonicDNA Engine
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNAEngine-support/">Support</a>
+      <a href="/SonicDNAEngine-support/blog/en/">Blog</a>
+      <a href="/SonicDNAEngine-support/changelog">Changelog</a>
+      <a href="/SonicDNAEngine-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/simplemidi-icon.png" alt="simpleMIDI Controller" width="24" height="24">
+      simpleMIDI Controller
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/simpleMIDIController-support/">Support</a>
+      <a href="/simpleMIDIController-support/manual/en/">Manual</a>
+      <a href="/simpleMIDIController-support/blog/en/">Blog</a>
+      <a href="/simpleMIDIController-support/privacy/">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tinemodeler-icon.png" alt="TineModeler" width="24" height="24">
+      TineModeler
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TineModeler-support/">Support</a>
+      <a href="/TineModeler-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/midi2kit-icon.svg" alt="M2DX-Core" width="24" height="24">
+      M2DX-Core
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-Core-support/">Support</a>
+      <a href="/M2DX-Core-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2dx-icon.png" alt="M2DX" width="24" height="24">
+      M2DX
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-support/">Support</a>
+      <a href="/M2DX-support/manual/en/">Manual</a>
+      <a href="/M2DX-support/changelog">Changelog</a>
+      <a href="/M2DX-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/PeerClockMetronome-support/assets/app-icon.svg" alt="PeerClock Metronome" width="24" height="24">
+      PeerClock Metronome
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/PeerClockMetronome-support/">Support</a>
+      <a href="/PeerClockMetronome-support/manual/en/">Manual</a>
+      <a href="/PeerClockMetronome-support/blog/en/">Blog</a>
+      <a href="/PeerClockMetronome-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/myeq-icon.png" alt="MyEQ" width="24" height="24">
+      MyEQ
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/MyEQ-support/">Support</a>
+      <a href="/MyEQ-support/manual/en/">Manual</a>
+      <a href="/MyEQ-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tonrad-icon.png" alt="Tonrad" width="24" height="24">
+      Tonrad
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/Tonrad-support/">Support</a>
+      <a href="/Tonrad-support/manual/en/">Manual</a>
+      <a href="/Tonrad-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header active expanded">
+      <img src="/assets/chatarchive-icon.png" alt="ChatArchive" width="24" height="24">
+      ChatArchive
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links show">
+      <a href="/ChatArchive-support/th/">Support</a>
+      <a href="/ChatArchive-support/manual/th/">คู่มือ</a>
+      <a href="/ChatArchive-support/th/blog/" class="active">Blog</a>
+      <a href="/ChatArchive-support/th/privacy">Privacy</a>
+      <a href="/ChatArchive-support/th/terms">Terms</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/MacSlowCooker-support/assets/app-icon.png" alt="MacSlowCooker" width="24" height="24">
+      MacSlowCooker
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/MacSlowCooker-support/">Support</a>
+      <a href="https://github.com/hakaru/MacSlowCooker">GitHub</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/bopbot-icon.png" alt="BopBot" width="24" height="24">
+      BopBot
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/BopBot-support/">Support</a>
+      <a href="/BopBot-support/manual/en/">Manual</a>
+      <a href="/BopBot-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-lang">
+    <a href="/ChatArchive-support/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="ja">JA</a>
+    <a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="en">EN</a>
+    <span class="sidebar-lang-btn active" data-lang="th">TH</span>
+    <a href="/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="zh-Hant">繁體</a>
+    <a href="/ChatArchive-support/de/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="de">DE</a>
+    <a href="/ChatArchive-support/es/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="es">ES</a>
+    <a href="/ChatArchive-support/fr/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="fr">FR</a>
+    <a href="/ChatArchive-support/it/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="it">IT</a>
+    <a href="/ChatArchive-support/ko/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="ko">KO</a>
+    <a href="/ChatArchive-support/nl/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="nl">NL</a>
+    <a href="/ChatArchive-support/pt-BR/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="pt-BR">PT-BR</a>
+    <a href="/ChatArchive-support/sv/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="sv">SV</a>
+  </div>
+</nav>
+<div class="content-pane">
+<button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
+<div class="sidebar-overlay"></div>
+<nav class="sidebar">
+  <div class="sidebar-logo"><a href="/">hakaru</a></div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/1Take-support/assets/app-icon.png" alt="1Take" width="24" height="24">
+      1Take
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/1Take-support/">Support</a>
+      <a href="/1Take-support/manual/en/">Manual</a>
+      <a href="/1Take-support/blog/en/">Blog</a>
+      <a href="/1Take-support/changelog">Changelog</a>
+      <a href="/1Take-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/gitinflow-icon.png" alt="GitInflow" width="24" height="24">
+      GitInflow
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/GitInflow-support/">Support</a>
+      <a href="/GitInflow-support/manual/en/">Manual</a>
+      <a href="/GitInflow-support/blog/en/">Blog</a>
+      <a href="/GitInflow-support/changelog">Changelog</a>
+      <a href="/GitInflow-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Collector" width="24" height="24">
+      SonicDNA Collector
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNACollector-support/">Support</a>
+      <a href="/SonicDNACollector-support/manual/en/">Manual</a>
+      <a href="/SonicDNACollector-support/blog/en/">Blog</a>
+      <a href="/SonicDNACollector-support/changelog/">Changelog</a>
+      <a href="/SonicDNACollector-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Engine" width="24" height="24">
+      SonicDNA Engine
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNAEngine-support/">Support</a>
+      <a href="/SonicDNAEngine-support/blog/en/">Blog</a>
+      <a href="/SonicDNAEngine-support/changelog">Changelog</a>
+      <a href="/SonicDNAEngine-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/simplemidi-icon.png" alt="simpleMIDI Controller" width="24" height="24">
+      simpleMIDI Controller
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/simpleMIDIController-support/">Support</a>
+      <a href="/simpleMIDIController-support/manual/en/">Manual</a>
+      <a href="/simpleMIDIController-support/blog/en/">Blog</a>
+      <a href="/simpleMIDIController-support/privacy/">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tinemodeler-icon.png" alt="TineModeler" width="24" height="24">
+      TineModeler
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TineModeler-support/">Support</a>
+      <a href="/TineModeler-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/midi2kit-icon.svg" alt="M2DX-Core" width="24" height="24">
+      M2DX-Core
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-Core-support/">Support</a>
+      <a href="/M2DX-Core-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2dx-icon.png" alt="M2DX" width="24" height="24">
+      M2DX
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-support/">Support</a>
+      <a href="/M2DX-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/PeerClockMetronome-support/assets/app-icon.svg" alt="PeerClock Metronome" width="24" height="24">
+      PeerClock Metronome
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/PeerClockMetronome-support/">Support</a>
+      <a href="/PeerClockMetronome-support/blog/en/">Blog</a>
+      <a href="/PeerClockMetronome-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header active expanded">
+      <img src="/assets/chatarchive-icon.png" alt="ChatArchive" width="24" height="24">
+      ChatArchive
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links show">
+      <a href="/ChatArchive-support/th/">Support</a>
+      <a href="/ChatArchive-support/th/blog/" class="active">Blog</a>
+      <a href="/ChatArchive-support/th/privacy">Privacy</a>
+      <a href="/ChatArchive-support/th/terms">Terms</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/MacSlowCooker-support/assets/app-icon.png" alt="MacSlowCooker" width="24" height="24">
+      MacSlowCooker
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/MacSlowCooker-support/">Support</a>
+      <a href="https://github.com/hakaru/MacSlowCooker">GitHub</a>
+    </div>
+  </div>
+  <div class="sidebar-lang">
+    <a href="/ChatArchive-support/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="ja">JA</a>
+    <a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="en">EN</a>
+    <span class="sidebar-lang-btn active" data-lang="th">TH</span>
+    <a href="/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="zh-Hant">繁體</a>
+  </div>
+</nav>
+<div class="content-pane">
+<button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
+<div class="sidebar-overlay"></div>
+<nav class="sidebar">
+  <div class="sidebar-logo"><a href="/">hakaru</a></div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/1Take-support/assets/app-icon.png" alt="1Take" width="24" height="24">
+      1Take
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/1Take-support/">Support</a>
+      <a href="/1Take-support/manual/en/">Manual</a>
+      <a href="/1Take-support/blog/en/">Blog</a>
+      <a href="/1Take-support/changelog">Changelog</a>
+      <a href="/1Take-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/1takepro-icon.png" alt="1TakePro" width="24" height="24">
+      1TakePro
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/1TakePro-support/">Support</a>
+      <a href="/1TakePro-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/gitinflow-icon.png" alt="GitInflow" width="24" height="24">
+      GitInflow
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/GitInflow-support/">Support</a>
+      <a href="/GitInflow-support/manual/en/">Manual</a>
+      <a href="/GitInflow-support/blog/en/">Blog</a>
+      <a href="/GitInflow-support/changelog">Changelog</a>
+      <a href="/GitInflow-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Collector" width="24" height="24">
+      SonicDNA Collector
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNACollector-support/">Support</a>
+      <a href="/SonicDNACollector-support/manual/en/">Manual</a>
+      <a href="/SonicDNACollector-support/blog/en/">Blog</a>
+      <a href="/SonicDNACollector-support/changelog/">Changelog</a>
+      <a href="/SonicDNACollector-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/sonicdna-icon.png" alt="SonicDNA Engine" width="24" height="24">
+      SonicDNA Engine
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/SonicDNAEngine-support/">Support</a>
+      <a href="/SonicDNAEngine-support/blog/en/">Blog</a>
+      <a href="/SonicDNAEngine-support/changelog">Changelog</a>
+      <a href="/SonicDNAEngine-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/simplemidi-icon.png" alt="simpleMIDI Controller" width="24" height="24">
+      simpleMIDI Controller
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/simpleMIDIController-support/">Support</a>
+      <a href="/simpleMIDIController-support/manual/en/">Manual</a>
+      <a href="/simpleMIDIController-support/blog/en/">Blog</a>
+      <a href="/simpleMIDIController-support/privacy/">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/tinemodeler-icon.png" alt="TineModeler" width="24" height="24">
+      TineModeler
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/TineModeler-support/">Support</a>
+      <a href="/TineModeler-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/midi2kit-icon.svg" alt="M2DX-Core" width="24" height="24">
+      M2DX-Core
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-Core-support/">Support</a>
+      <a href="/M2DX-Core-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/assets/m2dx-icon.png" alt="M2DX" width="24" height="24">
+      M2DX
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/M2DX-support/">Support</a>
+      <a href="/M2DX-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header">
+      <img src="/PeerClockMetronome-support/assets/app-icon.svg" alt="PeerClock Metronome" width="24" height="24">
+      PeerClock Metronome
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links">
+      <a href="/PeerClockMetronome-support/">Support</a>
+      <a href="/PeerClockMetronome-support/blog/en/">Blog</a>
+      <a href="/PeerClockMetronome-support/privacy">Privacy</a>
+    </div>
+  </div>
+  <div class="sidebar-app">
+    <button class="sidebar-app-header active expanded">
+      <img src="/assets/chatarchive-icon.png" alt="ChatArchive" width="24" height="24">
+      ChatArchive
+      <span class="arrow">&#9654;</span>
+    </button>
+    <div class="sidebar-app-links show">
+      <a href="/ChatArchive-support/th/">Support</a>
+      <a href="/ChatArchive-support/th/blog/" class="active">Blog</a>
+      <a href="/ChatArchive-support/th/privacy">Privacy</a>
+      <a href="/ChatArchive-support/th/terms">Terms</a>
+    </div>
+  </div>
+  <div class="sidebar-lang">
+    <a href="/ChatArchive-support/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="ja">JA</a>
+    <a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="en">EN</a>
+    <span class="sidebar-lang-btn active" data-lang="th">TH</span>
+    <a href="/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide.html" class="sidebar-lang-btn" data-lang="zh-Hant">繁體</a>
+  </div>
+</nav>
+<div class="content-pane">
+    <div class="container">
+
+        <div class="hero">
+            <img src="/ChatArchive-support/assets/app-icon.png" alt="ChatArchive" class="hero-icon">
+        </div>
+
+
+        <div class="article-header">
+            <h1>คู่มือสำรองแชท LINE ทั้งหมดไว้บน Mac ฉบับสมบูรณ์</h1>
+            <div class="article-meta">
+                <span class="article-tag">สำรองข้อมูล</span>
+                <span class="article-tag">Mac</span>
+                <span>14 ธันวาคม 2026</span>
+                <span>เวลาอ่าน: 10 นาที</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <p>ประวัติแชท LINE คือบันทึกชีวิตประจำวันของเรา &#8212; บทสนทนากับครอบครัว แผนเที่ยวกับเพื่อน หรือเรื่องงานสำคัญ หากหายไปทั้งหมดในคราวเดียว ก็ยากที่จะเรียกกลับคืนมา</p>
+            <p>และเรื่องนี้เกิดขึ้นบ่อยกว่าที่คิด <strong>สำรองข้อมูลไม่สำเร็จตอนเปลี่ยนเครื่อง</strong> <strong>บัญชีถูกระงับหรือถูกแฮก</strong> หรือ<strong>โทรศัพท์เสีย</strong> ล้วนทำให้ข้อความหลายปีหายไปได้ บทความนี้อธิบายว่าทำไมการสำรองข้อมูลในตัว LINE จึงไม่ใช่คลังเก็บระยะยาว และแนะนำวิธี<strong>สำรองแชท LINE จาก iPhone ไว้บน Mac</strong> ด้วย ChatArchive เพื่อเก็บประวัติแชท LINE ไว้ได้ตลอดไป</p>
+
+            <nav class="toc">
+                <h2>สารบัญ</h2>
+                <ol>
+                    <li><a href="#risk">ความเสี่ยงที่ประวัติแชท LINE จะหายไป</a></li>
+                    <li><a href="#standard">ข้อจำกัดของการสำรองข้อมูลในตัว LINE</a></li>
+                    <li><a href="#chatarchive">เก็บแชทไว้บน Mac ด้วย ChatArchive</a></li>
+                    <li><a href="#daily">นำเข้าอัตโนมัติรายวันและ Markdown รายวัน</a></li>
+                    <li><a href="#usage">ใช้ประโยชน์จากคลังแชทได้อย่างไร</a></li>
+                    <li><a href="#pricing">ฟีเจอร์ฟรีและแบบชำระเงิน</a></li>
+                    <li><a href="#privacy">ความเป็นส่วนตัว</a></li>
+                    <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+                </ol>
+            </nav>
+
+            <h2 id="risk">1. ความเสี่ยงที่ประวัติแชท LINE จะหายไป</h2>
+            <p>หลายคนคิดว่า "คงไม่เกิดกับเรา" แต่มีหลายสถานการณ์ธรรมดาๆ ที่ทำให้แชทหายได้</p>
+
+            <h3>เปลี่ยนเครื่องหรือเครื่องเสีย</h3>
+            <p>เมื่อย้ายระหว่าง iPhone กับ Android จะย้ายประวัติแชทได้เพียง 14 วันล่าสุด หากโทรศัพท์ตกน้ำหรือเปิดไม่ติด ข้อความที่ได้รับหลังการสำรองข้อมูลครั้งล่าสุดจะหายไป</p>
+
+            <h3>บัญชีถูกระงับหรือถูกแฮก</h3>
+            <p>หาก LINE พิจารณาว่าบัญชีละเมิดข้อกำหนด บัญชีอาจถูกระงับและเข้าถึงแชทไม่ได้ หากมีคนยึดบัญชีและเปลี่ยนรหัสผ่าน คุณอาจเข้าสู่ระบบไม่ได้อีกเลย</p>
+
+            <h3>กู้คืนไม่สำเร็จ</h3>
+            <p>บางครั้งการสำรองข้อมูลไม่เสร็จสมบูรณ์ และบางครั้งการกู้คืนก็ล้มเหลว ข้อความ "สำรองข้อมูลเสร็จแล้ว" ไม่ได้รับประกันว่าจะกู้คืนได้เมื่อถึงเวลาจำเป็น</p>
+
+            <div class="info-box warning">
+                <p><strong>สำคัญ:</strong> LINE ไม่ได้เก็บประวัติแชทไว้บนเซิร์ฟเวอร์ ข้อความของคุณอยู่แค่บนเครื่องและในข้อมูลสำรองบนคลาวด์ (iCloud / Google Drive) เท่านั้น หากเสียทั้งสองอย่าง ก็กู้คืนไม่ได้</p>
+            </div>
+
+            <h2 id="standard">2. ข้อจำกัดของการสำรองข้อมูลในตัว LINE</h2>
+            <p>LINE มีฟีเจอร์สำรองข้อมูลอยู่แล้ว แต่ไม่มีฟีเจอร์ไหนออกแบบมาเพื่อเก็บบทสนทนาหลายปีไว้ในรูปแบบที่เปิดอ่านได้จริง</p>
+
+            <h3>สำรองข้อมูลแชทไปยัง iCloud / Google Drive</h3>
+            <ul>
+                <li><span class="check">&#x2713;</span> ตั้งให้ทำงานอัตโนมัติได้</li>
+                <li><span class="check">&#x2713;</span> กู้คืนได้เมื่อย้ายไปเครื่องใหม่ที่ใช้ OS เดียวกัน</li>
+                <li><span class="cross">&#x2717;</span> <strong>ออกแบบมาเพื่อกู้คืนเครื่อง และเก็บไว้เฉพาะข้อมูลสำรองล่าสุด</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>เปิดดูหรือค้นหาเนื้อหาข้างในไม่ได้</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>ย้ายระหว่าง iPhone &#x2194; Android ได้เพียง 14 วันล่าสุด</strong></li>
+            </ul>
+            <p>การสำรองข้อมูลแต่ละครั้งจะเขียนทับครั้งก่อน ไม่มีการเก็บสภาพแชทในอดีตไว้ ข้อความที่หายไปจากโทรศัพท์ก็จะหายไปจากข้อมูลสำรองครั้งถัดไปด้วย</p>
+
+            <h3>ส่งออกแชทเป็นข้อความ</h3>
+            <ul>
+                <li><span class="check">&#x2713;</span> เป็นข้อความธรรมดา อ่านได้ทุกที่</li>
+                <li><span class="cross">&#x2717;</span> <strong>ต้องทำทีละห้องแชทด้วยมือ</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>มี 100 ห้องแชท ก็ต้องส่งออก 100 ครั้ง</strong></li>
+                <li><span class="cross">&#x2717;</span> <strong>ถ้าอยากเก็บข้อความใหม่ ต้องทำใหม่ทั้งหมด</strong></li>
+            </ul>
+
+            <div class="info-box note">
+                <p><strong>สรุป:</strong> ข้อมูลสำรองของ LINE คือสำเนาสำหรับกู้คืนสถานะล่าสุด ส่วนการส่งออกข้อความเป็นงานทำมือทีละแชท หากต้องการเก็บทุกแชท &#8212; รวมถึงข้อความที่จะเข้ามาต่อจากนี้ &#8212; คุณต้องมีที่เก็บอีกแห่งหนึ่ง</p>
+            </div>
+
+            <h2 id="chatarchive">3. เก็บแชทไว้บน Mac ด้วย ChatArchive</h2>
+            <p><strong>ChatArchive</strong> อ่านข้อมูลสำรองแชทที่ LINE บน iPhone เก็บไว้ใน iCloud แล้วสะสมเป็นประวัติบน Mac คุณอ่านแชทได้ในหน้าจอแบบแชทที่คุ้นเคย และค้นหาข้ามทุกห้องได้</p>
+
+            <h3>สิ่งที่ต้องมี</h3>
+            <ul>
+                <li>Mac ที่ใช้ <strong>macOS 14.0 ขึ้นไป</strong></li>
+                <li>LINE บน iPhone และ Mac ที่ลงชื่อเข้าใช้ iCloud ด้วย Apple ID เดียวกัน</li>
+                <li>ChatArchive จาก<a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">หน้าสินค้าบน Gumroad</a> วางไว้ในโฟลเดอร์ Applications</li>
+            </ul>
+
+            <div class="info-box note">
+                <p><strong>ไม่ต้องตั้งค่าสิทธิ์ล่วงหน้า:</strong> การนำเข้าจากข้อมูลสำรอง iCloud ไม่ต้องตั้งค่าสิทธิ์ใน macOS ล่วงหน้า เพียงตรวจสอบการตั้งค่า iCloud ตามขั้นตอนด้านล่าง</p>
+            </div>
+
+            <div class="blog-step">
+                <div class="blog-step-number">1</div>
+                <div class="blog-step-body">
+                    <h3>สำรองข้อมูล LINE บน iPhone</h3>
+                    <p>ใน LINE บน iPhone ไปที่ หน้าหลัก &rarr; การตั้งค่า (รูปเฟือง) &rarr; <strong>สำรองข้อมูลแชต</strong> &rarr; <strong>สำรองข้อมูลตอนนี้</strong> และเปิด <strong>สำรองข้อมูลอัตโนมัติ</strong> ในหน้าเดียวกัน จากนั้นตรวจสอบว่าเปิด LINE ไว้ใน การตั้งค่า ของ iPhone &rarr; [ชื่อของคุณ] &rarr; iCloud &rarr; iCloud Drive</p>
+                </div>
+            </div>
+
+            <div class="blog-step">
+                <div class="blog-step-number">2</div>
+                <div class="blog-step-body">
+                    <h3>เปิด iCloud Drive บน Mac</h3>
+                    <p>ลงชื่อเข้าใช้ด้วย Apple ID เดียวกัน แล้วเปิด iCloud Drive ใน การตั้งค่าระบบ &rarr; [ชื่อของคุณ] &rarr; iCloud แม้จะเปิด "จัดการพื้นที่จัดเก็บของ Mac ให้เหมาะสม" ไว้ ChatArchive ก็จะดาวน์โหลดไฟล์ที่จำเป็นให้</p>
+                </div>
+            </div>
+
+            <div class="blog-step">
+                <div class="blog-step-number">3</div>
+                <div class="blog-step-body">
+                    <h3>คลิก "นำเข้าจากข้อมูลสำรอง iCloud"</h3>
+                    <p>ใน ChatArchive เลือก <strong>ไฟล์ &rarr; นำเข้าจาก LINE&hellip;</strong> หรือคลิก <strong>นำเข้าจาก LINE</strong> ในแถบด้านข้าง แล้วคลิก <strong>นำเข้าจากข้อมูลสำรอง iCloud</strong> หากพบข้อมูลสำรองหลายชุดให้เลือกชุดที่ต้องการ ครั้งแรกอาจใช้เวลาหลายนาที เมื่อเสร็จแล้วให้ตรวจสอบจำนวนแชทและข้อความ รวมถึงตำแหน่งจัดเก็บ</p>
+                </div>
+            </div>
+
+            <div class="blog-step">
+                <div class="blog-step-number">4</div>
+                <div class="blog-step-body">
+                    <h3>ครั้งต่อไปเพิ่มเฉพาะข้อความใหม่</h3>
+                    <p>เมื่อนำเข้าอีกครั้ง ChatArchive จะเพิ่มเฉพาะข้อความใหม่ &#8212; ไม่มีข้อความซ้ำ ข้อความที่คุณลบบน iPhone หรือไม่มีในข้อมูลสำรองแล้วจะยังอยู่ใน ChatArchive ปุ่ม <strong>สร้างใหม่ทั้งหมด</strong> ในหน้าจอนำเข้าจะสร้างชื่อแชทและยอดรวมใหม่ และก็ไม่ลบประวัติเช่นกัน</p>
+                </div>
+            </div>
+
+            <div class="info-box tip">
+                <p><strong>ทำไมจึงสำคัญ:</strong> ข้อมูลสำรองของ LINE ถูกเขียนทับเสมอ แต่ประวัติใน ChatArchive มีแต่จะเพิ่มขึ้น ทุกครั้งที่สำรองข้อมูลบน iPhone แล้วนำเข้าบน Mac คลังแชทของคุณก็จะยาวขึ้นเรื่อยๆ</p>
+            </div>
+
+            <h3>นำเข้าจาก LINE for Mac (ขึ้นอยู่กับสภาพแวดล้อม)</h3>
+            <p>หากคุณใช้ LINE บน Mac ด้วย สามารถเลือก <strong>ไฟล์ &rarr; นำเข้าจาก LINE&hellip;</strong> (&#8984;&#8679;I) &rarr; <strong>นำเข้าจาก LINE for Mac</strong> ได้เช่นกัน (ใช้ได้ฟรี) ให้เข้าสู่ระบบ LINE บน Mac จบการโทร LINE และปลดล็อกหน้าจอไว้ เมื่อมีการถามให้คลิก <strong>ไม่ได้อยู่ระหว่างการโทร ดำเนินการต่อ</strong> หาก macOS ขอสิทธิ์เข้าถึงไฟล์ ให้อนุญาต (การตั้งค่าระบบ &rarr; ความเป็นส่วนตัวและความปลอดภัย &rarr; ไฟล์และโฟลเดอร์)</p>
+
+            <div class="info-box warning">
+                <p><strong>ข้อควรทราบ:</strong> วิธีนี้ขึ้นอยู่กับเวอร์ชันและบิลด์ของ macOS และ LINE อย่างมาก และอาจใช้ไม่ได้หลังการอัปเดต ตรวจสอบกับเครื่องจริงเมื่อ 3 ธันวาคม 2026 บน Apple Silicon (M3 Ultra) / macOS 27.0.1 / LINE 26.6.0 (บิลด์ 4004) ไม่รับประกันสภาพแวดล้อมอื่น อ่านได้เฉพาะข้อมูลที่ยังอยู่ใน LINE for Mac &#8212; ไม่ได้กู้คืนประวัติที่ลบไปแล้วหรือประวัติที่มีเฉพาะบน iPhone แชทที่นำเข้าด้วยวิธีนี้จะไม่ถูกรวมกับข้อมูลจาก iCloud โดยอัตโนมัติ และแชทใหม่จะถูกตั้งเป็น "ไม่ส่งให้ AI" ตั้งแต่แรก</p>
+            </div>
+
+            <h2 id="daily">4. นำเข้าอัตโนมัติรายวันและ Markdown รายวัน (แบบชำระเงิน)</h2>
+            <p>เวอร์ชันแบบชำระเงินช่วยให้ไม่ต้องคอยจำว่าต้องนำเข้า เปิดการตั้งค่า (&#8984;,) &rarr; <strong>ระบบอัตโนมัติและ AI</strong> แล้วในส่วน <strong>นำเข้าอัตโนมัติรายวัน</strong> ให้เปิด <strong>นำเข้าจากการสำรองข้อมูล iCloud โดยอัตโนมัติทุกวัน</strong> และเลือกเวลาใน <strong>เวลาที่ทำงาน</strong></p>
+            <ul>
+                <li>ตัวช่วยขนาดเล็กจะตรวจสอบทุกชั่วโมง และทำงานเมื่อเลยเวลาที่ตั้งไว้ขณะที่ Mac เปิดอยู่ &#8212; จึงอาจช้าได้สูงสุดประมาณ 1 ชั่วโมง</li>
+                <li>หากข้อมูลสำรอง iCloud ไม่เปลี่ยนแปลงจากครั้งก่อน จะไม่ทำอะไร</li>
+                <li>ครั้งแรก macOS อาจขอให้อนุญาตใน รายการเข้าสู่ระบบ</li>
+            </ul>
+
+            <h3>ไฟล์ Markdown รายวัน เหมือนสมุดบันทึก</h3>
+            <p>เปิด <strong>เขียนไฟล์ Markdown แยกตามวันทุกครั้งหลังซิงค์</strong> ในหน้าเดียวกัน ChatArchive จะเขียนไฟล์วันละหนึ่งไฟล์ลงในโฟลเดอร์ที่คุณเลือก เป็น <code>YYYY/MM/YYYY-MM-DD.md</code> เปิดโฟลเดอร์นั้นในแอปจดโน้ตอย่าง Obsidian ก็จะย้อนดูได้ทีละวันว่าคุยกับใครเรื่องอะไร แชทที่ตั้งเป็น "ไม่ส่งให้ AI" จะไม่ถูกเขียนลงไฟล์</p>
+
+            <h2 id="usage">5. ใช้ประโยชน์จากคลังแชทได้อย่างไร</h2>
+
+            <h3>ค้นหาทุกแชทพร้อมกัน</h3>
+            <p>การค้นหาแบบเต็มข้อความจะค้นทุกห้องแชทพร้อมกัน ร้านอาหารที่เพื่อนเคยแนะนำ หรือวันเดินทางเมื่อปีก่อน &#8212; หาเจอได้ในไม่กี่วินาที สติกเกอร์ก็แสดงเป็นรูปภาพด้วย</p>
+
+            <h3>ส่งออกเป็น HTML หรือ Markdown</h3>
+            <p>ใช้ <strong>ไฟล์ &rarr; ส่งออกเป็น HTML / Markdown&hellip;</strong> เพื่อบันทึกแชทเป็น HTML ที่เปิดได้ในเบราว์เซอร์ทุกตัว (ฝังสติกเกอร์ไว้) หรือเป็น Markdown ใน ZIP หนึ่งไฟล์ .md ต่อหนึ่งแชท ใช้กับ Obsidian ได้ทันที การส่งออกแชทเดียวเป็น HTML ใช้ได้ฟรี ส่วนการส่งออกทุกแชทเป็น HTML และการส่งออก Markdown (ZIP) เป็นฟีเจอร์แบบชำระเงิน</p>
+
+            <h3>ถาม AI เกี่ยวกับแชทของคุณ (Claude, Codex)</h3>
+            <p>เวอร์ชันแบบชำระเงินมีเซิร์ฟเวอร์ MCP ในตัว ให้ผู้ช่วย AI อ่านคลังแชทของคุณได้ ChatArchive แสดงวิธีตั้งค่าสำหรับ Claude Desktop, Claude Code และ Codex (CLI และแอป Codex) ไว้ใน ระบบอัตโนมัติและ AI โดย AI สามารถดูรายการแชท อ่านข้อความ ค้นหาแบบเต็มข้อความ อ่านบทสนทนาของวันใดวันหนึ่ง และดูสถานะการซิงค์ได้ ทั้งหมดเป็นแบบอ่านอย่างเดียว ไม่แก้ไขข้อมูลของคุณ</p>
+            <p>ตัวอย่างคำถาม:</p>
+            <ul>
+                <li>"สรุปบทสนทนา LINE เมื่อวานให้หน่อย"</li>
+                <li>"เดือนที่แล้วฉันคุยอะไรกับต้นบ้าง"</li>
+                <li>"หาแชทที่เราคุยกันเรื่องทริปเที่ยว"</li>
+            </ul>
+
+            <div class="info-box note">
+                <p><strong>"ไม่ส่งให้ AI":</strong> ตั้งได้ทีละแชท แชทเหล่านี้จะถือว่าไม่มีอยู่เมื่อ AI ค้นดู และไม่ถูกเขียนลง Markdown รายวัน ใช้กับบทสนทนาที่ไม่อยากให้ AI เห็น</p>
+            </div>
+            <p><a href="/ChatArchive-support/th/blog/line-backup-notebooklm.html">&#x2192; วิธีวิเคราะห์แชท LINE ที่ส่งออกด้วย NotebookLM</a></p>
+
+            <h2 id="pricing">6. ฟีเจอร์ฟรีและแบบชำระเงิน</h2>
+            <ul>
+                <li><strong>ฟรี:</strong> นำเข้าจากข้อมูลสำรอง iCloud หรือ LINE for Mac (รวมถึงการเพิ่มข้อความใหม่), อ่าน, ค้นหาข้อความทั้งหมด, บันทึกแชทเดียวเป็นข้อความหรือ HTML</li>
+                <li><strong>เวอร์ชันแบบชำระเงิน:</strong> การเชื่อมต่อ AI (MCP), นำเข้าอัตโนมัติรายวัน, Markdown รายวัน, ส่งออกทุกแชท (ข้อความและ HTML), ส่งออก Markdown (ZIP)</li>
+            </ul>
+            <p>เวอร์ชันแบบชำระเงิน<strong>ซื้อครั้งเดียว US$6</strong> ซื้อได้ที่<a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">หน้าสินค้าบน Gumroad</a> แล้วป้อนคีย์ใบอนุญาตที่ได้รับในหน้าจอ <strong>เปิดใช้งานใบอนุญาต</strong> ของ ChatArchive</p>
+
+            <h2 id="privacy">7. ความเป็นส่วนตัว</h2>
+            <p>ประวัติแชทของคุณถูกจัดเก็บไว้บน Mac (<code>~/Library/Application Support/ChatArchive/</code>) และ ChatArchive ไม่อัปโหลดไปที่ใดเลย หากต้องการเปิดโฟลเดอร์ ให้เลือก ไฟล์ &rarr; แสดงตำแหน่งจัดเก็บใน Finder</p>
+            <p>แต่ไม่ได้หมายความว่าแอปจะไม่เชื่อมต่อเครือข่ายเลย แอปจะเชื่อมต่อในกรณีต่อไปนี้:</p>
+            <ul>
+                <li><strong>iCloud:</strong> macOS ดาวน์โหลดข้อมูลสำรอง LINE จาก iCloud</li>
+                <li><strong>รูปสติกเกอร์:</strong> ChatArchive ดึงรูปสติกเกอร์จากเซิร์ฟเวอร์สติกเกอร์ของ LINE และแคชไว้บน Mac</li>
+                <li><strong>ใบอนุญาต:</strong> ตรวจสอบใบอนุญาตกับ Gumroad</li>
+                <li><strong>การเชื่อมต่อ AI (MCP):</strong> เมื่อคุณถาม AI บทสนทนาที่ AI อ่านจะถูกส่งไปยังผู้ให้บริการ AI นั้น (Anthropic, OpenAI ฯลฯ)</li>
+            </ul>
+            <p>ดูรายละเอียดได้ที่<a href="/ChatArchive-support/th/privacy">นโยบายความเป็นส่วนตัว</a></p>
+
+            <h2 id="faq">8. คำถามที่พบบ่อย</h2>
+
+            <h3>Q: ต้องใช้ LINE for Mac หรือไม่?</h3>
+            <p>ไม่ต้อง การนำเข้าจากข้อมูลสำรอง iCloud ไม่ต้องใช้ LINE for Mac เลย เพียงสำรองแชทใน LINE บน iPhone และเปิด iCloud Drive บน Mac ก็พร้อมใช้งาน</p>
+
+            <h3>Q: ใช้กับ LINE บน Android ได้หรือไม่?</h3>
+            <p>ไม่ได้ ChatArchive อ่านข้อมูลสำรองแชทที่ LINE บน iPhone สร้างไว้ใน iCloud ไม่รองรับข้อมูลสำรองใน Google Drive จาก Android</p>
+
+            <h3>Q: นำเข้าอีกครั้งแล้วข้อมูลเดิมจะหายไหม?</h3>
+            <p>ไม่หาย จะเพิ่มเฉพาะข้อความใหม่โดยไม่ซ้ำ ข้อความที่ลบบน iPhone หรือหายไปจากข้อมูลสำรองจะยังอยู่ใน ChatArchive</p>
+
+            <h3>Q: รูปภาพและวิดีโอถูกบันทึกด้วยหรือไม่?</h3>
+            <p>สติกเกอร์แสดงเป็นรูปภาพ แต่ตัวไฟล์รูปภาพและวิดีโอจะไม่ถูกบันทึก ในแชทจะแสดงเป็นป้าย เช่น "[รูปภาพ]"</p>
+
+            <h3>Q: ควรนำเข้าบ่อยแค่ไหน?</h3>
+            <p>เปิด สำรองข้อมูลอัตโนมัติ ใน LINE บน iPhone และใช้การนำเข้าอัตโนมัติรายวัน (แบบชำระเงิน) ก็ไม่ต้องนำเข้าเองอีก ในเวอร์ชันฟรี ให้คลิก นำเข้าจากข้อมูลสำรอง iCloud เป็นครั้งคราว &#8212; จะเพิ่มเฉพาะส่วนที่เปลี่ยนแปลงตั้งแต่ครั้งก่อน</p>
+
+            <h3>Q: ทดลองใช้ฟรีได้หรือไม่?</h3>
+            <p>ได้ การนำเข้า การอ่าน และการค้นหาแบบเต็มข้อความใช้ได้ฟรี ซื้อเวอร์ชันแบบชำระเงิน (US$6) เมื่อต้องการนำเข้าอัตโนมัติ เชื่อมต่อ AI หรือส่งออกทุกแชท</p>
+
+            <h2>บทความที่เกี่ยวข้อง</h2>
+            <ul>
+                <li><a href="/ChatArchive-support/th/blog/line-export-all-chats.html">วิธีส่งออกประวัติแชท LINE ทั้งหมดเป็นไฟล์ข้อความ</a></li>
+                <li><a href="/ChatArchive-support/th/blog/line-backup-notebooklm.html">วิธีอัปโหลดประวัติแชท LINE ไปยัง NotebookLM เพื่อวิเคราะห์ด้วย AI</a></li>
+                <li><a href="/ChatArchive-support/th/blog/chatarchive-getting-started.html">วิธีใช้ ChatArchive &#8212; คู่มือฉบับสมบูรณ์ตั้งแต่ติดตั้งจนถึงการใช้งาน</a></li>
+            </ul>
+
+            <div class="cta-box">
+                <h2>ปกป้องประวัติแชท &#8212; สำรองข้อมูลตั้งแต่วันนี้</h2>
+                <p>อย่ารอจนเปลี่ยนเครื่องหรือบัญชีมีปัญหาแล้วสายเกินไป<br>เก็บประวัติแชท LINE ทั้งหมดไว้บน Mac ด้วย ChatArchive</p>
+                <div class="cta-buttons">
+                    <a href="/ChatArchive-support/manual/th/#license" class="btn-download">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        ซื้อและเปิดใช้งานใบอนุญาต
+                    </a>
+                    <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-license" target="_blank" rel="noopener">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        ดาวน์โหลด
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 ChatArchive. All rights reserved.</p>
+        </footer>
+    </div>
+</div>
+<script>
+(function() {
+    var savedLang = localStorage.getItem('hakaru-lang');
+    var currentPath = window.location.pathname;
+
+    function detectLang() {
+        if (savedLang) return savedLang;
+        var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (navLang.startsWith('ja')) return 'ja';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('de')) return 'de';
+        if (navLang.startsWith('es')) return 'es';
+        if (navLang.startsWith('it')) return 'it';
+        if (navLang.startsWith('ko')) return 'ko';
+        if (navLang.startsWith('nl')) return 'nl';
+        if (navLang.startsWith('pt')) return 'pt-BR';
+        if (navLang.startsWith('sv')) return 'sv';
+        if (navLang.startsWith('th')) return 'th';
+        if (navLang.startsWith('zh-hant') || navLang === 'zh-tw' || navLang === 'zh-hk') return 'zh-Hant';
+        return 'en';
+    }
+
+    function getCurrentPageLang() {
+        var p = currentPath;
+        if (p.includes('/ChatArchive-support/fr/')) return 'fr';
+        if (p.includes('/ChatArchive-support/de/')) return 'de';
+        if (p.includes('/ChatArchive-support/es/')) return 'es';
+        if (p.includes('/ChatArchive-support/it/')) return 'it';
+        if (p.includes('/ChatArchive-support/ko/')) return 'ko';
+        if (p.includes('/ChatArchive-support/nl/')) return 'nl';
+        if (p.includes('/ChatArchive-support/pt-BR/')) return 'pt-BR';
+        if (p.includes('/ChatArchive-support/sv/')) return 'sv';
+        if (p.includes('/ChatArchive-support/zh-Hant/')) return 'zh-Hant';
+        if (p.includes('/ChatArchive-support/th/')) return 'th';
+        if (p.includes('/ChatArchive-support/en/')) return 'en';
+        return 'ja';
+    }
+
+    var pageLang = getCurrentPageLang();
+    var userLang = detectLang();
+    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+        var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
+        if (langAlt && langAlt.href) {
+            window.location.href = langAlt.href;
+            return;
+        }
+    }
+
+    // Accordion
+    document.querySelectorAll('.sidebar-app-header').forEach(function(header) {
+        header.addEventListener('click', function() {
+            var links = this.nextElementSibling;
+            var wasExpanded = this.classList.contains('expanded');
+            document.querySelectorAll('.sidebar-app-header').forEach(function(h) {
+                h.classList.remove('expanded');
+                if (h.nextElementSibling) h.nextElementSibling.classList.remove('show');
+            });
+            if (!wasExpanded) {
+                this.classList.add('expanded');
+                if (links) links.classList.add('show');
+            }
+        });
+    });
+
+    var currentApp = document.querySelector('.sidebar-app-header.active');
+    if (currentApp) {
+        currentApp.classList.add('expanded');
+        if (currentApp.nextElementSibling) currentApp.nextElementSibling.classList.add('show');
+    }
+
+    var toggle = document.querySelector('.sidebar-toggle');
+    var sidebar = document.querySelector('.sidebar');
+    var overlay = document.querySelector('.sidebar-overlay');
+    if (toggle) {
+        toggle.addEventListener('click', function() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+        });
+    }
+    if (overlay) {
+        overlay.addEventListener('click', function() {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        });
+    }
+
+    document.querySelectorAll('.sidebar-lang-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            localStorage.setItem('hakaru-lang', this.dataset.lang);
+        });
+    });
+})();
+
+</script>
+</div>
+<script>
+(function() {
+    var savedLang = localStorage.getItem('hakaru-lang');
+    var activeLangButton = document.querySelector('.sidebar-lang-btn.active');
+    var pageLang = activeLangButton ? activeLangButton.dataset.lang : 'en';
+
+    function detectLang() {
+        if (savedLang) return savedLang;
+        var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (navLang.startsWith('ja')) return 'ja';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('de')) return 'de';
+        if (navLang.startsWith('es')) return 'es';
+        if (navLang.startsWith('it')) return 'it';
+        if (navLang.startsWith('ko')) return 'ko';
+        if (navLang.startsWith('nl')) return 'nl';
+        if (navLang === 'pt-br' || navLang.startsWith('pt')) return 'pt-BR';
+        if (navLang.startsWith('sv')) return 'sv';
+        if (navLang === 'zh-tw' || navLang === 'zh-hk' || navLang.startsWith('zh-hant')) {
+            return 'zh-Hant';
+        }
+        if (navLang.startsWith('th')) return 'th';
+        return 'en';
+    }
+
+    var userLang = detectLang();
+    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+        var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
+        if (langAlt && langAlt.href) {
+            window.location.href = langAlt.href;
+            return;
+        }
+    }
+
+    // Accordion
+    document.querySelectorAll('.sidebar-app-header').forEach(function(header) {
+        header.addEventListener('click', function() {
+            var links = this.nextElementSibling;
+            var wasExpanded = this.classList.contains('expanded');
+            // Collapse all
+            document.querySelectorAll('.sidebar-app-header').forEach(function(h) {
+                h.classList.remove('expanded');
+                if (h.nextElementSibling) h.nextElementSibling.classList.remove('show');
+            });
+            // Toggle clicked
+            if (!wasExpanded) {
+                this.classList.add('expanded');
+                if (links) links.classList.add('show');
+            }
+        });
+    });
+
+    // Auto-expand current app
+    var currentApp = document.querySelector('.sidebar-app-header.active');
+    if (currentApp) {
+        currentApp.classList.add('expanded');
+        if (currentApp.nextElementSibling) {
+            currentApp.nextElementSibling.classList.add('show');
+        }
+    }
+
+    // Mobile toggle
+    var toggle = document.querySelector('.sidebar-toggle');
+    var sidebar = document.querySelector('.sidebar');
+    var overlay = document.querySelector('.sidebar-overlay');
+    if (toggle) {
+        toggle.addEventListener('click', function() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+        });
+    }
+    if (overlay) {
+        overlay.addEventListener('click', function() {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        });
+    }
+
+    // Language switch saves preference
+    document.querySelectorAll('.sidebar-lang-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            localStorage.setItem('hakaru-lang', this.dataset.lang);
+        });
+    });
+})();
+
+</script>
+</div>
+<script>
+(function() {
+    var savedLang = localStorage.getItem('hakaru-lang');
+    var activeLangButton = document.querySelector('.sidebar-lang-btn.active');
+    var pageLang = activeLangButton ? activeLangButton.dataset.lang : 'en';
+
+    function detectLang() {
+        if (savedLang) return savedLang;
+        var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (navLang.startsWith('ja')) return 'ja';
+        if (navLang.startsWith('fr')) return 'fr';
+        if (navLang.startsWith('de')) return 'de';
+        if (navLang.startsWith('es')) return 'es';
+        if (navLang.startsWith('it')) return 'it';
+        if (navLang.startsWith('ko')) return 'ko';
+        if (navLang.startsWith('nl')) return 'nl';
+        if (navLang === 'pt-br' || navLang.startsWith('pt')) return 'pt-BR';
+        if (navLang.startsWith('sv')) return 'sv';
+        if (navLang === 'zh-tw' || navLang === 'zh-hk' || navLang.startsWith('zh-hant')) {
+            return 'zh-Hant';
+        }
+        if (navLang.startsWith('th')) return 'th';
+        return 'en';
+    }
+
+    var userLang = detectLang();
+    if (!savedLang && (!document.referrer || !document.referrer.includes('hakaru.net')) && pageLang !== userLang) {
+        var langAlt = document.querySelector('.sidebar-lang-btn[data-lang="' + userLang + '"]');
+        if (langAlt && langAlt.href) {
+            window.location.href = langAlt.href;
+            return;
+        }
+    }
+
+    // Accordion
+    document.querySelectorAll('.sidebar-app-header').forEach(function(header) {
+        header.addEventListener('click', function() {
+            var links = this.nextElementSibling;
+            var wasExpanded = this.classList.contains('expanded');
+            // Collapse all
+            document.querySelectorAll('.sidebar-app-header').forEach(function(h) {
+                h.classList.remove('expanded');
+                if (h.nextElementSibling) h.nextElementSibling.classList.remove('show');
+            });
+            // Toggle clicked
+            if (!wasExpanded) {
+                this.classList.add('expanded');
+                if (links) links.classList.add('show');
+            }
+        });
+    });
+
+    // Auto-expand current app
+    var currentApp = document.querySelector('.sidebar-app-header.active');
+    if (currentApp) {
+        currentApp.classList.add('expanded');
+        if (currentApp.nextElementSibling) {
+            currentApp.nextElementSibling.classList.add('show');
+        }
+    }
+
+    // Mobile toggle
+    var toggle = document.querySelector('.sidebar-toggle');
+    var sidebar = document.querySelector('.sidebar');
+    var overlay = document.querySelector('.sidebar-overlay');
+    if (toggle) {
+        toggle.addEventListener('click', function() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+        });
+    }
+    if (overlay) {
+        overlay.addEventListener('click', function() {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        });
+    }
+
+    // Language switch saves preference
+    document.querySelectorAll('.sidebar-lang-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            localStorage.setItem('hakaru-lang', this.dataset.lang);
+        });
+    });
+})();
+
+</script>
+</body>
+</html>

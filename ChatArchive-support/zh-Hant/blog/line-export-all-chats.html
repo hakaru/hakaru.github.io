@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>如何將 LINE 所有聊天記錄匯出為文字檔 - ChatArchive</title>
-    <meta name="description" content="完整說明如何將 LINE 所有聊天記錄批次匯出為文字檔。了解標準功能的限制，以及使用 ChatArchive 一次備份所有聊天記錄的步驟。">
+    <meta name="description" content="完整說明如何將 LINE 所有聊天記錄批次匯出為文字檔。了解標準功能的限制，以及使用 ChatArchive 一次匯出所有聊天記錄的方法。">
     <meta property="og:title" content="如何將 LINE 所有聊天記錄匯出為文字檔【批次匯出】">
-    <meta property="og:description" content="LINE 聊天記錄全數匯出為文字檔。標準功能只能逐一匯出，使用 ChatArchive 即可一次批次備份。">
+    <meta property="og:description" content="LINE 聊天記錄全數匯出為文字檔。標準功能只能逐一匯出，使用 ChatArchive 即可一次匯出所有聊天。">
     <meta property="og:type" content="article">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -18,11 +18,15 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
+        "@type": "BlogPosting",
         "headline": "如何將 LINE 所有聊天記錄匯出為文字檔",
-        "description": "完整說明如何將 LINE 所有聊天記錄批次匯出為文字檔。了解標準功能的限制，以及使用 ChatArchive 一次備份所有聊天記錄的步驟。",
         "datePublished": "2025-02-22",
-        "author": { "@type": "Organization", "name": "ChatArchive" }
+        "dateModified": "2026-12-14",
+        "author": { "@type": "Person", "name": "hakaru" },
+        "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-export-all-chats" },
+        "description": "完整說明如何將 LINE 所有聊天記錄批次匯出為文字檔。了解標準功能的限制，以及使用 ChatArchive 一次匯出所有聊天記錄的方法。",
+        "inLanguage": "zh-Hant"
     }
     </script>
     <style>
@@ -432,6 +436,11 @@ body {
 
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-export-all-chats">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/blog/line-export-all-chats">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/en/blog/line-export-all-chats">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/th/blog/line-export-all-chats">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-export-all-chats">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/en/blog/line-export-all-chats">
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -998,6 +1007,7 @@ body {
                 <span class="article-tag">備份</span>
                 <span class="article-tag">LINE</span>
                 <span>2025年2月22日</span>
+                <span>更新：2026年12月14日</span>
                 <span>閱讀時間：7 分鐘</span>
             </div>
         </div>
@@ -1102,20 +1112,20 @@ body {
 
             <h2 id="chatarchive">4. 方法 2：使用 ChatArchive 批次匯出所有聊天記錄</h2>
             <p>解決這個問題的工具就是 <strong>ChatArchive</strong>。</p>
-            <p>ChatArchive 是一款 macOS 應用程式，可直接存取 Mac 上 LINE 的資料庫，<strong>一鍵批次匯入和匯出所有聊天室的聊天記錄</strong>。</p>
+            <p>ChatArchive 是一款 macOS App，會讀取 iPhone 版 LINE 存到 iCloud 的聊天備份，<strong>把所有聊天室匯入到 Mac，再一次全部匯出</strong>。</p>
 
             <ul class="feature-list">
-                <li>一次備份所有聊天室</li>
-                <li>自動解密加密資料庫</li>
-                <li>支援文字、圖片、貼圖、影片、語音、檔案</li>
-                <li>以 .chatarchive 格式匯出與匯入</li>
+                <li>從 iCloud 備份一次匯入所有聊天室</li>
+                <li>第一次匯入後，只會加入新訊息 &#8212; 既有記錄不會被刪除</li>
+                <li>可匯出為文字、HTML 或 Markdown（ZIP）</li>
+                <li>貼圖以圖片顯示（並內嵌於 HTML）</li>
                 <li>聊天介面瀏覽 + 全文搜尋</li>
-                <li>完全本機處理 &#8212; 資料絕不會傳送至外部</li>
+                <li>聊天記錄留在您的 Mac 上 &#8212; ChatArchive 絕不上傳</li>
             </ul>
 
             <div class="mid-cta">
                 <p>一次備份所有聊天記錄 &#8212; 不需要再逐一匯出</p>
-                <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-download" target="_blank" rel="noopener">
+                <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                     購買授權
                 </a>
@@ -1135,22 +1145,22 @@ body {
                     <tr>
                         <td><strong>處理範圍</strong></td>
                         <td>逐一聊天室</td>
-                        <td><strong>所有聊天室一次處理</strong></td>
+                        <td><strong>所有聊天室一次處理</strong>（付費）</td>
                     </tr>
                     <tr>
                         <td><strong>操作次數</strong></td>
                         <td>聊天室數量 &times; 手動</td>
-                        <td><strong>一鍵完成</strong></td>
+                        <td><strong>匯入一次 + 匯出一次</strong></td>
                     </tr>
                     <tr>
-                        <td><strong>文字輸出</strong></td>
+                        <td><strong>匯出格式</strong></td>
                         <td><span class="check">&#x2713;</span> .txt</td>
-                        <td><span class="check">&#x2713;</span> .chatarchive</td>
+                        <td><span class="check">&#x2713;</span> 文字／HTML／Markdown（ZIP）</td>
                     </tr>
                     <tr>
-                        <td><strong>圖片、貼圖</strong></td>
+                        <td><strong>貼圖</strong></td>
                         <td><span class="cross">&#x2717;</span> 不支援</td>
-                        <td><span class="check">&#x2713;</span> 從快取取得</td>
+                        <td><span class="check">&#x2713;</span> 以圖片顯示</td>
                     </tr>
                     <tr>
                         <td><strong>全文搜尋</strong></td>
@@ -1163,19 +1173,19 @@ body {
                         <td><span class="check">&#x2713;</span></td>
                     </tr>
                     <tr>
-                        <td><strong>隱私</strong></td>
-                        <td>在裝置上完成</td>
-                        <td><strong>完全本機處理</strong></td>
+                        <td><strong>保存方式</strong></td>
+                        <td>匯出的檔案</td>
+                        <td><strong>在 Mac 上持續累積的記錄</strong></td>
                     </tr>
                     <tr>
                         <td><strong>支援系統</strong></td>
                         <td>iOS / Android / PC</td>
-                        <td>macOS 14.0+</td>
+                        <td>macOS 14.0+（iPhone 版 LINE 的 iCloud 備份）</td>
                     </tr>
                     <tr>
                         <td><strong>費用</strong></td>
                         <td>免費</td>
-                        <td>需購買授權</td>
+                        <td>匯入與搜尋免費；匯出所有聊天 US$6，一次買斷</td>
                     </tr>
                 </tbody>
             </table>
@@ -1184,29 +1194,29 @@ body {
 
             <h3>必要環境</h3>
             <ul>
-                <li><strong>macOS 14.0（Sonoma）或更新版本</strong></li>
-                <li><strong>Mac 版 LINE 已安裝</strong>（已登入狀態）</li>
+                <li><strong>macOS 14.0 或以上版本</strong></li>
+                <li><strong>iPhone 上的 LINE</strong>，以及使用相同 Apple ID 登入 iCloud 的 Mac</li>
             </ul>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
                     <h3>下載 ChatArchive</h3>
-                    <p>從官方網站下載 ChatArchive，並放入應用程式資料夾。</p>
+                    <p>從 Gumroad 商品頁面取得 ChatArchive，並放入「應用程式」檔案夾。</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>購買並啟用授權</h3>
-                    <p>購買授權後，在應用程式內輸入授權金鑰進行啟用。</p>
+                    <h3>購買並啟用授權（匯出所有聊天時需要）</h3>
+                    <p>匯入、閱讀與搜尋都是免費的。若要匯出所有聊天，請在 Gumroad 購買付費版，並在 ChatArchive 的<strong>「授權啟用」</strong>畫面輸入授權碼。</p>
                 </div>
             </div>
 
             <div class="mid-cta">
-                <p>購買授權以解鎖所有功能</p>
-                <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-download" target="_blank" rel="noopener">
+                <p>購買授權即可匯出所有聊天</p>
+                <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                     購買授權
                 </a>
@@ -1215,8 +1225,8 @@ body {
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>授予完整磁碟存取權</h3>
-                    <p>在<strong>系統設定 &gt; 隱私權與安全性 &gt; 完整磁碟存取權</strong>中新增並啟用 ChatArchive。這是存取 LINE 資料庫所必需的權限。</p>
+                    <h3>在 iPhone 的 LINE 備份</h3>
+                    <p>在 iPhone 的 LINE 中點選「主頁」&rarr; 設定（齒輪）&rarr;<strong>「聊天備份」</strong>&rarr;<strong>「立即備份」</strong>。確認 iPhone 的「設定」&rarr;（你的名稱）&rarr; iCloud &rarr; iCloud 雲碟 中已開啟 LINE，且 Mac 上已開啟 iCloud 雲碟。不需要事先在 macOS 中設定權限。</p>
                 </div>
             </div>
 
@@ -1226,15 +1236,15 @@ body {
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
                     <h3>啟動 ChatArchive</h3>
-                    <p>從應用程式資料夾啟動 ChatArchive。請確認 Mac 版 LINE 已預先安裝並完成登入。</p>
+                    <p>從「應用程式」檔案夾啟動 ChatArchive。</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>點擊「匯入」</h3>
-                    <p>點擊主畫面上的「匯入」按鈕。系統會<strong>自動偵測、解密並匯入</strong> LINE 的加密資料庫。無需繁瑣的檔案選取。</p>
+                    <h3>按下「從 iCloud 備份匯入」</h3>
+                    <p>選擇<strong>「檔案 &rarr; 從 LINE 匯入…」</strong>或按側邊欄的<strong>「從 LINE 匯入」</strong>，再按<strong>「從 iCloud 備份匯入」</strong>。第一次匯入可能需要數分鐘。</p>
                 </div>
             </div>
 
@@ -1250,16 +1260,16 @@ body {
                 <div class="blog-step-number">4</div>
                 <div class="blog-step-body">
                     <h3>匯出</h3>
-                    <p>從選單中選擇匯出，並指定儲存位置。所有資料將以 <strong>.chatarchive 格式</strong>儲存。</p>
+                    <p>若要將所有聊天匯出為文字，請按側邊欄的<strong>「匯出全部」</strong>。若要匯出為 HTML 或 Markdown，請選擇<strong>「檔案 &rarr; 匯出為 HTML／Markdown…」</strong>，再選擇格式與儲存位置。</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>備份檔案的保管：</strong>匯出的 .chatarchive 檔案建議儲存至外接硬碟或雲端儲存空間。使用 ChatArchive 重新匯入後，隨時可以瀏覽。</p>
+                <p><strong>備份檔案的保管：</strong>文字與 HTML 檔案不需要 ChatArchive 也能閱讀，建議另外複製一份到外接硬碟。ChatArchive 內的記錄也會隨著之後每次匯入新訊息而持續增加。</p>
             </div>
 
-            <h2 id="format">8. 匯出的文字內容</h2>
-            <p>使用 ChatArchive 匯入的資料包含以下內容。</p>
+            <h2 id="format">8. 匯出的內容</h2>
+            <p>各類訊息在 ChatArchive 中的顯示方式如下。</p>
 
             <table class="compare-table">
                 <thead>
@@ -1269,55 +1279,31 @@ body {
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>文字</td>
-                        <td>訊息內容完整保存</td>
-                    </tr>
-                    <tr>
-                        <td>圖片</td>
-                        <td>從快取取得（若無快取則顯示預設圖片）</td>
-                    </tr>
-                    <tr>
-                        <td>貼圖</td>
-                        <td>從快取取得（若無快取則顯示預設圖片）</td>
-                    </tr>
-                    <tr>
-                        <td>影片</td>
-                        <td>記錄中繼資訊</td>
-                    </tr>
-                    <tr>
-                        <td>語音訊息</td>
-                        <td>記錄中繼資訊</td>
-                    </tr>
-                    <tr>
-                        <td>檔案</td>
-                        <td>記錄檔案名稱</td>
-                    </tr>
-                    <tr>
-                        <td>位置資訊</td>
-                        <td>記錄地址與座標資訊</td>
-                    </tr>
-                    <tr>
-                        <td>聯絡人</td>
-                        <td>記錄分享的聯絡人資訊</td>
-                    </tr>
+                    <tr><td>文字</td><td>訊息內容完整保存</td></tr>
+                    <tr><td>貼圖</td><td>從 LINE 的貼圖伺服器取得圖片並快取在 Mac 上（匯出 HTML 時內嵌）</td></tr>
+                    <tr><td>圖片</td><td>顯示為「[圖片]」&#8212; 檔案本身不會被保存</td></tr>
+                    <tr><td>影片</td><td>顯示為「[影片]」</td></tr>
+                    <tr><td>語音訊息</td><td>顯示為「[語音訊息]」</td></tr>
+                    <tr><td>檔案</td><td>顯示為「[檔案]」</td></tr>
+                    <tr><td>位置資訊</td><td>顯示為「[位置資訊]」</td></tr>
+                    <tr><td>聯絡人</td><td>顯示為「[分享聯絡人]」</td></tr>
                 </tbody>
             </table>
 
             <div class="info-box note">
-                <p><strong>與 LINE 標準匯出的差異：</strong>LINE 標準文字匯出只能記錄文字訊息，但 ChatArchive 會盡可能從快取中取得圖片、貼圖等多媒體訊息。</p>
+                <p><strong>與 LINE 標準匯出的差異：</strong>LINE 標準文字匯出只能記錄文字，ChatArchive 則會以圖片顯示貼圖，並在匯出的 HTML 中內嵌貼圖。</p>
             </div>
 
             <h2 id="usecase">9. 匯出資料的活用方式</h2>
 
             <h3>作為長期備份保存</h3>
-            <p>在更換手機、轉移帳號或退出 LINE 之前，備份所有聊天記錄。以防萬一的資料遺失。</p>
+            <p>在更換手機、轉移帳號或退出 LINE 之前，備份所有聊天記錄，以防萬一的資料遺失。</p>
 
             <h3>搜尋過去的對話</h3>
             <p>使用 ChatArchive 的全文搜尋功能，即可跨所有聊天室搜尋「那家餐廳的名字」「去年的約定」等內容。</p>
 
             <h3>使用 AI 分析</h3>
-            <p>將匯出的文字資料載入 Google NotebookLM 等 AI 工具，即可進行摘要、分析和資訊擷取。</p>
+            <p>將匯出的文字資料載入 Google NotebookLM 等 AI 工具，即可進行摘要、分析和資訊擷取。使用付費版時，Claude Desktop 或 Codex 等 AI 助理也能直接讀取聊天，不必匯出（設為「不提供給 AI」的聊天會被隱藏）。</p>
             <p><a href="/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm.html">&#x2192; 如何使用 NotebookLM 分析 LINE 聊天記錄</a></p>
 
             <h3>作為回憶的記錄</h3>
@@ -1326,31 +1312,38 @@ body {
             <h2 id="faq">10. 常見問題</h2>
 
             <h3>Q：必須登入 Mac 版 LINE 嗎？</h3>
-            <p>是的。ChatArchive 會讀取 Mac 上的 LINE 資料庫。需要在 Mac 版 LINE 中至少登入一次，並完成聊天記錄的同步。</p>
+            <p>不需要。從 iCloud 備份匯入不需要 Mac 版 LINE。另外也有從 Mac 版 LINE 匯入的選項，但高度取決於 macOS 與 LINE 的版本。</p>
 
             <h3>Q：資料會被傳送至外部嗎？</h3>
-            <p>不會。ChatArchive 採用<strong>完全本機處理</strong>。完全不進行網路通訊，資料不會被傳送至網路。</p>
+            <p>聊天記錄儲存在您的 Mac 上，ChatArchive 絕不會上傳。不過，macOS 從 iCloud 下載備份、取得貼圖圖片，以及驗證授權時，App 會連線。若使用 AI 連動，AI 讀取的對話會傳送給該 AI 的提供者。</p>
 
-            <h3>Q：圖片和貼圖也會被保存嗎？</h3>
-            <p>LINE 應用程式快取中保留的圖片和貼圖可以顯示和保存。已刪除快取的舊圖片會以預設圖片顯示。</p>
+            <h3>Q：照片和影片也會被保存嗎？</h3>
+            <p>貼圖會以圖片顯示，但照片與影片的檔案本身不會被保存，會顯示為「[圖片]」等標記。</p>
 
-            <h3>Q：匯出的檔案可以在其他 Mac 上檢視嗎？</h3>
-            <p>可以。將 .chatarchive 檔案匯入至其他 Mac 的 ChatArchive 即可直接瀏覽。</p>
+            <h3>Q：匯出的檔案可以在其他電腦上檢視嗎？</h3>
+            <p>可以。文字與 HTML 檔案在任何電腦上都能開啟，HTML 用任何網頁瀏覽器都能閱讀。</p>
 
             <h3>Q：可以免費試用嗎？</h3>
-            <p>下載免費。使用所有功能需要購買授權。</p>
+            <p>可以。從 iCloud 備份匯入、閱讀、全文搜尋，以及將單一聊天儲存為文字或 HTML 都是免費的。匯出所有聊天需要付費版（US$6）。</p>
+
+            <h2>相關文章</h2>
+            <ul>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide.html">LINE 聊天記錄備份到 Mac 完整指南</a></li>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm.html">如何將 LINE 聊天記錄上傳至 NotebookLM 進行 AI 分析</a></li>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/chatarchive-getting-started.html">ChatArchive 使用指南 &#8212; 從安裝到進階使用的完整教學</a></li>
+            </ul>
 
             <div class="cta-box">
-                <h2>所有聊天記錄，一鍵備份</h2>
+                <h2>所有聊天記錄，一次保存到 Mac</h2>
                 <p>不必再逐一手動匯出。<br>使用 ChatArchive，一次完整備份您珍貴的聊天記錄。</p>
                 <div class="cta-buttons">
-                    <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-download" target="_blank" rel="noopener">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        購買授權
+                    <a href="/ChatArchive-support/manual/zh-Hant/#license" class="btn-download">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        購買與啟用授權
                     </a>
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-license" target="_blank" rel="noopener">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        免費下載
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        下載
                     </a>
                 </div>
             </div>

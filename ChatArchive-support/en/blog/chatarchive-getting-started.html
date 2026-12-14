@@ -21,7 +21,7 @@
         "@type": "BlogPosting",
         "headline": "How to Use ChatArchive - Complete Guide from Installation to Advanced Usage",
         "datePublished": "2026-03-08",
-        "dateModified": "2026-03-08",
+        "dateModified": "2026-12-14",
         "author": { "@type": "Person", "name": "hakaru" },
         "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/en/blog/chatarchive-getting-started.html" },
@@ -480,6 +480,11 @@ body {
 
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/en/blog/chatarchive-getting-started">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/blog/chatarchive-getting-started">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/en/blog/chatarchive-getting-started">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/th/blog/chatarchive-getting-started">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/chatarchive-getting-started">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/en/blog/chatarchive-getting-started">
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -1041,7 +1046,7 @@ body {
                 <a href="/ChatArchive-support/en/">Home</a> &gt; <a href="/ChatArchive-support/en/blog/">Blog</a> &gt; How to Use ChatArchive
             </nav>
             <h1>How to Use ChatArchive &#8212; Complete Guide from Installation to Advanced Usage</h1>
-            <p class="article-meta">Published: February 22, 2025 &middot; Reading time: 5 min</p>
+            <p class="article-meta">Published: February 22, 2025 &middot; Updated: December 14, 2026 &middot; Reading time: 6 min</p>
         </div>
         <div class="content">
             <p>"I want to keep my precious chat history safe" or "I want to search and find past messages" &#8212; if that sounds like you, <strong>ChatArchive</strong> is the perfect macOS app.</p>
@@ -1053,7 +1058,7 @@ body {
                     <li><a href="#about">What is ChatArchive</a></li>
                     <li><a href="#requirements">System Requirements</a></li>
                     <li><a href="#install">Installation</a></li>
-                    <li><a href="#setup">Initial Setup (Full Disk Access)</a></li>
+                    <li><a href="#setup">Preparing iCloud</a></li>
                     <li><a href="#import">Importing Chat History</a></li>
                     <li><a href="#browse">Browsing &amp; Searching</a></li>
                     <li><a href="#export">Export &amp; Backup</a></li>
@@ -1063,31 +1068,31 @@ body {
             </nav>
 
             <h2 id="about">1. What is ChatArchive</h2>
-            <p>ChatArchive is a macOS app that lets you <strong>safely back up and browse</strong> chat history from messaging apps.</p>
+            <p>ChatArchive is a macOS app that <strong>saves your iPhone LINE chat history on your Mac</strong> so you can browse and search it.</p>
 
             <ul class="feature-list">
-                <li>Automatically decrypts encrypted databases</li>
-                <li>One-click chat data import</li>
+                <li>Imports from iPhone LINE's iCloud backup</li>
+                <li>After the first import, only new messages are added &#8212; history is never deleted</li>
                 <li>Browse history in a familiar chat UI</li>
-                <li>Full-text search to instantly find past messages</li>
-                <li>Export and import in .chatarchive format</li>
-                <li>Fully local processing &#8212; no network communication at all</li>
+                <li>Full-text search to find past messages quickly</li>
+                <li>Export to text, HTML or Markdown (ZIP)</li>
+                <li>Your chats stay on your Mac &#8212; ChatArchive never uploads them</li>
             </ul>
 
             <div class="info-box tip">
-                <p><strong>Privacy first:</strong> ChatArchive processes everything entirely on your Mac. Your data is never sent to any external server. It works without an internet connection.</p>
+                <p><strong>Privacy first:</strong> Your chat history is stored on your Mac (<code>~/Library/Application Support/ChatArchive/</code>) and ChatArchive never sends it to an external server. The app does go online to download the backup from iCloud, fetch sticker images and check your license.</p>
             </div>
 
             <h2 id="requirements">2. System Requirements</h2>
             <h3>What you need</h3>
             <ul>
-                <li><strong>macOS 14.0 (Sonoma) or later</strong></li>
-                <li>A messaging app installed on your Mac</li>
-                <li>Signed into the messaging app at least once</li>
+                <li><strong>macOS 14.0 or later</strong></li>
+                <li>LINE on your iPhone (to create a chat backup in iCloud)</li>
+                <li>A Mac signed in to iCloud with the same Apple ID as your iPhone</li>
             </ul>
 
             <div class="info-box note">
-                <p><strong>Note:</strong> ChatArchive reads the local database of the messaging app. If the app is not installed or you have never signed in, it cannot load any data.</p>
+                <p><strong>Note:</strong> ChatArchive reads the chat backup that iPhone LINE saves to iCloud. You don't need LINE for Mac. LINE on Android (Google Drive backups) isn't supported.</p>
             </div>
 
             <h2 id="install">3. Installation</h2>
@@ -1122,41 +1127,40 @@ body {
                 Go to <strong>System Settings &gt; Privacy &amp; Security</strong> and click "Open Anyway."</p>
             </div>
 
-            <h2 id="setup">4. Initial Setup (Full Disk Access)</h2>
-            <p>ChatArchive needs <strong>Full Disk Access</strong> permission on macOS to read the messaging app's database.</p>
+            <h2 id="setup">4. Preparing iCloud</h2>
+            <p>You don't need to grant Full Disk Access. Just check the iCloud settings on your iPhone and Mac.</p>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open System Settings</h3>
-                    <p>Go to <strong>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</strong>.</p>
+                    <h3>Back up in iPhone LINE</h3>
+                    <p>In iPhone LINE, go to Home &rarr; Settings (gear) &rarr; <strong>Chat backup</strong> &rarr; <strong>Back up now</strong>. Turn on <strong>Auto backup</strong> as well.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Add ChatArchive</h3>
-                    <p>Click the "+" button, select ChatArchive from your Applications folder, and add it. Make sure the toggle is turned on.</p>
+                    <h3>Turn on LINE in iCloud Drive on your iPhone</h3>
+                    <p>Check that LINE is switched on under iPhone Settings &rarr; [your name] &rarr; iCloud &rarr; iCloud Drive.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Restart the app</h3>
-                    <p>After granting permission, quit ChatArchive and relaunch it.</p>
+                    <h3>Turn on iCloud Drive on your Mac</h3>
+                    <p>Using the same Apple ID, open System Settings &rarr; [your name] &rarr; iCloud and turn on iCloud Drive. Even if "Optimize Mac Storage" is on, ChatArchive downloads the file it needs.</p>
                 </div>
             </div>
 
             <h2 id="import">5. Importing Chat History</h2>
-            <p>Now for the main event. You can import your chat history with just one click.</p>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Click the "Import" button</h3>
-                    <p>Click the "Import" button on the main screen. ChatArchive automatically detects the messaging app's database, decrypts it, and loads the data.</p>
+                    <h3>Click "Import from iCloud Backup"</h3>
+                    <p>Choose <strong>File &rarr; Import from LINE&hellip;</strong> or click <strong>Import from LINE</strong> in the sidebar, then click <strong>Import from iCloud Backup</strong>. If more than one backup is found, pick the one to use.</p>
                 </div>
             </div>
 
@@ -1164,13 +1168,16 @@ body {
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
                     <h3>Wait for the import to finish</h3>
-                    <p>Processing may take a moment depending on the amount of data. You can track progress with the progress bar.</p>
+                    <p>The first import can take a few minutes. When it's done, check the chat and message counts and the storage location.</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>Auto-detection:</strong> No manual file selection or configuration needed. ChatArchive automatically locates the database and handles decryption.</p>
+                <p><strong>Only new messages next time:</strong> Import again and only new messages are added, with no duplicates. Messages deleted on your iPhone, or no longer in the backup, stay in ChatArchive. <strong>Rebuild everything</strong> rebuilds chat names and totals without deleting history.</p>
             </div>
+
+            <h3>Importing from LINE for Mac</h3>
+            <p>You can also choose <strong>File &rarr; Import from LINE&hellip;</strong> (&#8984;&#8679;I) &rarr; <strong>Import from LINE for Mac</strong>. Sign in to LINE on the Mac, end any call, keep the screen unlocked, and click <strong>I&rsquo;m not on a call &#8212; continue</strong> when asked. This depends heavily on the macOS and LINE version and build, and updates may break it (verified on December 3, 2026 with Apple Silicon (M3 Ultra) / macOS 27.0.1 / LINE 26.6.0 (build 4004); other setups aren't guaranteed). It only reads what is still in LINE for Mac.</p>
 
             <h2 id="browse">6. Browsing &amp; Searching</h2>
             <p>Once the import is complete, you can browse your history in a familiar chat UI.</p>
@@ -1179,77 +1186,67 @@ body {
             <p>The left panel shows a list of all chats. Click any chat to view its history in the right panel.</p>
 
             <h3>Full-text search</h3>
-            <p>Type a keyword in the search bar at the top to <strong>search across all your chat history</strong>. Find that conversation you've been looking for in seconds.</p>
+            <p>Type a keyword in the search bar to <strong>search across all your chat history</strong>. Find that conversation you've been looking for in seconds.</p>
 
-            <h3>Supported message types</h3>
+            <h3>What's shown</h3>
             <ul>
                 <li>Text messages</li>
-                <li>Images and stickers (when cached)</li>
-                <li>Videos</li>
-                <li>Voice messages</li>
-                <li>File attachments</li>
-                <li>Location data</li>
-                <li>Contacts</li>
+                <li>Stickers (images are fetched from LINE's sticker server and cached on your Mac)</li>
             </ul>
 
             <div class="info-box note">
-                <p><strong>About images and stickers:</strong> ChatArchive displays data cached by the messaging app. If the cache has been cleared, a thumbnail or placeholder will be shown instead.</p>
+                <p><strong>About photos and videos:</strong> Photo and video files themselves aren't saved. In the chat, they appear as a label such as "[Image]".</p>
             </div>
 
             <h2 id="export">7. Export &amp; Backup</h2>
-            <p>You can export your imported chat data in <strong>.chatarchive</strong> format.</p>
+            <p>Your imported history is already stored on your Mac. To open the folder, choose <strong>File &rarr; Show Storage Location in Finder</strong>. To read your chats in other apps, export them.</p>
 
-            <h3>How to export</h3>
+            <h3>Export to HTML or Markdown</h3>
             <ol>
-                <li>Select Export from the menu</li>
-                <li>Choose a save location and save</li>
-                <li>A .chatarchive file will be created</li>
-            </ol>
-
-            <h3>How to import (restore)</h3>
-            <ol>
-                <li>Double-click a .chatarchive file, or select Import from the menu</li>
-                <li>Your backup data will be restored</li>
+                <li>Choose <strong>File &rarr; Export to HTML / Markdown&hellip;</strong></li>
+                <li>Pick HTML (opens in any browser, stickers embedded) or Markdown (ZIP, one .md file per chat, ready for Obsidian)</li>
+                <li>Choose a save location</li>
             </ol>
 
             <div class="info-box tip">
-                <p><strong>Back up regularly:</strong> Before transferring your messaging app account or resetting your Mac, export a .chatarchive file for safekeeping. We recommend saving it to an external drive or cloud storage.</p>
+                <p><strong>Free and paid:</strong> Saving one chat as text or HTML is free. Exporting all chats (text and HTML) and Markdown (ZIP) export are paid features (US$6, one-time).</p>
             </div>
 
             <h2 id="tips">8. Tips</h2>
 
-            <h3>Make regular backups a habit</h3>
-            <p>Chat data grows every day. Exporting a backup about once a month gives you peace of mind in case anything goes wrong.</p>
+            <h3>Daily auto import (paid)</h3>
+            <p>Turn on Auto backup in iPhone LINE, then open Settings (&#8984;,) &rarr; <strong>Automation &amp; AI</strong>, turn on <strong>Import from iCloud backup automatically every day</strong> and set <strong>Run at</strong>. While your Mac is on, it imports after the set time (it can be up to about an hour late). Turn on <strong>Write a Markdown file per day after each sync</strong> to keep one file per day (<code>YYYY/MM/YYYY-MM-DD.md</code>) as well.</p>
 
             <h3>Make the most of keyword search</h3>
-            <p>Quickly find important information you sent or received in the past, such as addresses, reservations, or passwords.</p>
+            <p>Quickly find important information you sent or received in the past, such as addresses or reservations.</p>
 
-            <h3>Works offline</h3>
-            <p>ChatArchive requires no internet connection at all. Browse your chat history freely, whether you're on a plane or at a cafe without Wi-Fi.</p>
+            <h3>Ask an AI (paid)</h3>
+            <p>Claude Desktop, Claude Code and Codex can read your saved chats (read-only). Try "Summarize yesterday's LINE conversations." Set any chat you want to keep away from AI to <strong>Don't Share with AI</strong>.</p>
+
+            <h3>Read your archive offline</h3>
+            <p>History saved on your Mac can be browsed and searched without an internet connection. Importing from iCloud does need a connection.</p>
 
             <h2 id="troubleshooting">9. Troubleshooting</h2>
 
-            <h3>"No data found"</h3>
+            <h3>The iCloud backup isn't found</h3>
             <ul>
-                <li>Make sure the messaging app is installed on your Mac</li>
-                <li>Make sure you have signed into the app at least once</li>
-                <li>Make sure Full Disk Access is enabled</li>
+                <li>Make sure "Back up now" has finished in iPhone LINE</li>
+                <li>Make sure LINE is on under iPhone Settings &rarr; [your name] &rarr; iCloud &rarr; iCloud Drive</li>
+                <li>Make sure your Mac uses the same Apple ID and has iCloud Drive turned on</li>
             </ul>
 
-            <h3>"Access permission required"</h3>
+            <h3>macOS asks for file access when importing from LINE for Mac</h3>
             <ul>
-                <li>Check that ChatArchive has been added and enabled in <strong>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</strong></li>
-                <li>Restart ChatArchive after updating the settings</li>
+                <li>Allow ChatArchive under <strong>System Settings &rarr; Privacy &amp; Security &rarr; Files and Folders</strong></li>
             </ul>
 
-            <h3>Images or stickers are not showing</h3>
+            <h3>Stickers are not showing</h3>
             <ul>
-                <li>The messaging app's cache may have been cleared</li>
-                <li>Due to app limitations, older image data may not be retrievable</li>
+                <li>Sticker images are fetched from LINE's sticker server. Check your internet connection</li>
             </ul>
 
             <div class="info-box note">
-                <p>For any other questions, feel free to reach out via the <a href="/ChatArchive-support/en/#contact">contact form</a>.</p>
+                <p>The in-app help (Help &rarr; ChatArchive Help) also has a troubleshooting tab. For any other questions, feel free to reach out via the <a href="/ChatArchive-support/en/#contact">contact form</a>.</p>
             </div>
 
             <h2>Related Articles</h2>
@@ -1267,9 +1264,9 @@ body {
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         Download
                     </a>
-                    <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-license" target="_blank" rel="noopener">
+                    <a href="/ChatArchive-support/manual/en/#license" class="btn-license">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        Buy License
+                        Purchase and activate a license
                     </a>
                 </div>
             </div>

@@ -18,11 +18,15 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
+        "@type": "BlogPosting",
         "headline": "如何將 LINE 聊天記錄上傳至 NotebookLM 進行 AI 分析",
-        "description": "完整指南：將 LINE 聊天記錄載入 NotebookLM，讓 AI 進行摘要、搜尋和分析。",
         "datePublished": "2025-02-22",
-        "author": { "@type": "Organization", "name": "ChatArchive" }
+        "dateModified": "2026-12-14",
+        "author": { "@type": "Person", "name": "hakaru" },
+        "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm" },
+        "description": "完整指南：將 LINE 聊天記錄載入 NotebookLM，讓 AI 進行摘要、搜尋和分析。",
+        "inLanguage": "zh-Hant"
     }
     </script>
     <style>
@@ -427,6 +431,11 @@ body {
 
     </style>
     <link rel="canonical" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/ChatArchive-support/blog/line-backup-notebooklm">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-notebooklm">
+    <link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/th/blog/line-backup-notebooklm">
+    <link rel="alternate" hreflang="zh-Hant" href="https://hakaru.net/ChatArchive-support/zh-Hant/blog/line-backup-notebooklm">
+    <link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/en/blog/line-backup-notebooklm">
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -993,6 +1002,7 @@ body {
                 <span class="article-tag">活用技巧</span>
                 <span class="article-tag">NotebookLM</span>
                 <span>2025年2月22日</span>
+                <span>更新：2026年12月14日</span>
                 <span>閱讀時間：8 分鐘</span>
             </div>
         </div>
@@ -1119,26 +1129,26 @@ body {
 10:27	Aさん	了解！</div>
 
             <h2 id="export-chatarchive">5. 使用 ChatArchive 匯出</h2>
-            <p>LINE 的標準匯出功能需要<strong>逐一手動操作每個聊天室</strong>。如果聊天室數量眾多，使用 <strong>ChatArchive</strong> 即可一次備份所有聊天記錄。</p>
+            <p>LINE 的標準匯出功能需要<strong>逐一手動操作每個聊天室</strong>。如果聊天室數量眾多，<strong>ChatArchive</strong> 可以把 iPhone 版 LINE 的 iCloud 備份中所有聊天匯入 Mac，再一次匯出為文字。</p>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>使用 ChatArchive 匯入 LINE 資料</h3>
-                    <p>啟動 ChatArchive 並點擊「匯入」。系統會自動偵測 LINE 的資料庫並一次匯入所有資料。</p>
+                    <h3>使用 ChatArchive 匯入 iCloud 備份</h3>
+                    <p>在 iPhone 的 LINE 執行「聊天備份」&rarr;「立即備份」後，在 ChatArchive 選擇<strong>「檔案 &rarr; 從 LINE 匯入…」</strong>，再按<strong>「從 iCloud 備份匯入」</strong>。所有聊天都會匯入到 Mac。</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>以 .chatarchive 格式匯出</h3>
-                    <p>使用匯出功能將所有聊天記錄一次儲存。您可視需要轉為文字格式後匯入 NotebookLM。</p>
+                    <h3>匯出為文字</h3>
+                    <p>將單一聊天儲存為文字為免費功能；一次將所有聊天匯出為文字為付費功能（US$6，一次買斷）。再把匯出的檔案加入 NotebookLM。</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>ChatArchive 的優點：</strong>可一次備份所有聊天室，即使有 100 個以上的聊天室也能一次完成操作。完全在本機處理，隱私安全無虞。<br><a href="/ChatArchive-support/zh-Hant/blog/chatarchive-getting-started.html">ChatArchive 的詳細使用方式請參閱此處</a></p>
+                <p><strong>ChatArchive 的優點：</strong>可一次備份所有聊天室，即使有 100 個以上的聊天室也能一次完成操作。聊天記錄儲存在您的 Mac 上，ChatArchive 絕不上傳。<br><a href="/ChatArchive-support/zh-Hant/blog/chatarchive-getting-started.html">ChatArchive 的詳細使用方式請參閱此處</a></p>
             </div>
 
             <h2 id="upload">6. 步驟 2：上傳至 NotebookLM</h2>
@@ -1232,7 +1242,7 @@ body {
             </ul>
 
             <div class="info-box tip">
-                <p><strong>想在本機分析的話：</strong>如果不想將資料上傳至雲端，使用 <strong>ChatArchive</strong> 的全文搜尋功能就能完全在本機環境中搜尋和瀏覽記錄。</p>
+                <p><strong>不想上傳到雲端的話：</strong>使用 <strong>ChatArchive</strong> 的全文搜尋功能，就能在 Mac 上搜尋和瀏覽記錄，不必上傳到任何地方。</p>
             </div>
 
             <h2 id="tips">10. 進階活用技巧</h2>
@@ -1246,20 +1256,27 @@ body {
             <h3>善用 Audio Overview（音訊摘要）</h3>
             <p>NotebookLM 具有根據來源內容自動生成 Podcast 風格音訊的「Audio Overview」功能。您可以用聽的方式瀏覽長篇聊天記錄的內容。</p>
 
-            <h3>定期備份與分析</h3>
-            <p>每月匯出一次聊天記錄並加入 NotebookLM，就能追蹤隨時間推移的變化趨勢。</p>
+            <h3>持續加入新的對話</h3>
+            <p>第一次匯入後，ChatArchive 只會加入新訊息（付費版可每天自動匯入）。把較新的對話匯出並加入 NotebookLM，就能追蹤隨時間推移的變化。</p>
+
+            <h2>相關文章</h2>
+            <ul>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/line-backup-complete-guide.html">LINE 聊天記錄備份到 Mac 完整指南</a></li>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/line-export-all-chats.html">如何將 LINE 所有聊天記錄匯出為文字檔</a></li>
+                <li><a href="/ChatArchive-support/zh-Hant/blog/chatarchive-getting-started.html">ChatArchive 使用指南 &#8212; 從安裝到進階使用的完整教學</a></li>
+            </ul>
 
             <div class="cta-box">
                 <h2>使用 ChatArchive 一次備份所有聊天記錄</h2>
-                <p>不必再逐一手動匯出，ChatArchive 讓您一鍵備份所有聊天記錄。</p>
+                <p>不必再逐一手動匯出，ChatArchive 會把 iCloud 備份中的所有聊天記錄保存到 Mac。</p>
                 <div class="cta-buttons">
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         下載
                     </a>
-                    <a href="https://hakaru.lemonsqueezy.com/checkout/buy/0faa7a8a-2f47-44e5-a56a-ae86200714d8" class="btn-license" target="_blank" rel="noopener">
+                    <a href="/ChatArchive-support/manual/zh-Hant/#license" class="btn-license">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        購買授權
+                        購買與啟用授權
                     </a>
                 </div>
             </div>
