@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>How to Export All LINE Chat History to Text Files</title>
-    <meta name="description" content="Learn how to batch-export all LINE chat history to text files. We explain the limitations of LINE's built-in export and how to use ChatArchive for a one-click full backup.">
-    <meta property="og:title" content="How to Export All LINE Chat History to Text Files">
-    <meta property="og:description" content="Learn how to batch-export all LINE chat history to text files. We explain the limitations of LINE's built-in export and how to use ChatArchive for a one-click full backup.">
+    <title>Cómo exportar todo el historial de chats de LINE a archivos de texto</title>
+    <meta name="description" content="Aprende a exportar de una vez todo el historial de chats de LINE a archivos de texto. Te explicamos las limitaciones de la exportación integrada de LINE y cómo usar ChatArchive para exportar todos los chats a la vez.">
+    <meta property="og:title" content="Cómo exportar todo el historial de chats de LINE a archivos de texto">
+    <meta property="og:description" content="Aprende a exportar de una vez todo el historial de chats de LINE a archivos de texto. Te explicamos las limitaciones de la exportación integrada de LINE y cómo usar ChatArchive para exportar todos los chats a la vez.">
     <meta property="og:type" content="article">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -19,13 +19,13 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "How to Export All LINE Chat History to Text Files",
+        "headline": "Cómo exportar todo el historial de chats de LINE a archivos de texto",
         "datePublished": "2026-03-08",
         "dateModified": "2026-12-15",
         "author": { "@type": "Person", "name": "hakaru" },
         "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/es/blog/line-export-all-chats.html" },
-        "description": "Learn how to batch-export all LINE chat history to text files. We explain the limitations of LINE's built-in export and how to use ChatArchive for a one-click full backup.",
+        "description": "Aprende a exportar de una vez todo el historial de chats de LINE a archivos de texto. Te explicamos las limitaciones de la exportación integrada de LINE y cómo usar ChatArchive para exportar todos los chats a la vez.",
         "inLanguage": "es"
     }
     </script>
@@ -998,348 +998,348 @@ body {
         
         <div class="article-header">
             <nav class="breadcrumb">
-                <a href="/ChatArchive-support/en/">Home</a> &gt; <a href="/ChatArchive-support/en/blog/">Blog</a> &gt; Export All LINE Chat History to Text
+                <a href="/ChatArchive-support/es/">Inicio</a> &gt; <a href="/ChatArchive-support/es/blog/">Blog</a> &gt; Exportar todo el historial de chats de LINE a texto
             </nav>
-            <h1>How to Export All LINE Chat History to Text Files</h1>
-            <p class="article-meta">Published: February 22, 2025 &middot; Reading time: 7 min</p>
+            <h1>Cómo exportar todo el historial de chats de LINE a archivos de texto</h1>
+            <p class="article-meta">Publicado: 22 de febrero de 2025 &middot; Actualizado: 15 de diciembre de 2026 &middot; Tiempo de lectura: 7 min</p>
         </div>
         <div class="content">
-            <p>Before switching phones or migrating your account, have you ever wanted to save your LINE chat history as text files?</p>
-            <p>LINE does have a built-in export feature, but it has one major limitation: <strong>you can only export one chat room at a time</strong>. If you have dozens or even hundreds of chat rooms, this is simply not practical.</p>
-            <p>In this article, we cover how to use LINE's standard export, and introduce a way to <strong>batch-export all your chat history to text at once</strong>.</p>
+            <p>Antes de cambiar de teléfono o de migrar tu cuenta, ¿alguna vez has querido guardar tu historial de chats de LINE como archivos de texto?</p>
+            <p>LINE tiene una función de exportación integrada, pero con una gran limitación: <strong>solo puedes exportar un chat cada vez</strong>. Si tienes decenas o incluso cientos de chats, no es nada práctico.</p>
+            <p>En este artículo vemos cómo usar la exportación estándar de LINE y te presentamos una forma de <strong>exportar todo tu historial de chats a texto de una sola vez</strong>.</p>
 
             <nav class="toc">
-                <h2>Table of Contents</h2>
+                <h2>Índice</h2>
                 <ol>
-                    <li><a href="#why">Why You Should Save Chat History as Text</a></li>
-                    <li><a href="#standard">Method 1: LINE's Built-in Export</a></li>
-                    <li><a href="#limitation">Limitations of the Built-in Feature</a></li>
-                    <li><a href="#chatarchive">Method 2: Batch Export with ChatArchive</a></li>
-                    <li><a href="#compare">Comparison</a></li>
-                    <li><a href="#setup">Setting Up ChatArchive</a></li>
-                    <li><a href="#howto">How to Export with ChatArchive</a></li>
-                    <li><a href="#format">What's Included in the Export</a></li>
-                    <li><a href="#usecase">How to Use Exported Data</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#why">Por qué conviene guardar el historial de chats como texto</a></li>
+                    <li><a href="#standard">Método 1: la exportación integrada de LINE</a></li>
+                    <li><a href="#limitation">Limitaciones de la función integrada</a></li>
+                    <li><a href="#chatarchive">Método 2: exportación por lotes con ChatArchive</a></li>
+                    <li><a href="#compare">Comparativa</a></li>
+                    <li><a href="#setup">Configurar ChatArchive</a></li>
+                    <li><a href="#howto">Cómo exportar con ChatArchive</a></li>
+                    <li><a href="#format">Qué incluye la exportación</a></li>
+                    <li><a href="#usecase">Cómo usar los datos exportados</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
                 </ol>
             </nav>
 
-            <h2 id="why">1. Why You Should Save Chat History as Text</h2>
-            <p>LINE chat history can also be saved via cloud backup (iCloud / Google Drive). However, keeping text files on hand offers significant advantages.</p>
+            <h2 id="why">1. Por qué conviene guardar el historial de chats como texto</h2>
+            <p>El historial de chats de LINE también puede guardarse con la copia de seguridad en la nube (iCloud / Google Drive). Pero tener archivos de texto a mano ofrece ventajas importantes.</p>
             <ul>
-                <li><strong>No app dependency:</strong> Readable from any PC or phone, even without LINE</li>
-                <li><strong>Flexible search:</strong> Fast full-text search using any text editor or grep</li>
-                <li><strong>Ideal for long-term storage:</strong> .txt files are a future-proof format</li>
-                <li><strong>Compatible with other tools:</strong> Load into AI tools like NotebookLM for analysis</li>
-                <li><strong>Insurance for account migration:</strong> Even if your backup gets corrupted, the text data remains</li>
+                <li><strong>Sin depender de la app:</strong> se leen en cualquier ordenador o teléfono, incluso sin LINE</li>
+                <li><strong>Búsqueda flexible:</strong> búsqueda de texto completo rápida con cualquier editor de texto o con grep</li>
+                <li><strong>Ideal para conservar a largo plazo:</strong> los archivos .txt son un formato que perdurará</li>
+                <li><strong>Compatibles con otras herramientas:</strong> cárgalos en herramientas de IA como NotebookLM para analizarlos</li>
+                <li><strong>Un seguro para la migración de la cuenta:</strong> aunque la copia de seguridad se corrompa, los datos de texto siguen ahí</li>
             </ul>
 
-            <h2 id="standard">2. Method 1: LINE's Built-in Export</h2>
-            <p>LINE has a built-in feature to save chat history as .txt files.</p>
+            <h2 id="standard">2. Método 1: la exportación integrada de LINE</h2>
+            <p>LINE incluye una función para guardar el historial de chats como archivos .txt.</p>
 
             <h3>iPhone / Android</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the chat room you want to export.</p>
+                    <h3>Abre el chat</h3>
+                    <p>Abre el chat que quieras exportar.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Open the menu</h3>
-                    <p>Tap the <strong>&#8801;</strong> icon in the top right &gt; <strong>More</strong> &gt; <strong>Export Chat History</strong>.</p>
+                    <h3>Abre el menú</h3>
+                    <p>Toca el icono <strong>&#8801;</strong> arriba a la derecha &gt; <strong>More</strong> &gt; <strong>Export Chat History</strong>.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Choose a destination</h3>
-                    <p>Select a method that makes it easy to transfer to your PC, such as email, AirDrop, or Google Drive.</p>
+                    <h3>Elige un destino</h3>
+                    <p>Elige una opción que facilite pasarlo al ordenador, como el correo electrónico, AirDrop o Google Drive.</p>
                 </div>
             </div>
 
-            <h3>PC LINE (Windows / Mac)</h3>
+            <h3>LINE para ordenador (Windows / Mac)</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the target chat room in LINE for PC.</p>
+                    <h3>Abre el chat</h3>
+                    <p>Abre el chat en cuestión en LINE para ordenador.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Select "Save Chat"</h3>
-                    <p>Click the <strong>&#8801;</strong> icon in the top right &gt; <strong>Save Chat</strong>, then choose a save location.</p>
+                    <h3>Elige «Save Chat»</h3>
+                    <p>Haz clic en el icono <strong>&#8801;</strong> arriba a la derecha &gt; <strong>Save Chat</strong> y elige dónde guardarlo.</p>
                 </div>
             </div>
 
             <div class="info-box note">
-                <p><strong>Output format:</strong> Exported in text format (.txt). Date, time, sender name, and message body are recorded, but <strong>images, videos, and stickers are not included</strong> (they appear as placeholders like "[Sticker]" or "[Photo]").</p>
+                <p><strong>Formato de salida:</strong> se exporta en formato de texto (.txt). Se registran la fecha, la hora, el nombre del remitente y el cuerpo del mensaje, pero <strong>no se incluyen imágenes, vídeos ni stickers</strong> (aparecen como marcadores del tipo «[Sticker]» o «[Photo]»).</p>
             </div>
 
-            <h2 id="limitation">3. Limitations of the Built-in Feature</h2>
-            <p>LINE's built-in export is convenient, but it has <strong>major limitations</strong>.</p>
+            <h2 id="limitation">3. Limitaciones de la función integrada</h2>
+            <p>La exportación integrada de LINE es práctica, pero tiene <strong>limitaciones importantes</strong>.</p>
             <ul>
-                <li><span class="cross">&#x2717;</span> <strong>You can only export one chat room at a time</strong></li>
-                <li><span class="cross">&#x2717;</span> No batch export feature</li>
-                <li><span class="cross">&#x2717;</span> If you have 100 chat rooms, you need to repeat the same steps 100 times</li>
-                <li><span class="cross">&#x2717;</span> Group chats, individual chats, and official accounts all require separate operations</li>
-                <li><span class="cross">&#x2717;</span> Easy to miss some chats during export</li>
+                <li><span class="cross">&#x2717;</span> <strong>Solo puedes exportar un chat cada vez</strong></li>
+                <li><span class="cross">&#x2717;</span> No hay exportación por lotes</li>
+                <li><span class="cross">&#x2717;</span> Si tienes 100 chats, tienes que repetir los mismos pasos 100 veces</li>
+                <li><span class="cross">&#x2717;</span> Los chats de grupo, los individuales y las cuentas oficiales requieren operaciones por separado</li>
+                <li><span class="cross">&#x2717;</span> Es fácil dejarse algún chat al exportar</li>
             </ul>
 
             <div class="info-box warning">
-                <p><strong>The reality:</strong> The average LINE user has 50 to 200 chat rooms. To export all chats with the built-in feature, you have no choice but to manually process each one individually.</p>
+                <p><strong>La realidad:</strong> un usuario medio de LINE tiene entre 50 y 200 chats. Para exportarlos todos con la función integrada no queda otra que procesarlos uno a uno a mano.</p>
             </div>
 
-            <h2 id="chatarchive">4. Method 2: Batch Export with ChatArchive</h2>
-            <p><strong>ChatArchive</strong> solves this problem.</p>
-            <p>ChatArchive is a macOS app that directly accesses LINE's database to <strong>import and export all chat rooms with a single click</strong>.</p>
+            <h2 id="chatarchive">4. Método 2: exportación por lotes con ChatArchive</h2>
+            <p><strong>ChatArchive</strong> resuelve este problema.</p>
+            <p>ChatArchive es una app para macOS que lee la copia de seguridad de chats que LINE para iPhone guarda en iCloud, <strong>importa todos los chats a tu Mac y los exporta todos a la vez</strong>.</p>
 
             <ul class="feature-list">
-                <li>Back up all chat rooms at once</li>
-                <li>Automatically decrypt the encrypted database</li>
-                <li>Supports text, images, stickers, videos, voice messages, and files</li>
-                <li>Export and import in .chatarchive format</li>
-                <li>Browse in a chat UI + full-text search</li>
-                <li>Fully local processing &#8212; your data is never sent anywhere</li>
+                <li>Importa todos los chats desde la copia de seguridad de iCloud de una vez</li>
+                <li>Tras la primera importación solo se añaden los mensajes nuevos; el historial nunca se borra</li>
+                <li>Exporta a texto, HTML o Markdown (ZIP)</li>
+                <li>Los stickers se muestran como imágenes (y se incrustan en el HTML)</li>
+                <li>Consulta en una interfaz de chat + búsqueda de texto completo</li>
+                <li>Tus chats se quedan en tu Mac: ChatArchive nunca los sube</li>
             </ul>
 
             <div class="mid-cta">
-                <p>Back up all your chat history at once &#8212; no more exporting one by one</p>
+                <p>Haz copia de todo tu historial de chats de una vez: se acabó exportar uno a uno</p>
                 <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                    Buy License
+                    Comprar licencia
                 </a>
             </div>
 
-            <h2 id="compare">5. Comparison</h2>
+            <h2 id="compare">5. Comparativa</h2>
 
             <table class="compare-table">
                 <thead>
                     <tr>
                         <th></th>
-                        <th>LINE Built-in</th>
+                        <th>Función integrada de LINE</th>
                         <th>ChatArchive</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>Scope</strong></td>
-                        <td>One chat at a time</td>
-                        <td><strong>All chats at once</strong></td>
+                        <td><strong>Alcance</strong></td>
+                        <td>Un chat cada vez</td>
+                        <td><strong>Todos los chats a la vez</strong></td>
                     </tr>
                     <tr>
-                        <td><strong>Steps required</strong></td>
-                        <td>Manual &times; number of chats</td>
-                        <td><strong>One click</strong></td>
+                        <td><strong>Pasos necesarios</strong></td>
+                        <td>Manual &times; número de chats</td>
+                        <td><strong>Una importación + una exportación</strong></td>
                     </tr>
                     <tr>
-                        <td><strong>Text export</strong></td>
+                        <td><strong>Formatos de exportación</strong></td>
                         <td><span class="check">&#x2713;</span> .txt</td>
-                        <td><span class="check">&#x2713;</span> .chatarchive</td>
+                        <td><span class="check">&#x2713;</span> Texto / HTML / Markdown (ZIP)</td>
                     </tr>
                     <tr>
-                        <td><strong>Images &amp; stickers</strong></td>
-                        <td><span class="cross">&#x2717;</span> Not supported</td>
-                        <td><span class="check">&#x2713;</span> Retrieved from cache</td>
+                        <td><strong>Stickers</strong></td>
+                        <td><span class="cross">&#x2717;</span> No compatibles</td>
+                        <td><span class="check">&#x2713;</span> Se muestran como imágenes</td>
                     </tr>
                     <tr>
-                        <td><strong>Full-text search</strong></td>
+                        <td><strong>Búsqueda de texto completo</strong></td>
                         <td><span class="cross">&#x2717;</span></td>
-                        <td><span class="check">&#x2713;</span> Cross-room search</td>
+                        <td><span class="check">&#x2713;</span> Búsqueda en todos los chats</td>
                     </tr>
                     <tr>
-                        <td><strong>Chat UI viewer</strong></td>
+                        <td><strong>Visor con interfaz de chat</strong></td>
                         <td><span class="cross">&#x2717;</span></td>
                         <td><span class="check">&#x2713;</span></td>
                     </tr>
                     <tr>
-                        <td><strong>Privacy</strong></td>
-                        <td>On-device only</td>
-                        <td><strong>Fully local processing</strong></td>
+                        <td><strong>Dónde se guarda</strong></td>
+                        <td>El archivo exportado</td>
+                        <td><strong>Un historial en tu Mac que no deja de crecer</strong></td>
                     </tr>
                     <tr>
-                        <td><strong>Supported OS</strong></td>
-                        <td>iOS / Android / PC</td>
-                        <td>macOS 14.0+</td>
+                        <td><strong>Sistemas compatibles</strong></td>
+                        <td>iOS / Android / ordenador</td>
+                        <td>macOS 14.0+ (copia de iCloud de LINE para iPhone)</td>
                     </tr>
                     <tr>
-                        <td><strong>Price</strong></td>
-                        <td>Free</td>
-                        <td>US$6 one-time, all features included</td>
+                        <td><strong>Precio</strong></td>
+                        <td>Gratis</td>
+                        <td>6 US$ en un único pago, todas las funciones incluidas</td>
                     </tr>
                 </tbody>
             </table>
 
-            <h2 id="setup">6. Setting Up ChatArchive</h2>
+            <h2 id="setup">6. Configurar ChatArchive</h2>
 
-            <h3>Requirements</h3>
+            <h3>Requisitos</h3>
             <ul>
-                <li><strong>macOS 14.0 (Sonoma) or later</strong></li>
-                <li><strong>LINE for Mac installed</strong> (and logged in)</li>
+                <li><strong>macOS 14.0 o posterior</strong></li>
+                <li><strong>LINE en tu iPhone</strong> y un Mac con sesión iniciada en iCloud con el mismo Apple ID</li>
             </ul>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Buy and download ChatArchive</h3>
-                    <p>Buy ChatArchive (US$6, one-time) on the <a href="https://hakaru.gumroad.com/l/chatarchive" target="_blank" rel="noopener">Gumroad product page</a>. You receive the download and a license key. Place ChatArchive in your Applications folder.</p>
+                    <h3>Compra y descarga ChatArchive</h3>
+                    <p>Compra ChatArchive (6 US$, pago único) en la página del producto en Gumroad. Recibirás la descarga y una clave de licencia. Coloca ChatArchive en la carpeta Aplicaciones.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Activate your license</h3>
-                    <p>Enter the license key you received under <strong>Activate License</strong> in ChatArchive. Every feature, including exporting all chats, works once it is activated.</p>
+                    <h3>Activa tu licencia</h3>
+                    <p>Introduce la clave de licencia que recibiste en <strong>Activate License</strong> (Activar licencia) dentro de ChatArchive. La exportación de todos los chats, la importación automática y el acceso para IA funcionan una vez activada.</p>
                 </div>
             </div>
 
             <div class="mid-cta">
-                <p>US$6 one-time, every feature included</p>
+                <p>6 US$ en un único pago, con todas las funciones incluidas</p>
                 <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                    Buy License
+                    Comprar licencia
                 </a>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Grant Full Disk Access</h3>
-                    <p>Go to <strong>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</strong> and add ChatArchive. This is required to access LINE's database.</p>
+                    <h3>Haz una copia de seguridad de LINE en el iPhone</h3>
+                    <p>En LINE para iPhone, ve a Home &rarr; Settings (el engranaje) &rarr; <strong>Chat backup</strong> &rarr; <strong>Back up now</strong>. Comprueba que LINE está activado en Ajustes del iPhone &rarr; [tu nombre] &rarr; iCloud &rarr; iCloud Drive y que iCloud Drive está activado en el Mac. No hace falta el acceso total al disco.</p>
                 </div>
             </div>
 
-            <h2 id="howto">7. How to Export with ChatArchive</h2>
+            <h2 id="howto">7. Cómo exportar con ChatArchive</h2>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Launch ChatArchive</h3>
-                    <p>Open ChatArchive from your Applications folder. Make sure LINE for Mac is installed and you are logged in.</p>
+                    <h3>Abre ChatArchive</h3>
+                    <p>Abre ChatArchive desde la carpeta Aplicaciones.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Click "Import"</h3>
-                    <p>Click the "Import" button on the main screen. ChatArchive will <strong>automatically detect, decrypt, and import</strong> LINE's encrypted database. No manual file selection needed.</p>
+                    <h3>Haz clic en «Import from iCloud Backup»</h3>
+                    <p>Elige <strong>File &rarr; Import from LINE&hellip;</strong> (Archivo &rarr; Importar desde LINE) o haz clic en <strong>Import from LINE</strong> en la barra lateral, y después en <strong>Import from iCloud Backup</strong> (Importar desde la copia de iCloud). La primera importación puede tardar unos minutos.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Confirm the import</h3>
-                    <p>All chat rooms will be listed. You can browse and search them directly in the chat UI.</p>
+                    <h3>Comprueba la importación</h3>
+                    <p>Aparecerán todos los chats. Puedes consultarlos y buscar en ellos directamente en la interfaz de chat.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">4</div>
                 <div class="blog-step-body">
-                    <h3>Export</h3>
-                    <p>Select export from the menu and choose a save location. All data is saved in <strong>.chatarchive format</strong>.</p>
+                    <h3>Exporta</h3>
+                    <p>Para exportar todos los chats como texto, haz clic en <strong>Export All</strong> (Exportar todo) en la barra lateral. Para HTML o Markdown, elige <strong>File &rarr; Export to HTML / Markdown&hellip;</strong> (Archivo &rarr; Exportar a HTML / Markdown) y luego un formato y un lugar donde guardarlo.</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>Storing your backup:</strong> For peace of mind, save the exported .chatarchive file to an external drive or cloud storage. You can re-import it into ChatArchive anytime to browse your history.</p>
+                <p><strong>Cómo guardar tu copia:</strong> los archivos de texto y HTML se pueden leer sin ChatArchive, así que conviene guardar también una copia en un disco externo. El historial dentro de ChatArchive también sigue creciendo, porque cada importación posterior añade los mensajes nuevos.</p>
             </div>
 
-            <h2 id="format">8. What's Included in the Export</h2>
-            <p>Data imported by ChatArchive includes the following.</p>
+            <h2 id="format">8. Qué incluye la exportación</h2>
+            <p>Así aparece cada tipo de mensaje en ChatArchive.</p>
 
             <table class="compare-table">
                 <thead>
                     <tr>
-                        <th>Message Type</th>
-                        <th>Details</th>
+                        <th>Tipo de mensaje</th>
+                        <th>Detalles</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td>Text</td><td>Message body saved as-is</td></tr>
-                    <tr><td>Images</td><td>Retrieved from cache (placeholder if cache is unavailable)</td></tr>
-                    <tr><td>Stickers</td><td>Retrieved from cache (placeholder if cache is unavailable)</td></tr>
-                    <tr><td>Videos</td><td>Metadata recorded</td></tr>
-                    <tr><td>Voice messages</td><td>Metadata recorded</td></tr>
-                    <tr><td>Files</td><td>File name recorded</td></tr>
-                    <tr><td>Location</td><td>Address and coordinates recorded</td></tr>
-                    <tr><td>Contacts</td><td>Shared contact information recorded</td></tr>
+                    <tr><td>Texto</td><td>El cuerpo del mensaje se guarda tal cual</td></tr>
+                    <tr><td>Stickers</td><td>Imagen obtenida del servidor de stickers de LINE y guardada en caché en tu Mac (incrustada en las exportaciones HTML)</td></tr>
+                    <tr><td>Imágenes</td><td>Se muestran como «[Image]»; el archivo en sí no se guarda</td></tr>
+                    <tr><td>Vídeos</td><td>Se muestran como «[Video]»</td></tr>
+                    <tr><td>Mensajes de voz</td><td>Se muestran como «[Voice Message]»</td></tr>
+                    <tr><td>Archivos</td><td>Se muestran como «[File]»</td></tr>
+                    <tr><td>Ubicación</td><td>Se muestra como «[Location]»</td></tr>
+                    <tr><td>Contactos</td><td>Se muestran como «[Contact]»</td></tr>
                 </tbody>
             </table>
 
             <div class="info-box note">
-                <p><strong>Compared to LINE's built-in export:</strong> LINE's standard text export only records text messages. ChatArchive also retrieves images and stickers from the cache whenever possible, capturing rich message data.</p>
+                <p><strong>Frente a la exportación integrada de LINE:</strong> la exportación de texto estándar de LINE solo registra el texto. ChatArchive muestra además los stickers como imágenes, y la exportación HTML los incrusta.</p>
             </div>
 
-            <h2 id="usecase">9. How to Use Exported Data</h2>
+            <h2 id="usecase">9. Cómo usar los datos exportados</h2>
 
-            <h3>Long-term backup</h3>
-            <p>Back up your entire chat history before switching phones, migrating accounts, or deleting your LINE account. Be prepared for unexpected data loss.</p>
+            <h3>Copia de seguridad a largo plazo</h3>
+            <p>Haz copia de todo tu historial de chats antes de cambiar de teléfono, migrar tu cuenta o eliminar tu cuenta de LINE. Prepárate para una pérdida de datos inesperada.</p>
 
-            <h3>Search past conversations</h3>
-            <p>Use ChatArchive's full-text search to search across all chat rooms instantly &#8212; find "that restaurant name" or "last year's plans" in seconds.</p>
+            <h3>Buscar conversaciones antiguas</h3>
+            <p>Usa la búsqueda de texto completo de ChatArchive para buscar al instante en todos los chats: encuentra «el nombre de aquel restaurante» o «los planes del año pasado» en segundos.</p>
 
-            <h3>AI-powered analysis</h3>
-            <p>Load your exported text data into AI tools like Google NotebookLM for summarization, analysis, and information extraction.</p>
-            <p><a href="/ChatArchive-support/en/blog/line-backup-notebooklm.html">&#x2192; How to Analyze LINE Chat History with NotebookLM</a></p>
+            <h3>Análisis con IA</h3>
+            <p>Carga los datos de texto exportados en herramientas de IA como Google NotebookLM para resumirlos, analizarlos y extraer información. Con la licencia activada, asistentes de IA como Claude Desktop o Codex también pueden leer tus chats directamente, sin exportarlos (los chats marcados como «Don't Share with AI», No compartir con la IA, permanecen ocultos).</p>
+            <p><a href="/ChatArchive-support/es/blog/line-backup-notebooklm">&#x2192; Cómo analizar el historial de chats de LINE con NotebookLM</a></p>
 
-            <h3>Preserving memories</h3>
-            <p>Save precious conversations with family and friends in a format you can read anytime. Keep text memories just like a photo album.</p>
+            <h3>Conservar recuerdos</h3>
+            <p>Guarda conversaciones valiosas con familia y amigos en un formato que puedas leer siempre. Conserva tus recuerdos en texto igual que un álbum de fotos.</p>
 
-            <h2 id="faq">10. FAQ</h2>
+            <h2 id="faq">10. Preguntas frecuentes</h2>
 
-            <h3>Q: Do I need to be logged in to LINE on my Mac?</h3>
-            <p>Yes. ChatArchive reads LINE's database on your Mac. You need to have logged in to LINE for Mac at least once and have your chat history synced.</p>
+            <h3>P: ¿Tengo que tener sesión iniciada en LINE en el Mac?</h3>
+            <p>No. La importación desde la copia de seguridad de iCloud no necesita LINE para Mac. También existe la opción de importar desde LINE para Mac, pero depende mucho de las versiones de macOS y de LINE.</p>
 
-            <h3>Q: Is my data sent to external servers?</h3>
-            <p>No. ChatArchive is <strong>fully local</strong>. It performs no network communication whatsoever, and your data is never sent to the internet.</p>
+            <h3>P: ¿Se envían mis datos a servidores externos?</h3>
+            <p>Tu historial de chats se guarda en tu Mac y ChatArchive nunca lo sube. La app sí se conecta cuando macOS descarga la copia desde iCloud, cuando se obtienen las imágenes de los stickers y cuando se comprueba tu licencia. Si usas el acceso para IA, las conversaciones que lee la IA se envían al proveedor de esa IA.</p>
 
-            <h3>Q: Are images and stickers saved too?</h3>
-            <p>Images and stickers that remain in LINE's cache can be displayed and saved. Older images whose cache has been cleared will appear as placeholders.</p>
+            <h3>P: ¿Se guardan también las fotos y los vídeos?</h3>
+            <p>Los stickers se muestran como imágenes, pero los archivos de fotos y vídeos no se guardan. Aparecen con etiquetas como «[Image]».</p>
 
-            <h3>Q: Can I view the exported file on a different Mac?</h3>
-            <p>Yes. Import the .chatarchive file into ChatArchive on another Mac, and you can browse it right away.</p>
+            <h3>P: ¿Puedo ver los archivos exportados en otro Mac?</h3>
+            <p>Sí. Los archivos de texto y HTML se abren en cualquier ordenador, y el HTML en cualquier navegador web.</p>
 
-            <h3>Q: How much does it cost?</h3>
-            <p>US$6, one-time (no subscription). When you buy it, you receive the download and a license key. Enter the license key under Activate License in ChatArchive and every feature is available.</p>
+            <h3>P: ¿Cuánto cuesta?</h3>
+            <p>6 US$, pago único (sin suscripción). Al comprarlo recibes la descarga y una clave de licencia. Introduce la clave en Activate License dentro de ChatArchive y tendrás todas las funciones, incluida la exportación de todos los chats a la vez.</p>
 
-            <h2>Related Articles</h2>
+            <h2>Artículos relacionados</h2>
             <ul>
-                <li><a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html">The Complete Guide to Backing Up All LINE Chat History on Mac</a></li>
-                <li><a href="/ChatArchive-support/en/blog/line-backup-notebooklm.html">How to Upload LINE Chat History to NotebookLM for AI Analysis</a></li>
-                <li><a href="/ChatArchive-support/en/blog/chatarchive-getting-started.html">How to Use ChatArchive &#8212; Complete Guide from Installation to Advanced Usage</a></li>
+                <li><a href="/ChatArchive-support/es/blog/line-backup-complete-guide">Guía completa para hacer copia de seguridad de todos tus chats de LINE en Mac</a></li>
+                <li><a href="/ChatArchive-support/es/blog/line-backup-notebooklm">Cómo subir el historial de chats de LINE a NotebookLM para analizarlo con IA</a></li>
+                <li><a href="/ChatArchive-support/es/blog/chatarchive-getting-started">Cómo usar ChatArchive: guía completa, de la instalación al uso avanzado</a></li>
             </ul>
 
             <div class="cta-box">
-                <h2>All Your Chat History, One Click Away</h2>
-                <p>No more exporting one by one.<br>Back up all your precious chat history with ChatArchive.</p>
+                <h2>Todo tu historial de chats, a un clic</h2>
+                <p>Se acabó exportar uno a uno.<br>Haz copia de todo tu valioso historial de chats con ChatArchive.</p>
                 <div class="cta-buttons">
                     <a href="/ChatArchive-support/manual/es/#license" class="btn-download">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        Purchase and activate a license
+                        Comprar y activar una licencia
                     </a>
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-license" target="_blank" rel="noopener">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        Download
+                        Descargar
                     </a>
                 </div>
             </div>
         </div>
 
         <footer>
-            <p>&copy; 2025 ChatArchive. All rights reserved.</p>
+            <p>&copy; 2026 ChatArchive. All rights reserved.</p>
         </footer>
     </div>
 </div>

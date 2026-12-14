@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>How to Upload LINE Chat History to NotebookLM for AI Analysis</title>
-    <meta name="description" content="Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.">
-    <meta property="og:title" content="How to Upload LINE Chat History to NotebookLM for AI Analysis">
-    <meta property="og:description" content="Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.">
+    <title>Importer l'historique de discussions LINE dans NotebookLM pour l'analyser avec l'IA</title>
+    <meta name="description" content="Exportez votre historique de discussions LINE en texte et importez-le dans Google NotebookLM pour le résumer, l&#x27;analyser et y faire des recherches avec l&#x27;IA.">
+    <meta property="og:title" content="Importer l&#x27;historique de discussions LINE dans NotebookLM pour l&#x27;analyser avec l&#x27;IA">
+    <meta property="og:description" content="Exportez votre historique de discussions LINE en texte et importez-le dans Google NotebookLM pour le résumer, l&#x27;analyser et y faire des recherches avec l&#x27;IA.">
     <meta property="og:type" content="article">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -19,13 +19,13 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "How to Upload LINE Chat History to NotebookLM for AI Analysis",
+        "headline": "Importer l'historique de discussions LINE dans NotebookLM pour l'analyser avec l'IA",
         "datePublished": "2026-03-08",
         "dateModified": "2026-12-15",
         "author": { "@type": "Person", "name": "hakaru" },
         "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/fr/blog/line-backup-notebooklm.html" },
-        "description": "Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.",
+        "description": "Exportez votre historique de discussions LINE en texte et importez-le dans Google NotebookLM pour le résumer, l'analyser et y faire des recherches avec l'IA.",
         "inLanguage": "fr"
     }
     </script>
@@ -996,296 +996,296 @@ body {
 </nav>
 <div class="content-pane">
     <div class="container">
-        
-        
+
+
         <div class="article-header">
             <nav class="breadcrumb">
-                <a href="/ChatArchive-support/en/">Home</a> &gt; <a href="/ChatArchive-support/en/blog/">Blog</a> &gt; LINE Chat History &times; NotebookLM
+                <a href="/ChatArchive-support/fr/">Accueil</a> &gt; <a href="/ChatArchive-support/fr/blog/">Blog</a> &gt; Historique LINE &times; NotebookLM
             </nav>
-            <h1>How to Upload LINE Chat History to NotebookLM for AI Analysis</h1>
-            <p class="article-meta">Published: February 22, 2025 &middot; Reading time: 8 min</p>
+            <h1>Importer l'historique de discussions LINE dans NotebookLM pour l'analyser avec l'IA</h1>
+            <p class="article-meta">Publié le 22 février 2025 &middot; Mis à jour le 15 décembre 2026 &middot; Temps de lecture&nbsp;: 8 min</p>
         </div>
         <div class="content">
-            <p>Have years of LINE chat history sitting untouched? Upload them to Google's <strong>NotebookLM</strong>, and AI will summarize, analyze, and search through your massive chat logs for you.</p>
-            <p>In this guide, we walk you through exporting your LINE chat history and loading it into NotebookLM for AI-powered analysis.</p>
+            <p>Vous avez des années d'historique de discussions LINE qui dorment&nbsp;? Importez-les dans <strong>NotebookLM</strong> de Google&nbsp;: l'IA résume, analyse et fouille vos énormes journaux de conversation à votre place.</p>
+            <p>Ce guide vous explique comment exporter votre historique de discussions LINE, puis le charger dans NotebookLM pour une analyse assistée par l'IA.</p>
 
             <nav class="toc">
-                <h2>Table of Contents</h2>
+                <h2>Sommaire</h2>
                 <ol>
-                    <li><a href="#what">What is NotebookLM</a></li>
-                    <li><a href="#what-can">What You Can Do &#8212; Use Cases</a></li>
-                    <li><a href="#prepare">What You'll Need</a></li>
-                    <li><a href="#export-line">Step 1: Export Chat History from LINE</a></li>
-                    <li><a href="#export-chatarchive">Exporting with ChatArchive</a></li>
-                    <li><a href="#upload">Step 2: Upload to NotebookLM</a></li>
-                    <li><a href="#analyze">Step 3: Ask AI to Analyze</a></li>
-                    <li><a href="#prompts">Useful Prompts</a></li>
-                    <li><a href="#privacy-note">Privacy Notes</a></li>
-                    <li><a href="#tips">More Tips</a></li>
+                    <li><a href="#what">Qu'est-ce que NotebookLM&nbsp;?</a></li>
+                    <li><a href="#what-can">Ce que vous pouvez faire &#8212; cas d'usage</a></li>
+                    <li><a href="#prepare">Ce dont vous avez besoin</a></li>
+                    <li><a href="#export-line">Étape 1&nbsp;: exporter l'historique depuis LINE</a></li>
+                    <li><a href="#export-chatarchive">Exporter avec ChatArchive</a></li>
+                    <li><a href="#upload">Étape 2&nbsp;: importer dans NotebookLM</a></li>
+                    <li><a href="#analyze">Étape 3&nbsp;: demander une analyse à l'IA</a></li>
+                    <li><a href="#prompts">Requêtes utiles</a></li>
+                    <li><a href="#privacy-note">Points d'attention sur la confidentialité</a></li>
+                    <li><a href="#tips">Autres astuces</a></li>
                 </ol>
             </nav>
 
-            <h2 id="what">1. What is NotebookLM</h2>
-            <p><strong>NotebookLM</strong> is an AI-powered research and note-taking tool provided by Google. Upload documents such as PDFs or text files, and the AI will understand their content to provide summaries, answer questions, and perform analysis.</p>
+            <h2 id="what">1. Qu'est-ce que NotebookLM&nbsp;?</h2>
+            <p><strong>NotebookLM</strong> est un outil de recherche et de prise de notes assisté par l'IA, proposé par Google. Vous y importez des documents (PDF, fichiers texte…), et l'IA en comprend le contenu pour les résumer, répondre à vos questions et les analyser.</p>
 
             <ul class="feature-list">
-                <li>Answers based solely on your uploaded sources (minimal hallucination)</li>
-                <li>Supports text files (.txt), PDFs, Google Docs, web pages, and more</li>
-                <li>Handles up to 500,000 words and 200 MB per source</li>
-                <li>Upload up to 50 sources on the free plan</li>
-                <li>Available immediately with a Google account</li>
+                <li>Des réponses fondées uniquement sur les sources que vous avez importées (très peu d'hallucinations)</li>
+                <li>Prise en charge des fichiers texte (.txt), PDF, Google Docs, pages web, etc.</li>
+                <li>Jusqu'à 500&nbsp;000 mots et 200&nbsp;Mo par source</li>
+                <li>Jusqu'à 50 sources avec l'offre gratuite</li>
+                <li>Utilisable immédiatement avec un compte Google</li>
             </ul>
 
             <div class="info-box tip">
-                <p><strong>Key point:</strong> NotebookLM only references the content of your uploaded documents when generating answers. Unlike general-purpose AI chatbots, it does not mix in outside information, making it ideal for analyzing chat history.</p>
+                <p><strong>À retenir&nbsp;:</strong> pour générer ses réponses, NotebookLM se réfère uniquement au contenu des documents importés. Contrairement aux chatbots IA généralistes, il n'y mêle pas d'informations extérieures, ce qui le rend idéal pour analyser un historique de discussions.</p>
             </div>
 
-            <h2 id="what-can">2. What You Can Do &#8212; Use Cases</h2>
-            <p>Once you load your LINE chat history into NotebookLM, here is what you can do.</p>
+            <h2 id="what-can">2. Ce que vous pouvez faire &#8212; cas d'usage</h2>
+            <p>Une fois votre historique LINE chargé dans NotebookLM, voici ce que vous pouvez faire.</p>
 
-            <h3>Revisiting Memories</h3>
-            <p>"What were we talking about in the summer of 2023?" "Where did we decide on the trip plans?" &#8212; the AI can dig through massive chat logs to find specific topics for you.</p>
+            <h3>Raviver des souvenirs</h3>
+            <p>«&nbsp;De quoi parlions-nous à l'été 2023&nbsp;?&nbsp;» «&nbsp;Où avions-nous décidé de partir en voyage&nbsp;?&nbsp;» &#8212; l'IA fouille d'immenses historiques pour retrouver un sujet précis.</p>
 
-            <h3>Organizing and Discovering Information</h3>
-            <p>"List all the restaurant names that were shared." "Summarize everything we discussed about the move." &#8212; you can structure scattered information from your chats.</p>
+            <h3>Organiser et retrouver des informations</h3>
+            <p>«&nbsp;Liste tous les noms de restaurants qui ont été partagés.&nbsp;» «&nbsp;Résume tout ce que nous avons dit au sujet du déménagement.&nbsp;» &#8212; vous structurez ainsi des informations éparpillées dans vos discussions.</p>
 
-            <h3>Summarizing Conversations</h3>
-            <p>Extract key points from long group chats. Ask "Summarize last month's conversations" to skip through messages you do not need to read.</p>
+            <h3>Résumer des conversations</h3>
+            <p>Dégagez l'essentiel de longues discussions de groupe. Demandez «&nbsp;Résume les conversations du mois dernier&nbsp;» pour ne pas avoir à relire les messages superflus.</p>
 
-            <h3>Sentiment Analysis and Trend Detection</h3>
-            <p>"Did the tone of our conversations change over time?" "What word patterns come up frequently?" &#8212; meta-level analysis is also possible.</p>
+            <h3>Analyse du ton et des tendances</h3>
+            <p>«&nbsp;Le ton de nos échanges a-t-il changé au fil du temps&nbsp;?&nbsp;» «&nbsp;Quelles expressions reviennent souvent&nbsp;?&nbsp;» &#8212; une analyse plus globale est également possible.</p>
 
-            <h2 id="prepare">3. What You'll Need</h2>
+            <h2 id="prepare">3. Ce dont vous avez besoin</h2>
             <ul>
-                <li><strong>Google account</strong> (required for NotebookLM)</li>
-                <li><strong>LINE</strong> installed on your smartphone or PC</li>
-                <li><strong>PC browser</strong> (NotebookLM is used in a desktop browser)</li>
+                <li><strong>Un compte Google</strong> (obligatoire pour NotebookLM)</li>
+                <li><strong>LINE</strong> installé sur votre smartphone ou votre ordinateur</li>
+                <li><strong>Un navigateur sur ordinateur</strong> (NotebookLM s'utilise dans un navigateur de bureau)</li>
             </ul>
 
-            <h2 id="export-line">4. Step 1: Export Chat History from LINE</h2>
-            <p>LINE has a built-in feature to export chat history as a text file (.txt).</p>
+            <h2 id="export-line">4. Étape 1&nbsp;: exporter l'historique depuis LINE</h2>
+            <p>LINE propose une fonction intégrée pour exporter l'historique d'une discussion sous forme de fichier texte (.txt).</p>
 
             <h3>iPhone / Android</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the chat room you want to export.</p>
+                    <h3>Ouvrez la discussion</h3>
+                    <p>Ouvrez la discussion que vous souhaitez exporter.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Select "Export Chat History" from the menu</h3>
-                    <p>Tap the <strong>&#8801;</strong> (menu) icon in the top right &gt; <strong>More</strong> &gt; <strong>Export Chat History</strong>.</p>
+                    <h3>Choisissez «&nbsp;Export Chat History&nbsp;» dans le menu</h3>
+                    <p>Touchez l'icône <strong>&#8801;</strong> (menu) en haut à droite &gt; <strong>More</strong> (Plus) &gt; <strong>Export Chat History</strong> (exporter l'historique).</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Choose a save destination</h3>
-                    <p>Select a method that makes it easy to transfer the file to your PC, such as "Save to Files," email, AirDrop, or Google Drive.</p>
+                    <h3>Choisissez une destination</h3>
+                    <p>Sélectionnez une méthode qui facilite le transfert du fichier vers votre ordinateur&nbsp;: «&nbsp;Enregistrer dans Fichiers&nbsp;», e-mail, AirDrop ou Google Drive, par exemple.</p>
                 </div>
             </div>
 
             <div class="info-box note">
-                <p><strong>Export format:</strong> LINE chat history is exported in <strong>.txt (plain text) format</strong>. Date, time, sender name, and message content are recorded chronologically. Images and videos are not included.</p>
+                <p><strong>Format d'export&nbsp;:</strong> l'historique LINE est exporté au <strong>format .txt (texte brut)</strong>. La date, l'heure, le nom de l'expéditeur et le contenu des messages y sont consignés dans l'ordre chronologique. Les images et vidéos ne sont pas incluses.</p>
             </div>
 
-            <h3>PC LINE (Windows / Mac)</h3>
+            <h3>LINE sur ordinateur (Windows / Mac)</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the chat room you want to export in LINE for PC.</p>
+                    <h3>Ouvrez la discussion</h3>
+                    <p>Dans LINE pour ordinateur, ouvrez la discussion que vous souhaitez exporter.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Select "Save Chat"</h3>
-                    <p>Click the <strong>&#8801;</strong> (menu) icon in the top right &gt; <strong>Save Chat</strong>, then choose a save location.</p>
+                    <h3>Choisissez «&nbsp;Save Chat&nbsp;»</h3>
+                    <p>Cliquez sur l'icône <strong>&#8801;</strong> (menu) en haut à droite &gt; <strong>Save Chat</strong> (enregistrer la discussion), puis choisissez un emplacement.</p>
                 </div>
             </div>
 
-            <h3>What the exported file looks like</h3>
-            <p>The exported text file will have a format similar to the following.</p>
+            <h3>À quoi ressemble le fichier exporté</h3>
+            <p>Le fichier texte exporté se présente à peu près ainsi.</p>
 
-            <div class="code-sample">[LINE] Chat with Person A
-Saved: 2025/02/22 15:30
+            <div class="code-sample">[LINE] Discussion avec Personne A
+Enregistré le : 2025/02/22 15:30
 
-2024/01/15 Mon
-10:23	Person A	Good morning! What are we doing for lunch today?
-10:24	Me	I feel like pasta
-10:25	Person A	Nice! How about that new Italian place near the station?
-10:26	Me	Let's go! Meet at 12?
-10:27	Person A	Sounds good!
+2024/01/15 lun.
+10:23	Personne A	Bonjour ! On fait quoi pour le déjeuner aujourd'hui ?
+10:24	Moi	J'ai envie de pâtes
+10:25	Personne A	Bonne idée ! Et le nouvel italien près de la gare ?
+10:26	Moi	Allons-y ! Rendez-vous à midi ?
+10:27	Personne A	Parfait !
 
-2024/01/16 Tue
-09:15	Person A	That pasta yesterday was so good
-09:16	Me	We should go again!</div>
+2024/01/16 mar.
+09:15	Personne A	Elles étaient trop bonnes, ces pâtes hier
+09:16	Moi	Il faudra y retourner !</div>
 
-            <h2 id="export-chatarchive">5. Exporting with ChatArchive</h2>
-            <p>LINE's built-in export requires <strong>manual operation for each chat room, one at a time</strong>. If you have many chat rooms, <strong>ChatArchive</strong> lets you back up all chats in one go.</p>
+            <h2 id="export-chatarchive">5. Exporter avec ChatArchive</h2>
+            <p>L'export intégré de LINE exige une <strong>manipulation manuelle pour chaque discussion, une par une</strong>. Si vous avez beaucoup de discussions, <strong>ChatArchive</strong> récupère sur votre Mac toutes les discussions présentes dans la sauvegarde iCloud de LINE sur iPhone et les exporte en texte en une seule fois.</p>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Import LINE data with ChatArchive</h3>
-                    <p>Launch ChatArchive and click "Import." It will automatically detect your LINE database and import all chats at once.</p>
+                    <h3>Importez votre sauvegarde iCloud avec ChatArchive</h3>
+                    <p>Après avoir lancé «&nbsp;Chat backup&nbsp;» &rarr; «&nbsp;Back up now&nbsp;» (sauvegarder maintenant) dans LINE sur iPhone, choisissez <strong>File &rarr; Import from LINE&hellip;</strong> (Fichier &rarr; Importer depuis LINE) dans ChatArchive, puis cliquez sur <strong>Import from iCloud Backup</strong> (importer depuis la sauvegarde iCloud). Toutes vos discussions sont importées sur votre Mac.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Export in .chatarchive format</h3>
-                    <p>Use the export feature to save all your chat history. You can then convert it to text as needed and feed it into NotebookLM.</p>
+                    <h3>Exportez en texte</h3>
+                    <p>Pour exporter toutes les discussions en texte d'un coup, activez d'abord votre licence en saisissant la clé reçue lors de l'achat sous «&nbsp;Activate License&nbsp;» (activer la licence) dans ChatArchive. Ajoutez ensuite les fichiers exportés à NotebookLM.</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>Advantages of ChatArchive:</strong> Back up all chat rooms at once. Even if you have over 100 chat rooms, it only takes a single operation. All processing is done locally, so your privacy is fully protected.<br><a href="/ChatArchive-support/en/blog/chatarchive-getting-started.html">Learn more about how to use ChatArchive</a></p>
+                <p><strong>Les atouts de ChatArchive&nbsp;:</strong> toutes les discussions sont sauvegardées en une fois. Même avec plus de 100 discussions, une seule opération suffit. Votre historique est stocké sur votre Mac, et ChatArchive ne l'envoie jamais en ligne.<br><a href="/ChatArchive-support/fr/blog/chatarchive-getting-started.html">En savoir plus sur l'utilisation de ChatArchive</a></p>
             </div>
 
-            <h2 id="upload">6. Step 2: Upload to NotebookLM</h2>
+            <h2 id="upload">6. Étape 2&nbsp;: importer dans NotebookLM</h2>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open NotebookLM</h3>
-                    <p>Go to <strong>notebooklm.google.com</strong> in your browser and sign in with your Google account.</p>
+                    <h3>Ouvrez NotebookLM</h3>
+                    <p>Rendez-vous sur <strong>notebooklm.google.com</strong> dans votre navigateur et connectez-vous avec votre compte Google.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Create a new notebook</h3>
-                    <p>Click "New Notebook" to create one. Give it a descriptive name like "LINE Chat Analysis."</p>
+                    <h3>Créez un nouveau notebook</h3>
+                    <p>Cliquez sur «&nbsp;Nouveau notebook&nbsp;» pour en créer un. Donnez-lui un nom explicite, par exemple «&nbsp;Analyse des discussions LINE&nbsp;».</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Upload your source</h3>
-                    <p>Click "Add Source," select <strong>"Upload File,"</strong> and upload the .txt file you exported earlier.</p>
+                    <h3>Importez votre source</h3>
+                    <p>Cliquez sur «&nbsp;Ajouter une source&nbsp;», choisissez <strong>«&nbsp;Importer un fichier&nbsp;»</strong> et sélectionnez le fichier .txt exporté précédemment.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">4</div>
                 <div class="blog-step-body">
-                    <h3>Multiple files are OK</h3>
-                    <p>If you exported each chat room separately, you can upload multiple .txt files at once. The free plan supports up to <strong>50 files</strong>.</p>
+                    <h3>Plusieurs fichiers, c'est possible</h3>
+                    <p>Si vous avez exporté chaque discussion séparément, vous pouvez importer plusieurs fichiers .txt à la fois. L'offre gratuite accepte jusqu'à <strong>50 fichiers</strong>.</p>
                 </div>
             </div>
 
             <div class="info-box warning">
-                <p><strong>File size limits:</strong> Each file can be up to <strong>200 MB</strong> and <strong>500,000 words</strong>. This is more than enough for several years of chat history, but if your file exceeds the limit, split it by time period.</p>
+                <p><strong>Limites de taille&nbsp;:</strong> chaque fichier peut atteindre <strong>200&nbsp;Mo</strong> et <strong>500&nbsp;000 mots</strong>. C'est largement suffisant pour plusieurs années d'historique&nbsp;; si votre fichier dépasse la limite, découpez-le par période.</p>
             </div>
 
-            <h2 id="analyze">7. Step 3: Ask AI to Analyze</h2>
-            <p>Once the upload is complete, NotebookLM will process the source. You can then ask questions in natural language using the chat box at the bottom of the screen, and the AI will respond.</p>
+            <h2 id="analyze">7. Étape 3&nbsp;: demander une analyse à l'IA</h2>
+            <p>Une fois l'import terminé, NotebookLM traite la source. Vous pouvez alors poser vos questions en langage naturel dans la zone de saisie en bas de l'écran, et l'IA vous répond.</p>
 
-            <h3>Auto-generated summary by NotebookLM</h3>
-            <p>When you upload a source, NotebookLM automatically generates a <strong>source overview</strong>. This alone gives you a quick grasp of your entire chat history.</p>
+            <h3>Résumé généré automatiquement par NotebookLM</h3>
+            <p>Lorsque vous importez une source, NotebookLM génère automatiquement un <strong>aperçu de la source</strong>. Cela suffit déjà pour avoir une vue d'ensemble rapide de tout votre historique.</p>
 
-            <h3>Answers with citations</h3>
-            <p>NotebookLM's answers include <strong>citations to the source</strong>. You can see exactly which messages the AI's response is based on, making fact-checking easy.</p>
+            <h3>Des réponses avec citations</h3>
+            <p>Les réponses de NotebookLM comportent des <strong>citations de la source</strong>. Vous voyez précisément sur quels messages l'IA s'appuie, ce qui facilite la vérification.</p>
 
-            <h2 id="prompts">8. Useful Prompts</h2>
-            <p>Here are some example prompts you can use with NotebookLM. Feel free to copy and use them as-is.</p>
+            <h2 id="prompts">8. Requêtes utiles</h2>
+            <p>Voici quelques exemples de requêtes à utiliser dans NotebookLM. N'hésitez pas à les copier telles quelles.</p>
 
-            <h3>Summary &amp; Reflection</h3>
-            <div class="prompt-example">Summarize this entire conversation in chronological order</div>
-            <div class="prompt-example">What was the most talked-about topic in 2024?</div>
-            <div class="prompt-example">List the main topics discussed over the past year</div>
+            <h3>Résumé et rétrospective</h3>
+            <div class="prompt-example">Résume l'ensemble de cette conversation dans l'ordre chronologique</div>
+            <div class="prompt-example">Quel a été le sujet le plus abordé en 2024&nbsp;?</div>
+            <div class="prompt-example">Liste les principaux sujets abordés au cours de l'année écoulée</div>
 
-            <h3>Information Search</h3>
-            <div class="prompt-example">Extract all restaurant and shop names mentioned in the conversation</div>
-            <div class="prompt-example">Summarize all conversations related to travel</div>
-            <div class="prompt-example">List all messages about appointments and plans in chronological order</div>
+            <h3>Recherche d'informations</h3>
+            <div class="prompt-example">Extrais tous les noms de restaurants et de boutiques mentionnés dans la conversation</div>
+            <div class="prompt-example">Résume toutes les conversations liées aux voyages</div>
+            <div class="prompt-example">Liste dans l'ordre chronologique tous les messages concernant des rendez-vous et des projets</div>
 
-            <h3>Analysis</h3>
-            <div class="prompt-example">What topics come up most frequently in the conversation?</div>
-            <div class="prompt-example">Has the tone or mood of the conversation changed over time?</div>
-            <div class="prompt-example">Analyze the characteristics of each participant in this conversation</div>
+            <h3>Analyse</h3>
+            <div class="prompt-example">Quels sujets reviennent le plus souvent dans la conversation&nbsp;?</div>
+            <div class="prompt-example">Le ton ou l'ambiance de la conversation a-t-il évolué au fil du temps&nbsp;?</div>
+            <div class="prompt-example">Analyse les caractéristiques de chaque participant à cette conversation</div>
 
-            <h3>Practical Uses</h3>
-            <div class="prompt-example">List all URLs shared in the conversation</div>
-            <div class="prompt-example">Extract all conversations related to moving, and organize them chronologically</div>
-            <div class="prompt-example">Summarize all recipes and cooking-related information mentioned in the conversation</div>
+            <h3>Usages pratiques</h3>
+            <div class="prompt-example">Liste toutes les URL partagées dans la conversation</div>
+            <div class="prompt-example">Extrais toutes les conversations liées au déménagement et classe-les par ordre chronologique</div>
+            <div class="prompt-example">Résume toutes les recettes et informations culinaires mentionnées dans la conversation</div>
 
-            <h2 id="privacy-note">9. Privacy Notes</h2>
+            <h2 id="privacy-note">9. Points d'attention sur la confidentialité</h2>
 
             <div class="info-box warning">
-                <p><strong>Important:</strong> Chat history contains personal information. Please understand the following before proceeding.</p>
+                <p><strong>Important&nbsp;:</strong> un historique de discussions contient des données personnelles. Prenez connaissance des points suivants avant de continuer.</p>
             </div>
 
-            <h3>How NotebookLM handles data</h3>
+            <h3>Comment NotebookLM traite les données</h3>
             <ul>
-                <li>Data is processed in accordance with Google's Privacy Policy</li>
-                <li>Uploaded data is tied to your account and is not shared with other users</li>
-                <li>Deleting a notebook also deletes the data</li>
+                <li>Les données sont traitées conformément aux règles de confidentialité de Google</li>
+                <li>Les données importées sont liées à votre compte et ne sont pas partagées avec d'autres utilisateurs</li>
+                <li>Supprimer un notebook supprime aussi ses données</li>
             </ul>
 
-            <h3>Before uploading</h3>
+            <h3>Avant d'importer</h3>
             <ul>
-                <li><strong>Consent from others:</strong> If possible, inform the other parties before loading their conversations into an AI tool</li>
-                <li><strong>Check for sensitive information:</strong> Make sure the chat history does not contain addresses, phone numbers, passwords, or other confidential data</li>
-                <li><strong>Limit the purpose of use:</strong> Use the data only for personal reflection and organization, and do not share the conversation content with third parties</li>
+                <li><strong>Accord des autres participants&nbsp;:</strong> si possible, prévenez vos interlocuteurs avant de charger leurs conversations dans un outil d'IA</li>
+                <li><strong>Vérifiez les informations sensibles&nbsp;:</strong> assurez-vous que l'historique ne contient ni adresses, ni numéros de téléphone, ni mots de passe, ni autres données confidentielles</li>
+                <li><strong>Limitez l'usage&nbsp;:</strong> servez-vous de ces données uniquement pour vos rétrospectives et votre organisation personnelles, et ne partagez pas le contenu des conversations avec des tiers</li>
             </ul>
 
             <div class="info-box tip">
-                <p><strong>Want to analyze locally?</strong> If you prefer not to upload data to the cloud, you can use <strong>ChatArchive's</strong> full-text search feature to search and browse your chat history entirely on your local machine.</p>
+                <p><strong>Vous préférez analyser en local&nbsp;?</strong> Si vous ne souhaitez pas envoyer vos données dans le cloud, la recherche plein texte de <strong>ChatArchive</strong> vous permet de rechercher et de consulter votre historique sur votre Mac, sans rien envoyer nulle part.</p>
             </div>
 
-            <h2 id="tips">10. More Tips</h2>
+            <h2 id="tips">10. Autres astuces</h2>
 
-            <h3>Analyzing group chats</h3>
-            <p>Group chats can be exported using the same steps. Try asking "Analyze each member's messaging tendencies" to discover communication patterns within the group.</p>
+            <h3>Analyser des discussions de groupe</h3>
+            <p>Les discussions de groupe s'exportent de la même manière. Essayez de demander «&nbsp;Analyse les habitudes d'écriture de chaque membre&nbsp;» pour découvrir les dynamiques de communication du groupe.</p>
 
-            <h3>Cross-room analysis</h3>
-            <p>Upload text files from multiple chat rooms into the same notebook to search and analyze information across different conversations.</p>
+            <h3>Analyse croisée de plusieurs discussions</h3>
+            <p>Importez les fichiers texte de plusieurs discussions dans le même notebook pour rechercher et analyser des informations à travers différentes conversations.</p>
 
-            <h3>Using Audio Overview</h3>
-            <p>NotebookLM has an "Audio Overview" feature that automatically generates a podcast-style audio summary based on your sources. You can listen to a spoken overview of long chat histories.</p>
+            <h3>Utiliser l'aperçu audio</h3>
+            <p>NotebookLM dispose d'une fonction «&nbsp;Aperçu audio&nbsp;» qui génère automatiquement, à partir de vos sources, un résumé audio façon podcast. Vous pouvez ainsi écouter une synthèse de longs historiques de discussion.</p>
 
-            <h3>Regular backups</h3>
-            <p>Export your chat history once a month and add it to NotebookLM to track changes over time.</p>
+            <h3>Ajoutez régulièrement les nouvelles conversations</h3>
+            <p>Après le premier import, ChatArchive n'ajoute que les nouveaux messages (il peut aussi importer automatiquement chaque jour). Exportez les conversations plus récentes et ajoutez-les à NotebookLM pour suivre leur évolution dans le temps.</p>
 
-            <h2>Related Articles</h2>
+            <h2>Articles associés</h2>
             <ul>
-                <li><a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html">The Complete Guide to Backing Up All LINE Chat History on Mac</a></li>
-                <li><a href="/ChatArchive-support/en/blog/line-export-all-chats.html">How to Export All LINE Chat History to Text Files</a></li>
-                <li><a href="/ChatArchive-support/en/blog/chatarchive-getting-started.html">How to Use ChatArchive &#8212; Complete Guide from Installation to Advanced Usage</a></li>
+                <li><a href="/ChatArchive-support/fr/blog/line-backup-complete-guide.html">Sauvegarder toutes ses discussions LINE sur Mac&nbsp;: le guide complet</a></li>
+                <li><a href="/ChatArchive-support/fr/blog/line-export-all-chats.html">Exporter toutes les discussions LINE en fichiers texte</a></li>
+                <li><a href="/ChatArchive-support/fr/blog/chatarchive-getting-started.html">Utiliser ChatArchive&nbsp;: le guide complet, de l'installation aux fonctions avancées</a></li>
             </ul>
 
             <div class="cta-box">
-                <h2>Batch Backup All Chats with ChatArchive</h2>
-                <p>No more exporting one chat at a time. ChatArchive backs up all your chat history with one click.</p>
+                <h2>Sauvegardez toutes vos discussions d'un coup avec ChatArchive</h2>
+                <p>Fini l'export discussion par discussion. ChatArchive rapatrie tout votre historique de la sauvegarde iCloud vers votre Mac.</p>
                 <div class="cta-buttons">
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        Download
+                        Télécharger
                     </a>
                     <a href="/ChatArchive-support/manual/fr/#license" class="btn-license">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        Purchase and activate a license
+                        Acheter et activer une licence
                     </a>
                 </div>
             </div>
         </div>
 
         <footer>
-            <p>&copy; 2025 ChatArchive. All rights reserved.</p>
+            <p>&copy; 2026 ChatArchive. All rights reserved.</p>
         </footer>
     </div>
 </div>

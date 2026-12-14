@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>How to Upload LINE Chat History to NotebookLM for AI Analysis</title>
-    <meta name="description" content="Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.">
-    <meta property="og:title" content="How to Upload LINE Chat History to NotebookLM for AI Analysis">
-    <meta property="og:description" content="Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.">
+    <title>라인(LINE) 대화 기록을 NotebookLM에 올려 AI로 분석하는 방법</title>
+    <meta name="description" content="라인(LINE) 대화 기록을 텍스트로 내보내 Google NotebookLM에 올리고, AI로 요약·분석·검색하는 방법을 알아보세요.">
+    <meta property="og:title" content="라인(LINE) 대화 기록을 NotebookLM에 올려 AI로 분석하는 방법">
+    <meta property="og:description" content="라인(LINE) 대화 기록을 텍스트로 내보내 Google NotebookLM에 올리고, AI로 요약·분석·검색하는 방법을 알아보세요.">
     <meta property="og:type" content="article">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -19,13 +19,13 @@
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "How to Upload LINE Chat History to NotebookLM for AI Analysis",
+        "headline": "라인(LINE) 대화 기록을 NotebookLM에 올려 AI로 분석하는 방법",
         "datePublished": "2026-03-08",
         "dateModified": "2026-12-15",
         "author": { "@type": "Person", "name": "hakaru" },
         "publisher": { "@type": "Organization", "name": "hakaru apps", "url": "https://hakaru.net/" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hakaru.net/ChatArchive-support/ko/blog/line-backup-notebooklm.html" },
-        "description": "Learn how to export LINE chat history as text and upload it to Google NotebookLM for AI-powered analysis, summarization, and search.",
+        "description": "라인(LINE) 대화 기록을 텍스트로 내보내 Google NotebookLM에 올리고, AI로 요약·분석·검색하는 방법을 알아보세요.",
         "inLanguage": "ko"
     }
     </script>
@@ -1000,292 +1000,292 @@ body {
         
         <div class="article-header">
             <nav class="breadcrumb">
-                <a href="/ChatArchive-support/en/">Home</a> &gt; <a href="/ChatArchive-support/en/blog/">Blog</a> &gt; LINE Chat History &times; NotebookLM
+                <a href="/ChatArchive-support/ko/">홈</a> &gt; <a href="/ChatArchive-support/ko/blog/">블로그</a> &gt; LINE 대화 기록 &times; NotebookLM
             </nav>
-            <h1>How to Upload LINE Chat History to NotebookLM for AI Analysis</h1>
-            <p class="article-meta">Published: February 22, 2025 &middot; Updated: December 15, 2026 &middot; Reading time: 8 min</p>
+            <h1>라인(LINE) 대화 기록을 NotebookLM에 올려 AI로 분석하는 방법</h1>
+            <p class="article-meta">게시: 2025년 2월 22일 &middot; 업데이트: 2026년 12월 15일 &middot; 읽는 시간: 8분</p>
         </div>
         <div class="content">
-            <p>Have years of LINE chat history sitting untouched? Upload them to Google's <strong>NotebookLM</strong>, and AI will summarize, analyze, and search through your massive chat logs for you.</p>
-            <p>In this guide, we walk you through exporting your LINE chat history and loading it into NotebookLM for AI-powered analysis.</p>
+            <p>몇 년 치 LINE 대화 기록이 그냥 쌓여만 있나요? Google의 <strong>NotebookLM</strong>에 올리면 AI가 방대한 대화 기록을 요약하고, 분석하고, 검색해 줍니다.</p>
+            <p>이 글에서는 LINE 대화 기록을 내보내 NotebookLM에 넣고 AI로 분석하는 과정을 안내합니다.</p>
 
             <nav class="toc">
-                <h2>Table of Contents</h2>
+                <h2>목차</h2>
                 <ol>
-                    <li><a href="#what">What is NotebookLM</a></li>
-                    <li><a href="#what-can">What You Can Do &#8212; Use Cases</a></li>
-                    <li><a href="#prepare">What You'll Need</a></li>
-                    <li><a href="#export-line">Step 1: Export Chat History from LINE</a></li>
-                    <li><a href="#export-chatarchive">Exporting with ChatArchive</a></li>
-                    <li><a href="#upload">Step 2: Upload to NotebookLM</a></li>
-                    <li><a href="#analyze">Step 3: Ask AI to Analyze</a></li>
-                    <li><a href="#prompts">Useful Prompts</a></li>
-                    <li><a href="#privacy-note">Privacy Notes</a></li>
-                    <li><a href="#tips">More Tips</a></li>
+                    <li><a href="#what">NotebookLM이란</a></li>
+                    <li><a href="#what-can">할 수 있는 일 &#8212; 활용 사례</a></li>
+                    <li><a href="#prepare">준비물</a></li>
+                    <li><a href="#export-line">1단계: LINE에서 대화 기록 내보내기</a></li>
+                    <li><a href="#export-chatarchive">ChatArchive로 내보내기</a></li>
+                    <li><a href="#upload">2단계: NotebookLM에 업로드</a></li>
+                    <li><a href="#analyze">3단계: AI에게 분석 요청</a></li>
+                    <li><a href="#prompts">유용한 프롬프트</a></li>
+                    <li><a href="#privacy-note">개인정보 관련 주의 사항</a></li>
+                    <li><a href="#tips">추가 팁</a></li>
                 </ol>
             </nav>
 
-            <h2 id="what">1. What is NotebookLM</h2>
-            <p><strong>NotebookLM</strong> is an AI-powered research and note-taking tool provided by Google. Upload documents such as PDFs or text files, and the AI will understand their content to provide summaries, answer questions, and perform analysis.</p>
+            <h2 id="what">1. NotebookLM이란</h2>
+            <p><strong>NotebookLM</strong>은 Google이 제공하는 AI 기반 리서치·노트 도구입니다. PDF나 텍스트 파일 같은 문서를 올리면 AI가 내용을 이해해 요약, 질의응답, 분석을 해 줍니다.</p>
 
             <ul class="feature-list">
-                <li>Answers based solely on your uploaded sources (minimal hallucination)</li>
-                <li>Supports text files (.txt), PDFs, Google Docs, web pages, and more</li>
-                <li>Handles up to 500,000 words and 200 MB per source</li>
-                <li>Upload up to 50 sources on the free plan</li>
-                <li>Available immediately with a Google account</li>
+                <li>올린 소스만을 근거로 답변(환각이 적음)</li>
+                <li>텍스트 파일(.txt), PDF, Google 문서, 웹페이지 등 지원</li>
+                <li>소스 하나당 최대 50만 단어, 200MB</li>
+                <li>무료 요금제에서 소스 최대 50개</li>
+                <li>Google 계정만 있으면 바로 사용 가능</li>
             </ul>
 
             <div class="info-box tip">
-                <p><strong>Key point:</strong> NotebookLM only references the content of your uploaded documents when generating answers. Unlike general-purpose AI chatbots, it does not mix in outside information, making it ideal for analyzing chat history.</p>
+                <p><strong>핵심:</strong> NotebookLM은 답변할 때 올린 문서의 내용만 참고합니다. 일반 AI 챗봇과 달리 외부 정보를 섞지 않아 대화 기록 분석에 잘 맞습니다.</p>
             </div>
 
-            <h2 id="what-can">2. What You Can Do &#8212; Use Cases</h2>
-            <p>Once you load your LINE chat history into NotebookLM, here is what you can do.</p>
+            <h2 id="what-can">2. 할 수 있는 일 &#8212; 활용 사례</h2>
+            <p>LINE 대화 기록을 NotebookLM에 넣으면 이런 일을 할 수 있습니다.</p>
 
-            <h3>Revisiting Memories</h3>
-            <p>"What were we talking about in the summer of 2023?" "Where did we decide on the trip plans?" &#8212; the AI can dig through massive chat logs to find specific topics for you.</p>
+            <h3>추억 되돌아보기</h3>
+            <p>&ldquo;2023년 여름에 우리 무슨 얘기를 했지?&rdquo; &ldquo;여행 계획은 어디로 정했더라?&rdquo; &#8212; AI가 방대한 대화 기록에서 특정 주제를 찾아 줍니다.</p>
 
-            <h3>Organizing and Discovering Information</h3>
-            <p>"List all the restaurant names that were shared." "Summarize everything we discussed about the move." &#8212; you can structure scattered information from your chats.</p>
+            <h3>정보 정리와 발견</h3>
+            <p>&ldquo;공유된 식당 이름을 모두 정리해 줘.&rdquo; &ldquo;이사에 대해 나눈 이야기를 요약해 줘.&rdquo; &#8212; 대화 곳곳에 흩어진 정보를 정리할 수 있습니다.</p>
 
-            <h3>Summarizing Conversations</h3>
-            <p>Extract key points from long group chats. Ask "Summarize last month's conversations" to skip through messages you do not need to read.</p>
+            <h3>대화 요약</h3>
+            <p>긴 단체 대화방에서 요점만 뽑아낼 수 있습니다. &ldquo;지난달 대화를 요약해 줘&rdquo;라고 하면 굳이 다 읽지 않아도 됩니다.</p>
 
-            <h3>Sentiment Analysis and Trend Detection</h3>
-            <p>"Did the tone of our conversations change over time?" "What word patterns come up frequently?" &#8212; meta-level analysis is also possible.</p>
+            <h3>감정 분석과 경향 파악</h3>
+            <p>&ldquo;시간이 지나면서 대화 분위기가 달라졌을까?&rdquo; &ldquo;자주 나오는 말버릇은?&rdquo; &#8212; 한 단계 위에서 보는 분석도 가능합니다.</p>
 
-            <h2 id="prepare">3. What You'll Need</h2>
+            <h2 id="prepare">3. 준비물</h2>
             <ul>
-                <li><strong>Google account</strong> (required for NotebookLM)</li>
-                <li><strong>LINE</strong> installed on your smartphone or PC</li>
-                <li><strong>PC browser</strong> (NotebookLM is used in a desktop browser)</li>
+                <li><strong>Google 계정</strong>(NotebookLM 사용에 필요)</li>
+                <li>스마트폰이나 PC에 설치된 <strong>LINE</strong></li>
+                <li><strong>PC 브라우저</strong>(NotebookLM은 데스크톱 브라우저에서 사용)</li>
             </ul>
 
-            <h2 id="export-line">4. Step 1: Export Chat History from LINE</h2>
-            <p>LINE has a built-in feature to export chat history as a text file (.txt).</p>
+            <h2 id="export-line">4. 1단계: LINE에서 대화 기록 내보내기</h2>
+            <p>LINE에는 대화 기록을 텍스트 파일(.txt)로 내보내는 기능이 기본으로 들어 있습니다.</p>
 
             <h3>iPhone / Android</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the chat room you want to export.</p>
+                    <h3>대화방 열기</h3>
+                    <p>내보낼 대화방을 엽니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Select "Export Chat History" from the menu</h3>
-                    <p>Tap the <strong>&#8801;</strong> (menu) icon in the top right &gt; <strong>More</strong> &gt; <strong>Export Chat History</strong>.</p>
+                    <h3>메뉴에서 &ldquo;Export Chat History&rdquo; 선택</h3>
+                    <p>오른쪽 위의 <strong>&#8801;</strong>(메뉴) 아이콘 &gt; <strong>More</strong>(더보기) &gt; <strong>Export Chat History</strong>(대화 내용 내보내기)를 탭합니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Choose a save destination</h3>
-                    <p>Select a method that makes it easy to transfer the file to your PC, such as "Save to Files," email, AirDrop, or Google Drive.</p>
+                    <h3>저장할 곳 고르기</h3>
+                    <p>&ldquo;파일에 저장&rdquo;, 이메일, AirDrop, Google Drive 등 PC로 옮기기 쉬운 방법을 고릅니다.</p>
                 </div>
             </div>
 
             <div class="info-box note">
-                <p><strong>Export format:</strong> LINE chat history is exported in <strong>.txt (plain text) format</strong>. Date, time, sender name, and message content are recorded chronologically. Images and videos are not included.</p>
+                <p><strong>내보내기 형식:</strong> LINE 대화 기록은 <strong>.txt(일반 텍스트) 형식</strong>으로 내보내집니다. 날짜, 시간, 보낸 사람 이름, 메시지 내용이 시간순으로 기록됩니다. 이미지와 동영상은 포함되지 않습니다.</p>
             </div>
 
-            <h3>PC LINE (Windows / Mac)</h3>
+            <h3>PC LINE(Windows / Mac)</h3>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open the chat room</h3>
-                    <p>Open the chat room you want to export in LINE for PC.</p>
+                    <h3>대화방 열기</h3>
+                    <p>PC용 LINE에서 내보낼 대화방을 엽니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Select "Save Chat"</h3>
-                    <p>Click the <strong>&#8801;</strong> (menu) icon in the top right &gt; <strong>Save Chat</strong>, then choose a save location.</p>
+                    <h3>&ldquo;Save Chat&rdquo; 선택</h3>
+                    <p>오른쪽 위의 <strong>&#8801;</strong>(메뉴) 아이콘 &gt; <strong>Save Chat</strong>(대화 저장)을 클릭하고 저장 위치를 고릅니다.</p>
                 </div>
             </div>
 
-            <h3>What the exported file looks like</h3>
-            <p>The exported text file will have a format similar to the following.</p>
+            <h3>내보낸 파일의 모습</h3>
+            <p>내보낸 텍스트 파일은 대략 다음과 같은 형식입니다.</p>
 
-            <div class="code-sample">[LINE] Chat with Person A
-Saved: 2025/02/22 15:30
+            <div class="code-sample">[LINE] 지민 님과의 대화
+저장 일시: 2025/02/22 15:30
 
-2024/01/15 Mon
-10:23	Person A	Good morning! What are we doing for lunch today?
-10:24	Me	I feel like pasta
-10:25	Person A	Nice! How about that new Italian place near the station?
-10:26	Me	Let's go! Meet at 12?
-10:27	Person A	Sounds good!
+2024/01/15(월)
+10:23	지민	좋은 아침! 오늘 점심 뭐 먹을까?
+10:24	나	파스타 먹고 싶어
+10:25	지민	좋아! 역 근처에 새로 생긴 이탈리안 어때?
+10:26	나	가자! 12시에 만날까?
+10:27	지민	좋아!
 
-2024/01/16 Tue
-09:15	Person A	That pasta yesterday was so good
-09:16	Me	We should go again!</div>
+2024/01/16(화)
+09:15	지민	어제 파스타 진짜 맛있었다
+09:16	나	또 가자!</div>
 
-            <h2 id="export-chatarchive">5. Exporting with ChatArchive</h2>
-            <p>LINE's built-in export requires <strong>manual operation for each chat room, one at a time</strong>. If you have many chat rooms, <strong>ChatArchive</strong> lets you back up all chats in one go.</p>
+            <h2 id="export-chatarchive">5. ChatArchive로 내보내기</h2>
+            <p>LINE 기본 내보내기는 <strong>대화방마다 하나씩 직접 조작</strong>해야 합니다. 대화방이 많다면 <strong>ChatArchive</strong>로 iPhone LINE의 iCloud 백업에 있는 모든 대화를 Mac으로 가져와 한 번에 텍스트로 내보낼 수 있습니다.</p>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Import LINE data with ChatArchive</h3>
-                    <p>Launch ChatArchive and click "Import." It will automatically detect your LINE database and import all chats at once.</p>
+                    <h3>ChatArchive로 iCloud 백업 가져오기</h3>
+                    <p>iPhone LINE에서 Chat backup &rarr; Back up now를 실행한 뒤, ChatArchive에서 <strong>File &rarr; Import from LINE&hellip;</strong>(LINE에서 가져오기)를 선택하고 <strong>Import from iCloud Backup</strong>(iCloud 백업에서 가져오기)을 클릭합니다. 모든 대화가 Mac으로 들어옵니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Export in .chatarchive format</h3>
-                    <p>Use the export feature to save all your chat history. You can then convert it to text as needed and feed it into NotebookLM.</p>
+                    <h3>텍스트로 내보내기</h3>
+                    <p>모든 대화를 한 번에 텍스트로 내보내려면 먼저 구매 시 받은 라이선스 키를 ChatArchive의 Activate License(라이선스 활성화)에 입력해 라이선스를 활성화하세요. 내보낸 파일을 NotebookLM에 추가하면 됩니다.</p>
                 </div>
             </div>
 
             <div class="info-box tip">
-                <p><strong>Advantages of ChatArchive:</strong> Back up all chat rooms at once. Even if you have over 100 chat rooms, it only takes a single operation. All processing is done locally, so your privacy is fully protected.<br><a href="/ChatArchive-support/en/blog/chatarchive-getting-started.html">Learn more about how to use ChatArchive</a></p>
+                <p><strong>ChatArchive의 장점:</strong> 모든 대화방을 한 번에 백업합니다. 대화방이 100개가 넘어도 한 번의 조작이면 됩니다. 대화 기록은 Mac에 저장되며, ChatArchive는 이를 업로드하지 않습니다.<br><a href="/ChatArchive-support/ko/blog/chatarchive-getting-started.html">ChatArchive 사용법 자세히 보기</a></p>
             </div>
 
-            <h2 id="upload">6. Step 2: Upload to NotebookLM</h2>
+            <h2 id="upload">6. 2단계: NotebookLM에 업로드</h2>
 
             <div class="blog-step">
                 <div class="blog-step-number">1</div>
                 <div class="blog-step-body">
-                    <h3>Open NotebookLM</h3>
-                    <p>Go to <strong>notebooklm.google.com</strong> in your browser and sign in with your Google account.</p>
+                    <h3>NotebookLM 열기</h3>
+                    <p>브라우저에서 <strong>notebooklm.google.com</strong>에 접속해 Google 계정으로 로그인합니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">2</div>
                 <div class="blog-step-body">
-                    <h3>Create a new notebook</h3>
-                    <p>Click "New Notebook" to create one. Give it a descriptive name like "LINE Chat Analysis."</p>
+                    <h3>새 노트북 만들기</h3>
+                    <p>&ldquo;새 노트북&rdquo;을 클릭해 노트북을 만듭니다. &ldquo;LINE 대화 분석&rdquo;처럼 알아보기 쉬운 이름을 붙이세요.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">3</div>
                 <div class="blog-step-body">
-                    <h3>Upload your source</h3>
-                    <p>Click "Add Source," select <strong>"Upload File,"</strong> and upload the .txt file you exported earlier.</p>
+                    <h3>소스 업로드</h3>
+                    <p>&ldquo;소스 추가&rdquo;를 클릭하고 <strong>&ldquo;파일 업로드&rdquo;</strong>를 선택해 앞에서 내보낸 .txt 파일을 올립니다.</p>
                 </div>
             </div>
 
             <div class="blog-step">
                 <div class="blog-step-number">4</div>
                 <div class="blog-step-body">
-                    <h3>Multiple files are OK</h3>
-                    <p>If you exported each chat room separately, you can upload multiple .txt files at once. The free plan supports up to <strong>50 files</strong>.</p>
+                    <h3>여러 파일도 OK</h3>
+                    <p>대화방별로 따로 내보냈다면 .txt 파일 여러 개를 한 번에 올릴 수 있습니다. 무료 요금제에서는 최대 <strong>50개</strong>까지 가능합니다.</p>
                 </div>
             </div>
 
             <div class="info-box warning">
-                <p><strong>File size limits:</strong> Each file can be up to <strong>200 MB</strong> and <strong>500,000 words</strong>. This is more than enough for several years of chat history, but if your file exceeds the limit, split it by time period.</p>
+                <p><strong>파일 크기 제한:</strong> 파일 하나당 최대 <strong>200MB</strong>, <strong>50만 단어</strong>까지입니다. 몇 년 치 대화 기록에도 충분하지만, 한도를 넘으면 기간별로 나누세요.</p>
             </div>
 
-            <h2 id="analyze">7. Step 3: Ask AI to Analyze</h2>
-            <p>Once the upload is complete, NotebookLM will process the source. You can then ask questions in natural language using the chat box at the bottom of the screen, and the AI will respond.</p>
+            <h2 id="analyze">7. 3단계: AI에게 분석 요청</h2>
+            <p>업로드가 끝나면 NotebookLM이 소스를 처리합니다. 이후 화면 아래쪽 채팅창에 자연스러운 말로 질문하면 AI가 답합니다.</p>
 
-            <h3>Auto-generated summary by NotebookLM</h3>
-            <p>When you upload a source, NotebookLM automatically generates a <strong>source overview</strong>. This alone gives you a quick grasp of your entire chat history.</p>
+            <h3>NotebookLM의 자동 요약</h3>
+            <p>소스를 올리면 NotebookLM이 <strong>소스 개요</strong>를 자동으로 만듭니다. 이것만으로도 대화 기록 전체를 빠르게 파악할 수 있습니다.</p>
 
-            <h3>Answers with citations</h3>
-            <p>NotebookLM's answers include <strong>citations to the source</strong>. You can see exactly which messages the AI's response is based on, making fact-checking easy.</p>
+            <h3>출처가 붙은 답변</h3>
+            <p>NotebookLM의 답변에는 <strong>소스 인용</strong>이 붙습니다. AI의 답이 어떤 메시지를 근거로 했는지 정확히 볼 수 있어 사실 확인이 쉽습니다.</p>
 
-            <h2 id="prompts">8. Useful Prompts</h2>
-            <p>Here are some example prompts you can use with NotebookLM. Feel free to copy and use them as-is.</p>
+            <h2 id="prompts">8. 유용한 프롬프트</h2>
+            <p>NotebookLM에서 쓸 수 있는 프롬프트 예시입니다. 그대로 복사해서 써도 됩니다.</p>
 
-            <h3>Summary &amp; Reflection</h3>
-            <div class="prompt-example">Summarize this entire conversation in chronological order</div>
-            <div class="prompt-example">What was the most talked-about topic in 2024?</div>
-            <div class="prompt-example">List the main topics discussed over the past year</div>
+            <h3>요약과 회고</h3>
+            <div class="prompt-example">이 대화 전체를 시간순으로 요약해 줘</div>
+            <div class="prompt-example">2024년에 가장 많이 나온 화제는 뭐야?</div>
+            <div class="prompt-example">지난 1년 동안 나눈 주요 화제를 정리해 줘</div>
 
-            <h3>Information Search</h3>
-            <div class="prompt-example">Extract all restaurant and shop names mentioned in the conversation</div>
-            <div class="prompt-example">Summarize all conversations related to travel</div>
-            <div class="prompt-example">List all messages about appointments and plans in chronological order</div>
+            <h3>정보 검색</h3>
+            <div class="prompt-example">대화에 나온 식당과 가게 이름을 모두 뽑아 줘</div>
+            <div class="prompt-example">여행과 관련된 대화를 모두 요약해 줘</div>
+            <div class="prompt-example">약속과 일정에 관한 메시지를 시간순으로 정리해 줘</div>
 
-            <h3>Analysis</h3>
-            <div class="prompt-example">What topics come up most frequently in the conversation?</div>
-            <div class="prompt-example">Has the tone or mood of the conversation changed over time?</div>
-            <div class="prompt-example">Analyze the characteristics of each participant in this conversation</div>
+            <h3>분석</h3>
+            <div class="prompt-example">대화에서 가장 자주 나오는 주제는 뭐야?</div>
+            <div class="prompt-example">시간이 지나면서 대화의 분위기나 어조가 달라졌어?</div>
+            <div class="prompt-example">이 대화에 참여한 사람들의 특징을 분석해 줘</div>
 
-            <h3>Practical Uses</h3>
-            <div class="prompt-example">List all URLs shared in the conversation</div>
-            <div class="prompt-example">Extract all conversations related to moving, and organize them chronologically</div>
-            <div class="prompt-example">Summarize all recipes and cooking-related information mentioned in the conversation</div>
+            <h3>실용적인 활용</h3>
+            <div class="prompt-example">대화에서 공유된 URL을 모두 정리해 줘</div>
+            <div class="prompt-example">이사와 관련된 대화를 모두 뽑아서 시간순으로 정리해 줘</div>
+            <div class="prompt-example">대화에 나온 레시피와 요리 정보를 모두 정리해 줘</div>
 
-            <h2 id="privacy-note">9. Privacy Notes</h2>
+            <h2 id="privacy-note">9. 개인정보 관련 주의 사항</h2>
 
             <div class="info-box warning">
-                <p><strong>Important:</strong> Chat history contains personal information. Please understand the following before proceeding.</p>
+                <p><strong>중요:</strong> 대화 기록에는 개인정보가 들어 있습니다. 진행하기 전에 다음 내용을 꼭 이해해 주세요.</p>
             </div>
 
-            <h3>How NotebookLM handles data</h3>
+            <h3>NotebookLM의 데이터 처리</h3>
             <ul>
-                <li>Data is processed in accordance with Google's Privacy Policy</li>
-                <li>Uploaded data is tied to your account and is not shared with other users</li>
-                <li>Deleting a notebook also deletes the data</li>
+                <li>데이터는 Google 개인정보처리방침에 따라 처리됩니다</li>
+                <li>올린 데이터는 내 계정에 연결되며 다른 사용자와 공유되지 않습니다</li>
+                <li>노트북을 삭제하면 데이터도 삭제됩니다</li>
             </ul>
 
-            <h3>Before uploading</h3>
+            <h3>업로드하기 전에</h3>
             <ul>
-                <li><strong>Consent from others:</strong> If possible, inform the other parties before loading their conversations into an AI tool</li>
-                <li><strong>Check for sensitive information:</strong> Make sure the chat history does not contain addresses, phone numbers, passwords, or other confidential data</li>
-                <li><strong>Limit the purpose of use:</strong> Use the data only for personal reflection and organization, and do not share the conversation content with third parties</li>
+                <li><strong>상대방의 동의:</strong> 가능하다면 대화 상대에게 AI 도구에 대화를 넣는다는 사실을 알리세요</li>
+                <li><strong>민감한 정보 확인:</strong> 대화 기록에 주소, 전화번호, 비밀번호 같은 기밀 정보가 없는지 확인하세요</li>
+                <li><strong>사용 목적 제한:</strong> 개인적인 회고와 정리에만 쓰고, 대화 내용을 제3자와 공유하지 마세요</li>
             </ul>
 
             <div class="info-box tip">
-                <p><strong>Want to analyze locally?</strong> If you prefer not to upload data to the cloud, you can use <strong>ChatArchive's</strong> full-text search feature to search and browse your chat history entirely on your local machine.</p>
+                <p><strong>로컬에서 분석하고 싶다면?</strong> 클라우드에 데이터를 올리고 싶지 않다면 <strong>ChatArchive</strong>의 전체 텍스트 검색으로 어디에도 업로드하지 않고 Mac에서 대화 기록을 검색하고 열람할 수 있습니다.</p>
             </div>
 
-            <h2 id="tips">10. More Tips</h2>
+            <h2 id="tips">10. 추가 팁</h2>
 
-            <h3>Analyzing group chats</h3>
-            <p>Group chats can be exported using the same steps. Try asking "Analyze each member's messaging tendencies" to discover communication patterns within the group.</p>
+            <h3>단체 대화방 분석</h3>
+            <p>단체 대화방도 같은 방법으로 내보낼 수 있습니다. &ldquo;멤버별 메시지 경향을 분석해 줘&rdquo;라고 물어보면 그룹 안의 소통 패턴을 발견할 수 있습니다.</p>
 
-            <h3>Cross-room analysis</h3>
-            <p>Upload text files from multiple chat rooms into the same notebook to search and analyze information across different conversations.</p>
+            <h3>여러 대화방 함께 분석</h3>
+            <p>여러 대화방의 텍스트 파일을 같은 노트북에 올리면 서로 다른 대화에 걸친 정보를 검색하고 분석할 수 있습니다.</p>
 
-            <h3>Using Audio Overview</h3>
-            <p>NotebookLM has an "Audio Overview" feature that automatically generates a podcast-style audio summary based on your sources. You can listen to a spoken overview of long chat histories.</p>
+            <h3>오디오 개요 활용</h3>
+            <p>NotebookLM에는 소스를 바탕으로 팟캐스트 형식의 음성 요약을 자동으로 만들어 주는 &ldquo;오디오 개요&rdquo; 기능이 있습니다. 긴 대화 기록의 개요를 귀로 들을 수 있습니다.</p>
 
-            <h3>Regular backups</h3>
-            <p>Export your chat history once a month and add it to NotebookLM to track changes over time.</p>
+            <h3>새 대화를 계속 추가하기</h3>
+            <p>처음 가져온 뒤 ChatArchive는 새 메시지만 추가합니다(매일 자동으로 가져올 수도 있습니다). 새로운 대화를 내보내 NotebookLM에 추가하면 시간에 따른 변화를 따라갈 수 있습니다.</p>
 
-            <h2>Related Articles</h2>
+            <h2>관련 글</h2>
             <ul>
-                <li><a href="/ChatArchive-support/en/blog/line-backup-complete-guide.html">The Complete Guide to Backing Up All LINE Chat History on Mac</a></li>
-                <li><a href="/ChatArchive-support/en/blog/line-export-all-chats.html">How to Export All LINE Chat History to Text Files</a></li>
-                <li><a href="/ChatArchive-support/en/blog/chatarchive-getting-started.html">How to Use ChatArchive &#8212; Complete Guide from Installation to Advanced Usage</a></li>
+                <li><a href="/ChatArchive-support/ko/blog/line-backup-complete-guide.html">맥에서 라인(LINE) 대화 기록 전체를 백업하는 완벽 가이드</a></li>
+                <li><a href="/ChatArchive-support/ko/blog/line-export-all-chats.html">라인(LINE) 대화 전체를 텍스트 파일로 내보내는 방법</a></li>
+                <li><a href="/ChatArchive-support/ko/blog/chatarchive-getting-started.html">ChatArchive 사용법 &#8212; 설치부터 활용까지 완벽 가이드</a></li>
             </ul>
 
             <div class="cta-box">
-                <h2>Batch Backup All Chats with ChatArchive</h2>
-                <p>No more exporting one chat at a time. ChatArchive backs up all your chat history with one click.</p>
+                <h2>ChatArchive로 모든 대화를 한 번에 백업</h2>
+                <p>이제 대화방을 하나씩 내보낼 필요가 없습니다. ChatArchive가 iCloud 백업의 모든 대화 기록을 Mac으로 가져옵니다.</p>
                 <div class="cta-buttons">
                     <a href="https://hakaru.gumroad.com/l/chatarchive" class="btn-download" target="_blank" rel="noopener">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        Download
+                        다운로드
                     </a>
                     <a href="/ChatArchive-support/manual/ko/#license" class="btn-license">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                        Purchase and activate a license
+                        라이선스 구매 및 활성화
                     </a>
                 </div>
             </div>
         </div>
 
         <footer>
-            <p>&copy; 2025 ChatArchive. All rights reserved.</p>
+            <p>&copy; 2026 ChatArchive. All rights reserved.</p>
         </footer>
     </div>
 </div>
