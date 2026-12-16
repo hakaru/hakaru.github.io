@@ -167,7 +167,9 @@ body {
 }
 @media (max-width: 768px) {
     .content-pane .container { padding-top: 12px; }
-    .organ-guide, #support, #midi { scroll-margin-top: 76px; }
+    /* Leave room for the download and help links below the floating menu. */
+    .organ-guide { scroll-margin-top: 20rem; }
+    #support, #midi { scroll-margin-top: 76px; }
 }
 @media (max-width: 520px) {
     .content-pane .container { padding-inline: 16px; }
