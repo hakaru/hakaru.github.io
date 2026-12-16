@@ -4,10 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Tonrad サポート | hakaru</title>
-    <meta name="description" content="Tonradサポートページ。iPhone・iPad用のトーンホイールオルガン。">
+    <meta name="description" content="iPhone・iPad 用のトーンホイールオルガン Tonrad。無料の 0.4.0 の使い方と MIDI 接続、開発版 1.0 の演奏と Pro 機能を紹介する5分のデモをご覧いただけます。">
     <meta property="og:title" content="Tonrad サポート">
-    <meta property="og:description" content="Tonradサポートページ。iPhone・iPad用のトーンホイールオルガン。">
+    <meta property="og:description" content="iPhone・iPad 用のトーンホイールオルガン Tonrad。無料の 0.4.0 の使い方と MIDI 接続、開発版 1.0 の演奏と Pro 機能を紹介する5分のデモをご覧いただけます。">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://hakaru.net/assets/trailers/tonrad-pro.webp">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/Tonrad-support/">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/Tonrad-support/index-ja">
     <meta property="og:url" content="https://hakaru.net/Tonrad-support/index-ja">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -25,18 +28,6 @@
             color: #e0e0e0;
             line-height: 1.7;
         }
-        .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
-        .hero { text-align: center; margin-bottom: 40px; }
-        .hero-icon {
-            width: 100px; height: 100px; border-radius: 22px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin-bottom: 20px;
-        }
-        .hero h1 {
-            font-size: 2em; font-weight: 700; margin-bottom: 10px;
-            background: linear-gradient(90deg, #e94560, #ff6b6b);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-        }
-        .hero p { color: #a0a0a0; font-size: 1.1em; }
         .content h2 {
             font-size: 1.4em; color: #fff; margin: 40px 0 16px;
             padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -55,9 +46,6 @@
         }
         footer a { color: #888; text-decoration: none; }
         footer a:hover { color: #e94560; }
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 1.5em; }
-        }
     
 /* Sidebar styles */
 body {
@@ -174,7 +162,8 @@ body {
     </style>
     <link rel="canonical" href="https://hakaru.net/Tonrad-support/index-ja">
 <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
-<script defer src="/assets/trailers/trailers.js"></script>
+<link rel="stylesheet" href="/Tonrad-support/tonrad.css?v=1">
+<script defer src="/assets/trailers/trailers.js?v=tonrad-1"></script>
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -421,25 +410,74 @@ body {
 </nav>
 <div class="content-pane">
     <div class="container">
-        <div class="hero">
-            <img src="/assets/tonrad-icon.png" alt="Tonrad" class="hero-icon">
-            <h1>Tonrad</h1>
-            <p>Tonewheel Organ for iPhone and iPad</p>
-        </div>
-        <a id="video" class="film-cover" data-trailer="Tonrad" data-close="閉じる" aria-label="Tonrad · 紹介動画を見る（英語）" href="https://youtu.be/N0icUQe199k"><img src="/assets/trailers/tonrad.webp" width="1152" height="648" alt=""/><span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>紹介動画を見る（英語）<time datetime="PT32S">0:32</time></span></a>
+        <header class="organ-header">
+            <img src="/assets/tonrad-icon.png" alt="" width="76" height="76">
+            <div>
+                <h1>Tonrad</h1>
+                <p>iPhone・iPad で弾くトーンホイールオルガン</p>
+            </div>
+            <nav aria-label="Tonrad のリンク">
+                <a class="download" href="https://apps.apple.com/app/id6834342972">App Store で入手</a>
+                <a href="/Tonrad-support/manual/ja/">マニュアル</a>
+                <a href="#support">使い方・FAQ</a>
+            </nav>
+        </header>
 
-        <div class="content">
-            <h2>ユーザーマニュアル</h2>
-            <p><a href="/Tonrad-support/manual/ja/">Tonrad のマニュアルを読む</a> — 画面の操作、音作り、MIDI 接続、困ったときの対処を説明しています。11言語に対応しています。</p>
-            <p>Tonrad サポートページへようこそ。</p>
-            <p>Tonrad は、iPhone と iPad で弾けるトーンホイールオルガンです。上下2段の鍵盤とペダル鍵盤を画面上で演奏でき、ドローバー、パーカッション、ビブラート／コーラス、ロータリースピーカー、スプリングリバーブを備えています。</p>
-            <p>このページはバージョン 0.1.0 と 0.2.0 について説明しています。違いがあるところには、バージョンを書いてあります。</p>
+        <section id="video" class="organ-guide" aria-labelledby="guide-title">
+            <div class="guide-intro">
+                <a class="film-cover" href="https://youtu.be/ZCIJncM66Ds" data-trailer="Tonrad 1.0" data-close="閉じる" aria-label="デモを再生（英語表示）5:00 · Tonrad 1.0 開発版">
+                    <img src="/assets/trailers/tonrad-pro.webp" width="1152" height="648" alt="" fetchpriority="high">
+                    <span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>デモを再生（英語表示）<time datetime="PT5M">5:00</time></span>
+                </a>
+                <div class="guide-copy">
+                    <p class="preview-label">Tonrad 1.0 開発版</p>
+                    <h2 id="guide-title">ドローバーから Tonrad Pro まで</h2>
+                    <p>8′ のドローバー1本で弾き始め、伴奏からソロへ移ります。3分25秒からは、アンプの歪みとマイクの距離を変える前と後で、同じ2小節を聴き比べられます。</p>
+                    <p>1.0 では、無料で AUv3 を使い、自作音色を2件まで保存できる予定です。買い切りの Pro をアプリ内で購入すると、自作音色を合計64件まで保存し、曲順に沿って切り替えられます。動画では TUNE の57項目やステレオ WAV 録音も紹介します。</p>
+                </div>
+            </div>
+            <p class="release-note">App Store で配信中の無料版は 0.4.0 です。動画に登場する AUv3 やプリセット、Pro の機能はまだ使えません。</p>
+            <details class="chapter-index" id="chapters" open>
+                <summary>チャプターから再生</summary>
+                <p>チャプターを選ぶと、英語の映像を日本語字幕付きで再生します。</p>
+                <nav aria-label="Tonrad 1.0 のチャプター">
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=0" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="00:00 · ドローバーと回転スピーカー"><time datetime="PT0S">00:00</time><span>ドローバーと回転スピーカー</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=22" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="00:22 · 上下2段の鍵盤と足鍵盤"><time datetime="PT22S">00:22</time><span>上下2段の鍵盤と足鍵盤</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=45" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="00:45 · Tonrad Pro のアンロック"><time datetime="PT45S">00:45</time><span>Tonrad Pro のアンロック</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=55" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="00:55 · 自作音色を最大64件保存・移行"><time datetime="PT55S">00:55</time><span>自作音色を最大64件保存・移行</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=85" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="01:25 · LIVE で8音色を呼び出す"><time datetime="PT85S">01:25</time><span>LIVE で8音色を呼び出す</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=100" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="01:40 · 最大128ステップの曲順を作る"><time datetime="PT100S">01:40</time><span>最大128ステップの曲順を作る</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=115" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="01:55 · MIDI とフットスイッチの設定"><time datetime="PT115S">01:55</time><span>MIDI とフットスイッチの設定</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=130" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="02:10 · 足元で音色を切り替える・HOLD"><time datetime="PT130S">02:10</time><span>足元で音色を切り替える・HOLD</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=160" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="02:40 · TUNE で6つのノブを調整"><time datetime="PT160S">02:40</time><span>TUNE で6つのノブを調整</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=190" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="03:10 · 音作りの全57項目"><time datetime="PT190S">03:10</time><span>音作りの全57項目</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=205" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="03:25 · 同じ2小節で調整前後を聴き比べる"><time datetime="PT205S">03:25</time><span>同じ2小節で調整前後を聴き比べる</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=225" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="03:45 · ステレオ WAV で録音"><time datetime="PT225S">03:45</time><span>ステレオ WAV で録音</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=255" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="04:15 · 録音を聴き直して共有"><time datetime="PT255S">04:15</time><span>録音を聴き直して共有</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=270" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="閉じる" data-captions="ja" aria-label="04:30 · 最後の12小節を演奏"><time datetime="PT270S">04:30</time><span>最後の12小節を演奏</span></a>
+                </nav>
+            </details>
+            <template id="tonrad-chapters">
+                <video controls playsinline data-caption-strip preload="metadata" src="/assets/trailers/tonrad/guide.mp4">
+                    <track kind="subtitles" srclang="en" label="English" src="/assets/trailers/tonrad/en.vtt">
+                    <track kind="subtitles" srclang="ja" label="日本語" src="/assets/trailers/tonrad/ja.vtt" default>
+                </video>
+            </template>
+        </section>
+
+        <div class="content" id="support">
+            <h2>配信中の Tonrad 0.4.0</h2>
+            <p>画面の上下2段の鍵盤と足鍵盤で演奏できます。外部鍵盤は USB または Bluetooth MIDI で接続してください。ドローバー、パーカッション、ビブラート、コーラス、回転スピーカー、スプリングリバーブを使って音を作れます。</p>
+            <p class="support-actions">
+                <a href="/Tonrad-support/manual/ja/">マニュアルを読む（11言語）</a>
+                <a id="overview" href="https://youtu.be/N0icUQe199k" data-trailer="Tonrad" data-close="閉じる" aria-label="Tonrad · 短い紹介動画（英語・32秒）"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>短い紹介動画（英語・32秒）</a>
+            </p>
 
             <h2>動作要件</h2>
             <ul>
                 <li>iOS 18 以降を搭載した iPhone または iPad</li>
                 <li>画面は横向きでのみ使用できます</li>
-                <li>対応言語: 日本語、英語（バージョン 0.4.0 からは 11 言語）</li>
+                <li>日本語、英語など11言語に対応</li>
             </ul>
 
             <h2>3つの画面</h2>
@@ -448,7 +486,7 @@ body {
             <ul>
                 <li><strong>鍵盤:</strong> 上鍵盤、下鍵盤、ペダルの3つの鍵盤が画面に並んでいます</li>
                 <li><strong>エクスプレッション:</strong> 演奏中に音量を変えるスライダーです（オルガンの音量ペダルにあたります。位置は保存されず、アプリを開くたびに最大から始まります）</li>
-                <li><strong>ロータリースピーカー:</strong> Slow／Fast を切り替えます。バージョン 0.2.0 では、ROTOR ボタンで回転だけを止め、スピーカー全体を通さないときは SET の SPEAKER OFF を使います。バージョン 0.1.0 では、HOME の ROTARY で SLOW／FAST を切り替え、その下の SPEAKER ON／OFF でスピーカー全体をバイパスします</li>
+                <li><strong>ロータリースピーカー</strong>の速さを SLOW / FAST で切り替えます。音色を保ったまま回転を止めるには ROTOR をオフにします。スピーカーを通さずに演奏するには SET → AUDIO → SPEAKER OFF をオンにします。</li>
             </ul>
 
             <h3>DRAWBARS</h3>
@@ -465,12 +503,12 @@ body {
                 <li><strong>出力レベル:</strong> アプリ全体の出力レベルを調整します</li>
                 <li><strong>パニックボタン:</strong> 鳴っている音をすべて止めます</li>
                 <li><strong>オーディオ情報:</strong> 現在のオーディオ出力に関する情報を表示します</li>
-                <li><strong>MIDI（バージョン 0.2.0）:</strong> MIDI チャンネルとオクターブ、つながっている MIDI 機器、MIDI LEARN、2つのスイッチ（音域外を折り返す、左手ベースに足鍵盤を重ねる）</li>
+                <li><strong>MIDI</strong> でチャンネルやオクターブ、音域の折り返し、左手ベースに重ねる足鍵盤の音を設定できます。MIDI LEARN でコントローラーを割り当てます。</li>
             </ul>
 
-            <h2>MIDI キーボード（バージョン 0.2.0）</h2>
+            <h2 id="midi">MIDI キーボードをつなぐ</h2>
             <ul>
-                <li>MIDI キーボードは USB でつなぎます。つなぐと、SET の MIDI の欄に名前が出ます。バージョン 0.4.0 からは、MIDI の欄の終わりにある BLUETOOTH MIDI ボタンで、Bluetooth の MIDI キーボードをつなぐ iOS の画面が開きます。バージョン 0.3.0 までは、アプリの中に無線の MIDI 機器をつなぐ画面はありません。</li>
+                <li>USB ケーブルでつなぐか、SET → BLUETOOTH MIDI で接続先を選びます。接続すると SET の MIDI 欄に機器名が表示されます。<a href="/Tonrad-support/manual/ja/#bluetooth-midi">Bluetooth MIDI の接続手順</a></li>
                 <li>はじめは、MIDI チャンネル 1 が上鍵盤、2 が下鍵盤、3 がペダルです。SET で変えられます。</li>
                 <li>1台のキーボードで3つとも弾くときは、画面の上の列の帯で BASS／LOWER／UPPER に区切ります。</li>
                 <li>MIDI の CC11 でエクスプレッション、CC1 と CC64 でロータリースピーカーの速さが動きます。</li>
@@ -478,8 +516,8 @@ body {
                 <li>ほかのアプリを前に出しても音は続くので、MIDI キーボードで弾きながら楽譜などのアプリを見られます。</li>
             </ul>
 
-            <h2>Tonrad でできないこと</h2>
-            <p>プリセット、録音、アプリ内課金、アカウント、広告はありません。オーディオユニットのプラグインとしては使えません。バージョン 0.1.0 は画面上の鍵盤だけで演奏するアプリで、MIDI 入力はありません。</p>
+            <h2>公開版と動画の違い</h2>
+            <p>0.4.0 は単体で動く無料アプリです。画面は HOME、DRAWBARS、SET の3つで、アプリ内課金、アカウント、広告はありません。動画の PLAY、PRESET、LIVE、TUNE、録音機能は開発版の画面です。現在のアプリから Pro を購入することはできません。</p>
 
             <h2>よくある質問</h2>
             <h3>音が出ません。</h3>
@@ -501,7 +539,7 @@ body {
             <p>はい。ドローバーの位置、各スイッチ、出力レベル、鍵盤の位置は端末内に保存され、次にアプリを開いたときに復元されます。アプリを削除すると、これらの設定も削除されます。</p>
 
             <h3>MIDI キーボードをつなげますか。</h3>
-            <p>バージョン 0.2.0 から USB で、バージョン 0.4.0 から Bluetooth でもつなげます（上の「MIDI キーボード」をご覧ください）。バージョン 0.1.0 は画面上の鍵盤だけで演奏します。</p>
+            <p>0.2.0 からは USB で、0.4.0 からはアプリ内の Bluetooth MIDI 設定からも接続できます。<a href="#midi">接続方法を見る</a></p>
 
             <h2>関連リンク</h2>
             <ul>

@@ -4,10 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Tonrad Support | hakaru</title>
-    <meta name="description" content="Tonrad support page. A tonewheel organ for iPhone and iPad.">
+    <meta name="description" content="Play Tonrad on iPhone and iPad. Learn how to connect a MIDI keyboard in the free 0.4.0 release and watch a five-minute preview of Tonrad 1.0 and its Pro features.">
     <meta property="og:title" content="Tonrad Support">
-    <meta property="og:description" content="Tonrad support page. A tonewheel organ for iPhone and iPad.">
+    <meta property="og:description" content="Play Tonrad on iPhone and iPad. Learn how to connect a MIDI keyboard in the free 0.4.0 release and watch a five-minute preview of Tonrad 1.0 and its Pro features.">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://hakaru.net/assets/trailers/tonrad-pro.webp">
+    <link rel="alternate" hreflang="en" href="https://hakaru.net/Tonrad-support/">
+    <link rel="alternate" hreflang="ja" href="https://hakaru.net/Tonrad-support/index-ja">
     <meta property="og:url" content="https://hakaru.net/Tonrad-support/">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -25,18 +28,6 @@
             color: #e0e0e0;
             line-height: 1.7;
         }
-        .container { max-width: 800px; margin: 0 auto; padding: 60px 20px; }
-        .hero { text-align: center; margin-bottom: 40px; }
-        .hero-icon {
-            width: 100px; height: 100px; border-radius: 22px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3); margin-bottom: 20px;
-        }
-        .hero h1 {
-            font-size: 2em; font-weight: 700; margin-bottom: 10px;
-            background: linear-gradient(90deg, #e94560, #ff6b6b);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-        }
-        .hero p { color: #a0a0a0; font-size: 1.1em; }
         .content h2 {
             font-size: 1.4em; color: #fff; margin: 40px 0 16px;
             padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -55,9 +46,6 @@
         }
         footer a { color: #888; text-decoration: none; }
         footer a:hover { color: #e94560; }
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 1.5em; }
-        }
     
 /* Sidebar styles */
 body {
@@ -174,7 +162,8 @@ body {
     </style>
     <link rel="canonical" href="https://hakaru.net/Tonrad-support/">
 <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
-<script defer src="/assets/trailers/trailers.js"></script>
+<link rel="stylesheet" href="/Tonrad-support/tonrad.css?v=1">
+<script defer src="/assets/trailers/trailers.js?v=tonrad-1"></script>
 </head>
 <body>
 <button class="sidebar-toggle" aria-label="Menu">&#9776;</button>
@@ -421,25 +410,74 @@ body {
 </nav>
 <div class="content-pane">
     <div class="container">
-        <div class="hero">
-            <img src="/assets/tonrad-icon.png" alt="Tonrad" class="hero-icon">
-            <h1>Tonrad</h1>
-            <p>Tonewheel Organ for iPhone and iPad</p>
-        </div>
-        <a id="video" class="film-cover" data-trailer="Tonrad" data-close="Close" aria-label="Tonrad · Watch demo" href="https://youtu.be/N0icUQe199k"><img src="/assets/trailers/tonrad.webp" width="1152" height="648" alt=""/><span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>Watch demo<time datetime="PT32S">0:32</time></span></a>
+        <header class="organ-header">
+            <img src="/assets/tonrad-icon.png" alt="" width="76" height="76">
+            <div>
+                <h1>Tonrad</h1>
+                <p>Tonewheel organ for iPhone and iPad</p>
+            </div>
+            <nav aria-label="Tonrad links">
+                <a class="download" href="https://apps.apple.com/app/id6834342972">Get the free app</a>
+                <a href="/Tonrad-support/manual/en/">Manual</a>
+                <a href="#support">Help &amp; FAQ</a>
+            </nav>
+        </header>
 
-        <div class="content">
-            <h2>User Manual</h2>
-            <p><a href="/Tonrad-support/manual/en/">Read the Tonrad manual</a> — screen controls, sound shaping, MIDI connections and troubleshooting, available in 11 languages.</p>
-            <p>Welcome to Tonrad support.</p>
-            <p>Tonrad is a tonewheel organ for iPhone and iPad. It has two manuals and a pedalboard that you play on the screen, with drawbars, percussion, vibrato and chorus, a rotary speaker and a spring reverb.</p>
-            <p>This page describes versions 0.1.0 and 0.2.0. Where they differ, the version is named.</p>
+        <section id="video" class="organ-guide" aria-labelledby="guide-title">
+            <div class="guide-intro">
+                <a class="film-cover" href="https://youtu.be/ZCIJncM66Ds" data-trailer="Tonrad 1.0" data-close="Close" aria-label="Watch the full demo · 5:00 · Tonrad 1.0 preview">
+                    <img src="/assets/trailers/tonrad-pro.webp" width="1152" height="648" alt="" fetchpriority="high">
+                    <span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>Watch the full demo<time datetime="PT5M">5:00</time></span>
+                </a>
+                <div class="guide-copy">
+                    <p class="preview-label">Tonrad 1.0 preview</p>
+                    <h2 id="guide-title">From drawbars to Tonrad Pro</h2>
+                    <p>Start with the 8′ drawbar, then switch from chords to a solo. At 3:25, listen to the same two bars before and after turning up the drive and moving the mic closer.</p>
+                    <p>The preview includes AUv3 and two user presets for free. A one-time Pro unlock expands that to 64 presets and adds setlists, 57 tone controls and stereo WAV recording.</p>
+                </div>
+            </div>
+            <p class="release-note">The free App Store release is 0.4.0. The presets, AUv3 instrument and Pro features shown in this preview are not yet available in that version.</p>
+            <details class="chapter-index" id="chapters" open>
+                <summary>Play from a chapter</summary>
+                <p>English on-screen instructions with organ audio and no narration.</p>
+                <nav aria-label="Tonrad 1.0 chapters">
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=0" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="00:00 · Drawbars, percussion and rotary speaker"><time datetime="PT0S">00:00</time><span>Drawbars, percussion and rotary speaker</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=22" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="00:22 · Two manuals and a pedalboard"><time datetime="PT22S">00:22</time><span>Two manuals and a pedalboard</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=45" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="00:45 · Unlocking Tonrad Pro"><time datetime="PT45S">00:45</time><span>Unlocking Tonrad Pro</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=55" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="00:55 · Save and transfer up to 64 presets"><time datetime="PT55S">00:55</time><span>Save and transfer up to 64 presets</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=85" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="01:25 · Eight preset buttons in LIVE"><time datetime="PT85S">01:25</time><span>Eight preset buttons in LIVE</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=100" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="01:40 · Build a 128-step setlist"><time datetime="PT100S">01:40</time><span>Build a 128-step setlist</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=115" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="01:55 · MIDI Program Change and footswitch setup"><time datetime="PT115S">01:55</time><span>MIDI Program Change and footswitch setup</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=130" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="02:10 · Hands-free changes, HOLD and Edit lock"><time datetime="PT130S">02:10</time><span>Hands-free changes, HOLD and Edit lock</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=160" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="02:40 · Six QUICK knobs in TUNE"><time datetime="PT160S">02:40</time><span>Six QUICK knobs in TUNE</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=190" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="03:10 · All 57 tone controls"><time datetime="PT190S">03:10</time><span>All 57 tone controls</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=205" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="03:25 · Compare the same two bars"><time datetime="PT205S">03:25</time><span>Compare the same two bars</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=225" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="03:45 · Record a stereo WAV"><time datetime="PT225S">03:45</time><span>Record a stereo WAV</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=255" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="04:15 · Play back and share a take"><time datetime="PT255S">04:15</time><span>Play back and share a take</span></a>
+                        <a href="https://youtu.be/ZCIJncM66Ds?t=270" data-player="tonrad-chapters" data-trailer="Tonrad 1.0" data-close="Close" aria-label="04:30 · Twelve-bar organ finale"><time datetime="PT270S">04:30</time><span>Twelve-bar organ finale</span></a>
+                </nav>
+            </details>
+            <template id="tonrad-chapters">
+                <video controls playsinline data-caption-strip preload="metadata" src="/assets/trailers/tonrad/guide.mp4">
+                    <track kind="subtitles" srclang="en" label="English" src="/assets/trailers/tonrad/en.vtt">
+                    <track kind="subtitles" srclang="ja" label="日本語" src="/assets/trailers/tonrad/ja.vtt">
+                </video>
+            </template>
+        </section>
+
+        <div class="content" id="support">
+            <h2>Using Tonrad 0.4.0</h2>
+            <p>Play the two manuals and pedalboard on screen, or connect a USB or Bluetooth MIDI keyboard. Shape the sound with drawbars, percussion, vibrato, chorus, the rotary speaker and spring reverb.</p>
+            <p class="support-actions">
+                <a href="/Tonrad-support/manual/en/">Read the manual in 11 languages</a>
+                <a id="overview" href="https://youtu.be/N0icUQe199k" data-trailer="Tonrad" data-close="Close" aria-label="Tonrad · Watch the 32-second overview"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>Watch the 32-second overview</a>
+            </p>
 
             <h2>Requirements</h2>
             <ul>
                 <li>iPhone or iPad with iOS 18 or later</li>
                 <li>The app runs in landscape orientation only</li>
-                <li>Languages: English and Japanese (11 languages from version 0.4.0)</li>
+                <li>Available in 11 languages, including English and Japanese</li>
             </ul>
 
             <h2>The Three Screens</h2>
@@ -448,7 +486,7 @@ body {
             <ul>
                 <li><strong>Keyboards:</strong> three on-screen keyboards for the upper manual, the lower manual and the pedals</li>
                 <li><strong>Expression:</strong> a slider that changes the volume while you play (it stands in for an organ's volume pedal; its position is not saved and starts at maximum each time the app opens)</li>
-                <li><strong>Rotary speaker:</strong> switch between Slow and Fast. In version 0.2.0, the ROTOR button stops only the rotation, and SPEAKER OFF on SET bypasses the whole speaker. In version 0.1.0, ROTARY on HOME switches SLOW/FAST, and the separate SPEAKER ON/OFF button bypasses the whole speaker</li>
+                <li>Use SLOW and FAST to change the <strong>rotary speaker</strong> speed. Turn ROTOR off to stop the rotation while keeping the speaker tone. To bypass the speaker, turn on SET → AUDIO → SPEAKER OFF.</li>
             </ul>
 
             <h3>DRAWBARS</h3>
@@ -465,12 +503,12 @@ body {
                 <li><strong>Output level:</strong> sets the app's overall output level</li>
                 <li><strong>Panic:</strong> stops all notes immediately</li>
                 <li><strong>Audio readouts:</strong> shows information about the current audio output</li>
-                <li><strong>MIDI (version 0.2.0):</strong> the MIDI channels and octaves, the connected MIDI devices, MIDI LEARN, and two switches: fold notes into range, and add a pedal tap to left-hand bass</li>
+                <li>Use <strong>MIDI</strong> to choose channels and octaves, fold notes into range, add a pedal tap to left-hand bass and assign controls with MIDI LEARN.</li>
             </ul>
 
-            <h2>MIDI Keyboards (Version 0.2.0)</h2>
+            <h2 id="midi">Connect a MIDI keyboard</h2>
             <ul>
-                <li>Connect a MIDI keyboard by USB. Its name appears in the MIDI section of SET. From version 0.4.0, the BLUETOOTH MIDI button at the end of the MIDI section opens the iOS screen for pairing Bluetooth MIDI keyboards. Up to version 0.3.0, the app has no screen for pairing wireless MIDI devices.</li>
+                <li>Connect a USB cable, or open SET → BLUETOOTH MIDI and select your keyboard. Check that its name appears in SET under MIDI. <a href="/Tonrad-support/manual/en/#bluetooth-midi">Bluetooth MIDI pairing instructions</a></li>
                 <li>By default, MIDI channel 1 plays the upper manual, channel 2 the lower manual and channel 3 the pedals. You can change the channels on SET.</li>
                 <li>To play all three from one keyboard, use the strip in the top row to split it into BASS, LOWER and UPPER.</li>
                 <li>MIDI CC11 moves the expression. CC1 and CC64 change the rotary speaker's speed.</li>
@@ -478,8 +516,8 @@ body {
                 <li>The sound continues when another app is in front, so you can keep playing from a MIDI keyboard while reading a score in another app.</li>
             </ul>
 
-            <h2>What Tonrad Does Not Include</h2>
-            <p>Tonrad has no presets, no recording, no in-app purchases, no account and no ads, and it cannot be used as an Audio Unit plug-in. Version 0.1.0 is played on the screen only and has no MIDI input.</p>
+            <h2>How the preview differs from 0.4.0</h2>
+            <p>Tonrad 0.4.0 is a free, standalone app with three screens, HOME, DRAWBARS and SET. It has no in-app purchases, accounts or ads. The PLAY, PRESET, LIVE, TUNE and recording views in the video are part of the development build. There is no Pro purchase in 0.4.0.</p>
 
             <h2>FAQ</h2>
             <h3>I don't hear any sound.</h3>
@@ -501,7 +539,7 @@ body {
             <p>Yes. Drawbar positions, switches, the output level and the keyboard position are stored on your device and restored the next time you open the app. Deleting the app deletes them.</p>
 
             <h3>Can I connect a MIDI keyboard?</h3>
-            <p>Yes: by USB from version 0.2.0, and by Bluetooth from version 0.4.0 (see "MIDI Keyboards" above). Version 0.1.0 is played on the screen only.</p>
+            <p>USB MIDI is available from 0.2.0 and in-app Bluetooth MIDI pairing from 0.4.0. <a href="#midi">See how to connect your keyboard.</a></p>
 
             <h2>Links</h2>
             <ul>
