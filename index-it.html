@@ -36,12 +36,12 @@
   <link href="https://hakaru.net/index-sv" hreflang="sv" rel="alternate"/>
   <link href="https://hakaru.net/index-zh-Hant" hreflang="zh-Hant" rel="alternate"/>
   <link href="https://hakaru.net/" hreflang="x-default" rel="alternate"/>
-  <link href="/assets/home.css?v=cc11" rel="stylesheet"/>
+  <link href="/assets/home.css?v=tonalarc" rel="stylesheet"/>
   <meta content="App per la musica e la vita quotidiana." name="description"/>
   <link href="/ChatArchive-support/assets/affiliates.css" rel="stylesheet"/>
  <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
  <link rel="stylesheet" href="/assets/trailers/cooking-plate.css"/>
-<script defer src="/assets/trailers/trailers.js?v=cc11"></script>
+<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
 </head>
  <body>
   <a class="skip-link" href="#catalog">
@@ -56,7 +56,7 @@
        /
       </span>
      </a>
-     <select aria-label="Lingua" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value">
+     <select aria-label="Lingua" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value + location.hash">
       <option data-lang="en" value="/index.html">
        English
       </option>
@@ -98,22 +98,37 @@
     <p class="subtitle">
      App per la musica e la vita quotidiana.
     </p>
-    <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="it" data-close="Chiudi"
-       aria-label="Guarda il video · Four Notes · Nove app musicali · In inglese · Sottotitoli in 11 lingue · 5:00">
-     <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
-     <span class="featured-film-caption">
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
-      <strong>Guarda il video</strong>
-      <span>In inglese · Sottotitoli in 11 lingue</span>
-      <time datetime="PT5M">5:00</time>
-     </span>
-    </a>
+    <div class="featured-films">
+     <a class="featured-film" id="tonalarc-guide" href="https://youtu.be/mnuqphkA73k" data-trailer="TonalArc" data-captions="it" data-close="Chiudi"
+        aria-label="TonalArc · Accordare il pianoforte · In inglese · Sottotitoli in 11 lingue · 5:00">
+      <img src="/assets/trailers/tonalarc.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>Accordare il pianoforte</strong>
+       <span>In inglese · Sottotitoli in 11 lingue</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+     <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="it" data-close="Chiudi"
+        aria-label="Guarda il video · Four Notes · Nove app musicali · In inglese · Sottotitoli in 11 lingue · 5:00">
+      <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>Guarda il video</strong>
+       <span>In inglese · Sottotitoli in 11 lingue</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+    </div>
    </header>
    <main id="catalog">
     <aside aria-labelledby="new-apps-title" class="new-apps">
      <h2 id="new-apps-title">
       Novità nella raccolta
      </h2>
+     <a href="#app-tonalarc">
+      TonalArc ↓
+     </a>
      <a href="#app-tonrad">
       Tonrad ↓
      </a>
@@ -168,10 +183,38 @@
        Strumenti musicali
       </h2>
       <span aria-hidden="true" class="section-count">
-       05
+       06
       </span>
      </div>
      <div class="apps-grid">
+      <article class="app-card" id="app-tonalarc">
+       <div class="app-header">
+        <img alt="" class="app-icon" height="64" loading="lazy" src="/TonalArc-support/mark.png" width="64"/>
+        <div class="app-info">
+         <h3>
+          TonalArc
+          <span class="app-badge badge-coming">
+           PROSSIMAMENTE
+          </span>
+         </h3>
+         <p class="app-category">
+          iPhone · iPad
+         </p>
+        </div>
+       </div>
+       <p class="app-description">
+        Accorda il pianoforte seguendo lo scarto in cent e l’indicatore di fase. TonalArc Pro misura l’inarmonicità di sei note e calcola una curva di accordatura per tutti gli 88 tasti.
+       </p>
+       <div class="app-links">
+        <a class="app-link primary" data-trailer="TonalArc" data-close="Chiudi" data-captions="it" aria-label="TonalArc · Guida in 5 minuti · In inglese · Sottotitoli in 11 lingue" href="https://youtu.be/mnuqphkA73k"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>Guida in 5 minuti</a>
+        <a class="app-link secondary" href="/TonalArc-support/" hreflang="en">
+         Supporto (inglese)
+        </a>
+        <a class="app-link secondary" href="/TonalArc-support/manual#en/start" hreflang="en">
+         Manuale (inglese)
+        </a>
+       </div>
+      </article>
       <article class="app-card" id="app-tonrad">
        <div class="app-header">
         <img alt="" class="app-icon" height="64" loading="lazy" src="assets/tonrad-icon.png" width="64"/>

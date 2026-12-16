@@ -35,3 +35,5 @@
 /bopbot-support               /BopBot-support/                   301
 /tonrad-support/*             /Tonrad-support/:splat             301
 /tonrad-support               /Tonrad-support/                   301
+/tonalarc-support/*           /TonalArc-support/:splat           301
+/tonalarc-support             /TonalArc-support/                 301

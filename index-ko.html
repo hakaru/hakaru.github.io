@@ -36,12 +36,12 @@
   <link href="https://hakaru.net/index-sv" hreflang="sv" rel="alternate"/>
   <link href="https://hakaru.net/index-zh-Hant" hreflang="zh-Hant" rel="alternate"/>
   <link href="https://hakaru.net/" hreflang="x-default" rel="alternate"/>
-  <link href="/assets/home.css?v=cc11" rel="stylesheet"/>
+  <link href="/assets/home.css?v=tonalarc" rel="stylesheet"/>
   <meta content="음악 작업과 일상을 위한 앱." name="description"/>
   <link href="/ChatArchive-support/assets/affiliates.css" rel="stylesheet"/>
  <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
  <link rel="stylesheet" href="/assets/trailers/cooking-plate.css"/>
-<script defer src="/assets/trailers/trailers.js?v=cc11"></script>
+<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
 </head>
  <body>
   <a class="skip-link" href="#catalog">
@@ -56,7 +56,7 @@
        /
       </span>
      </a>
-     <select aria-label="언어" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value">
+     <select aria-label="언어" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value + location.hash">
       <option data-lang="en" value="/index.html">
        English
       </option>
@@ -98,22 +98,37 @@
     <p class="subtitle">
      음악 작업과 일상을 위한 앱.
     </p>
-    <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="ko" data-close="닫기"
-       aria-label="영상 보기 · Four Notes · 음악 앱 9개 · 영어 음성 · 한국어 등 11개 언어 자막 · 5:00">
-     <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
-     <span class="featured-film-caption">
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
-      <strong>영상 보기</strong>
-      <span>영어 음성 · 한국어 등 11개 언어 자막</span>
-      <time datetime="PT5M">5:00</time>
-     </span>
-    </a>
+    <div class="featured-films">
+     <a class="featured-film" id="tonalarc-guide" href="https://youtu.be/mnuqphkA73k" data-trailer="TonalArc" data-captions="ko" data-close="닫기"
+        aria-label="TonalArc · 피아노 조율 방법 · 영어 음성 · 한국어 등 11개 언어 자막 · 5:00">
+      <img src="/assets/trailers/tonalarc.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>피아노 조율 방법</strong>
+       <span>영어 음성 · 한국어 등 11개 언어 자막</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+     <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="ko" data-close="닫기"
+        aria-label="영상 보기 · Four Notes · 음악 앱 9개 · 영어 음성 · 한국어 등 11개 언어 자막 · 5:00">
+      <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>영상 보기</strong>
+       <span>영어 음성 · 한국어 등 11개 언어 자막</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+    </div>
    </header>
    <main id="catalog">
     <aside aria-labelledby="new-apps-title" class="new-apps">
      <h2 id="new-apps-title">
       새로 소개하는 앱
      </h2>
+     <a href="#app-tonalarc">
+      TonalArc ↓
+     </a>
      <a href="#app-tonrad">
       Tonrad ↓
      </a>
@@ -168,10 +183,38 @@
        악기
       </h2>
       <span aria-hidden="true" class="section-count">
-       05
+       06
       </span>
      </div>
      <div class="apps-grid">
+      <article class="app-card" id="app-tonalarc">
+       <div class="app-header">
+        <img alt="" class="app-icon" height="64" loading="lazy" src="/TonalArc-support/mark.png" width="64"/>
+        <div class="app-info">
+         <h3>
+          TonalArc
+          <span class="app-badge badge-coming">
+           출시 예정
+          </span>
+         </h3>
+         <p class="app-category">
+          iPhone · iPad
+         </p>
+        </div>
+       </div>
+       <p class="app-description">
+        센트 미터와 위상 표시로 음정 차이를 확인하며 피아노를 조율할 수 있습니다. TonalArc Pro는 여섯 음의 비조화성을 측정해 88개 건반 전체의 조율 곡선을 만듭니다.
+       </p>
+       <div class="app-links">
+        <a class="app-link primary" data-trailer="TonalArc" data-close="닫기" data-captions="ko" aria-label="TonalArc · 5분 사용 가이드 · 영어 음성 · 한국어 등 11개 언어 자막" href="https://youtu.be/mnuqphkA73k"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>5분 사용 가이드</a>
+        <a class="app-link secondary" href="/TonalArc-support/" hreflang="en">
+         지원 (영어)
+        </a>
+        <a class="app-link secondary" href="/TonalArc-support/manual#en/start" hreflang="en">
+         매뉴얼 (영어)
+        </a>
+       </div>
+      </article>
       <article class="app-card" id="app-tonrad">
        <div class="app-header">
         <img alt="" class="app-icon" height="64" loading="lazy" src="assets/tonrad-icon.png" width="64"/>

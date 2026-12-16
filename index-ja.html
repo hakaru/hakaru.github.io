@@ -36,12 +36,12 @@
   <link href="https://hakaru.net/index-sv" hreflang="sv" rel="alternate"/>
   <link href="https://hakaru.net/index-zh-Hant" hreflang="zh-Hant" rel="alternate"/>
   <link href="https://hakaru.net/" hreflang="x-default" rel="alternate"/>
-  <link href="/assets/home.css?v=cc11" rel="stylesheet"/>
+  <link href="/assets/home.css?v=tonalarc" rel="stylesheet"/>
   <meta content="音楽づくりと、日々の道具。" name="description"/>
   <link href="/ChatArchive-support/assets/affiliates.css" rel="stylesheet"/>
  <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
  <link rel="stylesheet" href="/assets/trailers/cooking-plate.css"/>
-<script defer src="/assets/trailers/trailers.js?v=cc11"></script>
+<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
 </head>
  <body>
   <a class="skip-link" href="#catalog">
@@ -56,7 +56,7 @@
        /
       </span>
      </a>
-     <select aria-label="言語" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value">
+     <select aria-label="言語" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value + location.hash">
       <option data-lang="en" value="/index.html">
        English
       </option>
@@ -98,22 +98,37 @@
     <p class="subtitle">
      音楽づくりと、日々の道具。
     </p>
-    <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="ja" data-close="閉じる"
-       aria-label="本編を再生 · Four Notes · 9つの音楽アプリ · 英語音声・字幕は日本語を含む11言語 · 5:00">
-     <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
-     <span class="featured-film-caption">
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
-      <strong>本編を再生</strong>
-      <span>英語音声・字幕は日本語を含む11言語</span>
-      <time datetime="PT5M">5:00</time>
-     </span>
-    </a>
+    <div class="featured-films">
+     <a class="featured-film" id="tonalarc-guide" href="https://youtu.be/mnuqphkA73k" data-trailer="TonalArc" data-captions="ja" data-close="閉じる"
+        aria-label="TonalArc · ピアノ調律ガイド · 英語音声・字幕は日本語を含む11言語 · 5:00">
+      <img src="/assets/trailers/tonalarc.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>ピアノ調律ガイド</strong>
+       <span>英語音声・字幕は日本語を含む11言語</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+     <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="ja" data-close="閉じる"
+        aria-label="本編を再生 · Four Notes · 9つの音楽アプリ · 英語音声・字幕は日本語を含む11言語 · 5:00">
+      <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>本編を再生</strong>
+       <span>英語音声・字幕は日本語を含む11言語</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+    </div>
    </header>
    <main id="catalog">
     <aside aria-labelledby="new-apps-title" class="new-apps">
      <h2 id="new-apps-title">
       新しく掲載したアプリ
      </h2>
+     <a href="#app-tonalarc">
+      TonalArc ↓
+     </a>
      <a href="#app-tonrad">
       Tonrad ↓
      </a>
@@ -168,10 +183,38 @@
        楽器
       </h2>
       <span aria-hidden="true" class="section-count">
-       05
+       06
       </span>
      </div>
      <div class="apps-grid">
+      <article class="app-card" id="app-tonalarc">
+       <div class="app-header">
+        <img alt="" class="app-icon" height="64" loading="lazy" src="/TonalArc-support/mark.png" width="64"/>
+        <div class="app-info">
+         <h3>
+          TonalArc
+          <span class="app-badge badge-coming">
+           近日公開
+          </span>
+         </h3>
+         <p class="app-category">
+          iPhone · iPad
+         </p>
+        </div>
+       </div>
+       <p class="app-description">
+        セントメーターと位相表示で音程のずれを確認しながら、ピアノを調律できます。TonalArc Pro では、6音のインハーモニシティを測定して全88鍵の調律曲線を作れます。
+       </p>
+       <div class="app-links">
+        <a class="app-link primary" data-trailer="TonalArc" data-close="閉じる" data-captions="ja" aria-label="TonalArc · 5分で見る使い方 · 英語音声・字幕は日本語を含む11言語" href="https://youtu.be/mnuqphkA73k"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>5分で見る使い方</a>
+        <a class="app-link secondary" href="/TonalArc-support/index-ja" hreflang="ja">
+         サポート
+        </a>
+        <a class="app-link secondary" href="/TonalArc-support/manual#ja/start" hreflang="ja">
+         操作ガイド
+        </a>
+       </div>
+      </article>
       <article class="app-card" id="app-tonrad">
        <div class="app-header">
         <img alt="" class="app-icon" height="64" loading="lazy" src="assets/tonrad-icon.png" width="64"/>

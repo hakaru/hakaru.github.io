@@ -12,7 +12,9 @@
   dialog.onclose = () => dialog.querySelector('iframe')?.remove()
   document.body.append(dialog)
   for (const link of document.querySelectorAll('a[data-trailer]')) {
-    const id = new URL(link.href).pathname.slice(1)
+    const source = new URL(link.href)
+    const id = source.pathname.slice(1)
+    const start = source.searchParams.get('t')
     if (!/^[A-Za-z0-9_-]{11}$/.test(id)) continue
     link.setAttribute('aria-haspopup', 'dialog')
     link.addEventListener('click', event => {
@@ -28,6 +30,7 @@
       frame.allowFullscreen = true
       frame.referrerPolicy = 'strict-origin-when-cross-origin'
       const embed = new URL('https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0')
+      if (start && /^[1-9]\d*$/.test(start)) embed.searchParams.set('start', start)
       if (link.dataset.captions) {
         embed.searchParams.set('cc_lang_pref', link.dataset.captions)
         embed.searchParams.set('cc_load_policy', '1')

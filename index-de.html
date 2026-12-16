@@ -36,12 +36,12 @@
   <link href="https://hakaru.net/index-sv" hreflang="sv" rel="alternate"/>
   <link href="https://hakaru.net/index-zh-Hant" hreflang="zh-Hant" rel="alternate"/>
   <link href="https://hakaru.net/" hreflang="x-default" rel="alternate"/>
-  <link href="/assets/home.css?v=cc11" rel="stylesheet"/>
+  <link href="/assets/home.css?v=tonalarc" rel="stylesheet"/>
   <meta content="Apps für Musik und Alltag." name="description"/>
   <link href="/ChatArchive-support/assets/affiliates.css" rel="stylesheet"/>
  <link rel="stylesheet" href="/assets/trailers/trailers.css"/>
  <link rel="stylesheet" href="/assets/trailers/cooking-plate.css"/>
-<script defer src="/assets/trailers/trailers.js?v=cc11"></script>
+<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
 </head>
  <body>
   <a class="skip-link" href="#catalog">
@@ -56,7 +56,7 @@
        /
       </span>
      </a>
-     <select aria-label="Sprache" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value">
+     <select aria-label="Sprache" onchange="try { localStorage.setItem('hakaru-lang', this.selectedOptions[0].dataset.lang); } catch (e) {} location.href = this.value + location.hash">
       <option data-lang="en" value="/index.html">
        English
       </option>
@@ -98,22 +98,37 @@
     <p class="subtitle">
      Apps für Musik und Alltag.
     </p>
-    <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="de" data-close="Schließen"
-       aria-label="Film ansehen · Four Notes · Neun Musik-Apps · Englisch · Untertitel in 11 Sprachen · 5:00">
-     <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
-     <span class="featured-film-caption">
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
-      <strong>Film ansehen</strong>
-      <span>Englisch · Untertitel in 11 Sprachen</span>
-      <time datetime="PT5M">5:00</time>
-     </span>
-    </a>
+    <div class="featured-films">
+     <a class="featured-film" id="tonalarc-guide" href="https://youtu.be/mnuqphkA73k" data-trailer="TonalArc" data-captions="de" data-close="Schließen"
+        aria-label="TonalArc · Klavier stimmen · Englisch · Untertitel in 11 Sprachen · 5:00">
+      <img src="/assets/trailers/tonalarc.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>Klavier stimmen</strong>
+       <span>Englisch · Untertitel in 11 Sprachen</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+     <a class="featured-film" id="four-notes" href="https://youtu.be/xNRsBFJsGys" data-trailer="Four Notes" data-captions="de" data-close="Schließen"
+        aria-label="Film ansehen · Four Notes · Neun Musik-Apps · Englisch · Untertitel in 11 Sprachen · 5:00">
+      <img src="/assets/trailers/four-notes.webp" width="1088" height="612" alt="" fetchpriority="high"/>
+      <span class="featured-film-caption">
+       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>
+       <strong>Film ansehen</strong>
+       <span>Englisch · Untertitel in 11 Sprachen</span>
+       <time datetime="PT5M">5:00</time>
+      </span>
+     </a>
+    </div>
    </header>
    <main id="catalog">
     <aside aria-labelledby="new-apps-title" class="new-apps">
      <h2 id="new-apps-title">
       Neu in der Sammlung
      </h2>
+     <a href="#app-tonalarc">
+      TonalArc ↓
+     </a>
      <a href="#app-tonrad">
       Tonrad ↓
      </a>
@@ -168,10 +183,38 @@
        Instrumente
       </h2>
       <span aria-hidden="true" class="section-count">
-       05
+       06
       </span>
      </div>
      <div class="apps-grid">
+      <article class="app-card" id="app-tonalarc">
+       <div class="app-header">
+        <img alt="" class="app-icon" height="64" loading="lazy" src="/TonalArc-support/mark.png" width="64"/>
+        <div class="app-info">
+         <h3>
+          TonalArc
+          <span class="app-badge badge-coming">
+           DEMNÄCHST
+          </span>
+         </h3>
+         <p class="app-category">
+          iPhone · iPad
+         </p>
+        </div>
+       </div>
+       <p class="app-description">
+        Stimmen Sie Ihr Klavier mit der Cent- und Phasenanzeige. TonalArc Pro misst die Inharmonizität von sechs Tönen und berechnet daraus eine Stimmkurve für alle 88 Tasten.
+       </p>
+       <div class="app-links">
+        <a class="app-link primary" data-trailer="TonalArc" data-close="Schließen" data-captions="de" aria-label="TonalArc · Video (5 Min.) · Englisch · Untertitel in 11 Sprachen" href="https://youtu.be/mnuqphkA73k"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.6v12.8L14 8z"/></svg>Video (5 Min.)</a>
+        <a class="app-link secondary" href="/TonalArc-support/" hreflang="en">
+         Support (Englisch)
+        </a>
+        <a class="app-link secondary" href="/TonalArc-support/manual#en/start" hreflang="en">
+         Handbuch (Englisch)
+        </a>
+       </div>
+      </article>
       <article class="app-card" id="app-tonrad">
        <div class="app-header">
         <img alt="" class="app-icon" height="64" loading="lazy" src="assets/tonrad-icon.png" width="64"/>
