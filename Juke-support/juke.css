@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  --ink: #f7f1e4;
+  --paper: #071d23;
+  --honey: #ffcc7d;
+  --air: #82e5cf;
+  --line: #315057;
+  font: 100%/1.7 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: 1.4rem }
+body { margin: 0; color: var(--ink); background: var(--paper) }
+a { color: var(--air); text-underline-offset: .3em; text-decoration-thickness: 1px }
+a:hover, a:focus-visible { color: var(--honey) }
+header, main, footer { width: min(100% - 2.5rem, 50rem); margin: auto }
+header, nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.4rem }
+header, footer { justify-content: space-between; font-size: .93rem }
+header { padding-block: .85rem; border-bottom: 1px solid var(--line) }
+header a, footer a { display: inline-block; padding-block: .55rem }
+.brand { font: bold italic 2rem Georgia, serif; text-decoration: none; color: var(--honey) }
+nav [aria-current] { text-decoration: none; color: var(--ink) }
+.lang { border-inline-start: 1px solid var(--line); padding-left: 1.2rem }
+.hero { padding-block: clamp(2rem, 6vw, 4rem) 2.1rem }
+h1, h2, h3, p, ul, ol, figure { margin: 0 }
+h1, h2 { font-family: Georgia, "Hiragino Mincho ProN", serif; line-height: 1.22; text-wrap: balance }
+h1 { font-size: clamp(2.15rem, 6.5vw, 3.55rem); letter-spacing: -.025em }
+h2 { font-size: clamp(1.43rem, 4.1vw, 1.88rem); margin-bottom: 1rem }
+h3 { font-size: 1.08rem; color: var(--ink); margin-top: 1.3rem }
+p, ol, ul { color: #d0dddc; max-width: 72ch; text-wrap: pretty }
+p + p, p + ul { margin-top: .85rem }
+ul, ol { padding-inline-start: 1.35rem }
+li { margin-block: .46rem; padding-inline-start: .25rem }
+li::marker, strong { color: var(--honey) }
+.eyebrow { color: var(--honey); font-size: .8rem; font-weight: 700; letter-spacing: .13em; margin-bottom: .75rem }
+.hero p:last-child { margin-top: 1.1rem; font-size: 1.12rem; max-width: 62ch }
+section, footer { border-top: 1px solid var(--line); padding-block: 1.9rem }
+figure { margin-block: .15rem 2.2rem; background: #102d34; border-radius: 1rem; padding: 1.5rem clamp(.7rem, 5.8vw, 3rem) 1.2rem }
+.harp { display: grid; grid-template-columns: repeat(10, 1fr); gap: 1.1%; padding: 1.6% 7% 3.2%; border-radius: 3% / 16%; background: linear-gradient(#fbe5af, #d18b3d 29%, #fbce81 36%, #8a431e 41%, #542910 48%, #904619 81%, #ffe3a7 83%, #ab6722 98%); box-shadow: 0 .4rem .9rem #0006 }
+.harp b { text-align: center; font: 800 clamp(.85rem, 3vw, 1.32rem)/1.45 Georgia, serif; color: #3a200d }
+.harp b::after { display: block; content: ""; margin-top: 12%; height: clamp(1.3rem, 5vw, 2.9rem); border-radius: 10%; background: #24130b; box-shadow: inset 0 .25rem .36rem #000b }
+.harp b:nth-child(3)::after { box-shadow: inset 0 -.32rem var(--air), inset 0 -.55rem .88rem #57d1bc80 }
+.harp b:nth-child(4)::after { box-shadow: inset 0 .32rem var(--honey), inset 0 .55rem .88rem #ffc55680 }
+figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; margin-top: 1.2rem; gap: .2rem 1rem; font-size: .92rem; color: var(--air) }
+footer { color: #a8bec1; padding-bottom: 2.2rem }
+:lang(ja) { line-break: strict }
+@media (max-width: 36rem) {
+  header { gap: .2rem .7rem }
+  nav { gap: .25rem .85rem; font-size: .85rem }
+  .lang { padding-left: .85rem }
+  .hero p:last-child { font-size: 1rem }
+  figcaption { font-size: .86rem }
+  h1 { overflow-wrap: anywhere }
+}
+.hero { display: flow-root }
+.mark { float: right; width: clamp(6rem, 16vw, 8rem); height: auto; margin: .25rem 0 1.25rem 1.25rem; border-radius: 22%; box-shadow: 0 1rem 1.6rem #0004 }
+@media (max-width: 43rem) {
+  .mark { display: block; float: none; margin: 0 0 1.2rem; width: 5.25rem }
+}
