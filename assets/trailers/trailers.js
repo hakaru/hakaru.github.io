@@ -9,12 +9,22 @@
   dialog.onclick = event => {
     if (event.target === dialog) dialog.close()
   }
-  dialog.onclose = () => dialog.querySelector('iframe')?.remove()
+  dialog.onclose = () => {
+    dialog.querySelector('iframe')?.remove()
+    const video = dialog.querySelector('video')
+    if (video) {
+      video.pause()
+      video.removeAttribute('src')
+      video.load()
+      video.remove()
+    }
+  }
   document.body.append(dialog)
   for (const link of document.querySelectorAll('a[data-trailer]')) {
     const source = new URL(link.href)
     const id = source.pathname.slice(1)
     const start = source.searchParams.get('t')
+    const template = link.dataset.player && document.getElementById(link.dataset.player)
     if (!/^[A-Za-z0-9_-]{11}$/.test(id)) continue
     link.setAttribute('aria-haspopup', 'dialog')
     link.addEventListener('click', event => {
@@ -24,6 +34,22 @@
       dialog.querySelector('strong').textContent = link.dataset.trailer
       dialog.querySelector('a').href = link.href
       button.setAttribute('aria-label', link.dataset.close)
+      // For chapter links, seek in the local copy and keep the timestamped YouTube link.
+      if (template && start && /^[1-9]\d*$/.test(start)) {
+        const video = document.importNode(template.content.querySelector('video'), true)
+        video.setAttribute('aria-label', title)
+        video.addEventListener('loadedmetadata', () => {
+          for (const track of video.textTracks) {
+            track.mode = track.language === link.dataset.captions ? 'showing' : 'disabled'
+          }
+        }, { once: true })
+        video.src += '#t=' + start
+        dialog.append(video)
+        dialog.showModal()
+        video.play().catch(() => { /* Native controls remain available. */ })
+        event.preventDefault()
+        return
+      }
       const frame = document.createElement('iframe')
       frame.title = title
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'

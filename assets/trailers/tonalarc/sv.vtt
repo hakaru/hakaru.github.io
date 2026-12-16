@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:00.855 --> 00:00:03.985
+På fem minuter ska vi stämma
+en sträng med TonalArc,
+
+00:00:03.985 --> 00:00:07.015
+skapa en stämningskurva
+och spara inställningarna.
+
+00:00:08.115 --> 00:00:11.635
+Ge appen tillgång till mikrofonen
+första gången du öppnar den.
+
+00:00:11.635 --> 00:00:14.090
+TonalArc börjar mäta direkt.
+
+00:00:14.165 --> 00:00:17.275
+För en extern mikrofon trycker du
+på ingångens namn.
+
+00:00:17.275 --> 00:00:20.625
+Välj den kanal där nivåmätaren
+ger utslag när du spelar.
+
+00:00:21.955 --> 00:00:24.195
+Tryck på A4 och ställ in stämtonen.
+
+00:00:24.195 --> 00:00:26.662
+Här använder vi 440 Hz.
+
+00:00:27.305 --> 00:00:30.864
+I Auto följer den markerade tangenten
+tonen du spelar.
+
+00:00:31.765 --> 00:00:34.634
+Tryck på A4 på klaviaturen
+för att låsa tonen.
+
+00:00:34.634 --> 00:00:36.754
+Dämpa de andra strängarna i koret.
+
+00:00:38.105 --> 00:00:39.295
+Se den blå siffran.
+
+00:00:39.295 --> 00:00:42.568
+Tonen är stabil men strängen
+ligger tre cent för lågt.
+
+00:00:43.966 --> 00:00:45.845
+Stäm upp strängen lite i taget.
+
+00:00:45.845 --> 00:00:49.750
+Ett positivt värde i orange betyder
+att tonen är för hög.
+
+00:00:50.655 --> 00:00:52.025
+Gå tillbaka mot noll.
+
+00:00:52.025 --> 00:00:56.328
+Se hur fasbandet rör sig allt långsammare
+tills det nästan står stilla.
+
+00:00:56.955 --> 00:01:00.482
+När tonen klingar ut visar Held
+det senaste mätvärdet.
+
+00:01:00.965 --> 00:01:03.255
+Slå an tangenten igen och kontrollera.
+
+00:01:03.255 --> 00:01:06.450
+Tryck på Auto för att följa nästa ton.
+
+00:01:08.305 --> 00:01:10.535
+Nu går vi vidare till TonalArc Pro.
+
+00:01:10.535 --> 00:01:14.393
+Kontrollera först om ingången
+behöver kalibreras.
+
+00:01:14.765 --> 00:01:18.405
+Om en känd referenston alltid mäts
+för högt eller för lågt,
+
+00:01:18.405 --> 00:01:21.724
+öppnar du Settings och väljer
+Frequency Calibration.
+
+00:01:21.896 --> 00:01:23.835
+Använd en separat referenskälla.
+
+00:01:23.835 --> 00:01:28.746
+Använd varken pianot eller
+den inbyggda tongeneratorn i din iPad.
+
+00:01:28.865 --> 00:01:31.835
+Ställ in samma referensfrekvens
+som på ljudkällan.
+
+00:01:31.835 --> 00:01:33.785
+Här är den 440 Hz.
+
+00:01:33.965 --> 00:01:36.222
+Tryck på Measure External Reference
+
+00:01:36.222 --> 00:01:39.125
+och håll tonen stabil
+tills stapeln är fylld.
+
+00:01:40.035 --> 00:01:43.065
+Upprepa mätningen.
+Om korrigeringen blir densamma,
+
+00:01:43.065 --> 00:01:45.790
+tryck på
+Save Calibration for This Input.
+
+00:01:45.965 --> 00:01:48.715
+Värdet sparas för ingången
+och samplingsfrekvensen
+
+00:01:48.715 --> 00:01:50.535
+och gäller alla dina pianon.
+
+00:01:51.255 --> 00:01:53.545
+Välj nu det piano du ska stämma.
+
+00:01:53.545 --> 00:01:55.825
+Tryck på namnet uppe till vänster.
+
+00:01:57.355 --> 00:01:58.725
+Välj ett sparat piano
+
+00:01:58.725 --> 00:02:01.715
+eller skapa en ny post med Add Piano.
+
+00:02:02.485 --> 00:02:04.431
+Strängens styvhet gör att deltonerna
+
+00:02:04.431 --> 00:02:07.405
+ligger över heltalsmultiplarna
+av grundtonens frekvens.
+
+00:02:07.405 --> 00:02:09.133
+Det kallas inharmonicitet.
+
+00:02:09.405 --> 00:02:13.587
+För att mäta den trycker du på A4
+och sedan på Measure Inharmonicity.
+
+00:02:14.505 --> 00:02:17.015
+Låt bara en sträng per ton klinga.
+
+00:02:17.015 --> 00:02:19.033
+Tryck på Measure Six Notes.
+
+00:02:19.955 --> 00:02:23.271
+Börja med A0, pianots lägsta tangent.
+
+00:02:24.330 --> 00:02:26.815
+Håll ned tangenten
+tills nästa ton visas.
+
+00:02:26.815 --> 00:02:30.511
+Gå upp en oktav i taget till A5.
+
+00:02:32.413 --> 00:02:35.565
+Om en ton inte registreras,
+dämpa strängarna intill,
+
+00:02:35.565 --> 00:02:38.102
+flytta mikrofonen lite och försök igen.
+
+00:02:39.115 --> 00:02:41.505
+Tryck på en avbockad ton
+för att mäta om.
+
+00:02:41.505 --> 00:02:42.982
+Här tar vi A5 igen.
+
+00:02:45.055 --> 00:02:46.695
+Öppna Inharmonicity.
+
+00:02:46.695 --> 00:02:50.142
+Ju högre B, desto mer avviker
+de övre deltonerna uppåt.
+
+00:02:51.305 --> 00:02:55.244
+De sex mätningarna ger en stämningskurva
+för alla 88 tangenterna.
+
+00:02:55.955 --> 00:02:57.405
+A4 ligger kvar på noll.
+
+00:02:57.405 --> 00:03:01.050
+Basen stäms något lägre
+och diskanten något högre.
+
+00:03:02.748 --> 00:03:04.445
+Tryck på Apply Tuning Curve.
+
+00:03:04.445 --> 00:03:08.384
+Six Notes visar att den uppmätta kurvan
+är aktiv.
+
+00:03:09.605 --> 00:03:11.675
+Öppna 88-Key Targets.
+
+00:03:11.675 --> 00:03:15.857
+Tryck på grafen för att se frekvens
+och sträckning för varje tangent.
+
+00:03:17.103 --> 00:03:19.345
+Spela några oktaver i olika register.
+
+00:03:19.345 --> 00:03:22.739
+Lyssna efter svävningar och bedöm
+sträckningen med örat.
+
+00:03:23.555 --> 00:03:26.135
+Välj Manual för att forma kurvan själv.
+
+00:03:26.135 --> 00:03:29.875
+Justera basen vid A0
+och diskanten vid C8.
+
+00:03:31.215 --> 00:03:34.690
+Välj Six Notes igen för att återgå
+till den uppmätta kurvan.
+
+00:03:34.690 --> 00:03:38.513
+Du kan när som helst gå tillbaka
+till dina manuella inställningar.
+
+00:03:39.255 --> 00:03:40.445
+Välj stämsystem.
+
+00:03:40.445 --> 00:03:43.080
+Öppna Settings och sedan Temperament.
+
+00:03:44.415 --> 00:03:46.775
+I liksvävande temperatur delas oktaven
+
+00:03:46.775 --> 00:03:50.357
+i tolv lika stora steg
+innan sträckningen läggs till.
+
+00:03:51.135 --> 00:03:54.105
+Prova Werckmeister III
+för en historisk stämning.
+
+00:03:54.105 --> 00:03:57.467
+Rulla ned för att se
+avvikelserna i cent.
+
+00:03:58.305 --> 00:04:00.625
+De upprepas i varje oktav.
+
+00:04:00.625 --> 00:04:03.250
+Sträckningen är oförändrad.
+
+00:04:04.305 --> 00:04:07.615
+Välj stämsystem och tryck
+på Apply högst upp.
+
+00:04:07.615 --> 00:04:10.900
+Vi behåller liksvävande temperatur
+för det här pianot.
+
+00:04:12.015 --> 00:04:15.255
+TonalArc sparar stämton, stämningskurva
+och stämsystem
+
+00:04:15.255 --> 00:04:18.649
+samt den sista tonen för varje piano
+på den här enheten.
+
+00:04:19.155 --> 00:04:21.685
+Öppna Tuning Files under Settings.
+
+00:04:21.685 --> 00:04:26.143
+Gör en kopia med Duplicate Piano
+innan du provar andra inställningar.
+
+00:04:26.765 --> 00:04:29.360
+Välj Current Piano för en kopia
+av pianot
+
+00:04:29.360 --> 00:04:32.777
+eller exportera alla pianon
+och stämsystem på en gång.
+
+00:04:34.541 --> 00:04:36.905
+Välj en mapp i Filer och tryck på Save.
+
+00:04:36.905 --> 00:04:41.379
+Använd JSON för en säkerhetskopia
+och CSV för ett kalkylblad.
+
+00:04:42.515 --> 00:04:45.565
+Tryck på Choose File
+för att återställa ett piano.
+
+00:04:45.565 --> 00:04:48.195
+Öppna JSON-filen
+och granska uppgifterna.
+
+00:04:48.195 --> 00:04:50.602
+Tryck sedan på Confirm &amp; Add.
+
+00:04:51.605 --> 00:04:54.009
+Vid samma namn läggs en kopia till.
+
+00:04:55.005 --> 00:04:58.763
+Nästa gång väljer du pianot,
+kontrollerar A4 och börjar spela.

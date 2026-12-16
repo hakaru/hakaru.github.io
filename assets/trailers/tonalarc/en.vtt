@@ -1,0 +1,314 @@
+WEBVTT
+
+00:00:00.855 --> 00:00:04.339
+In the next five minutes,
+we’ll tune a string in TonalArc,
+
+00:00:04.339 --> 00:00:06.562
+build a curve, and save the settings.
+
+00:00:08.123 --> 00:00:11.275
+Allow microphone access
+when you first open the app.
+
+00:00:11.275 --> 00:00:14.090
+TonalArc starts listening right away.
+
+00:00:14.355 --> 00:00:17.135
+For an external mic, tap the input name.
+
+00:00:17.135 --> 00:00:20.625
+Choose the channel whose level bar
+moves when you play.
+
+00:00:21.955 --> 00:00:24.195
+Tap A4 and set the concert pitch.
+
+00:00:24.195 --> 00:00:26.662
+We’ll use 440 Hz.
+
+00:00:27.305 --> 00:00:30.864
+In Auto, the selected key
+follows the note you play.
+
+00:00:31.955 --> 00:00:34.415
+Tap A4 on the keyboard to lock it.
+
+00:00:34.415 --> 00:00:36.754
+Mute the other strings of that note.
+
+00:00:37.915 --> 00:00:39.384
+Look at the blue number.
+
+00:00:39.384 --> 00:00:42.383
+This string is steady,
+but it’s three cents flat.
+
+00:00:43.815 --> 00:00:46.176
+Raise the pitch a little at a time.
+
+00:00:46.176 --> 00:00:49.750
+A positive reading in orange
+means you’ve gone sharp.
+
+00:00:50.655 --> 00:00:52.025
+Come back toward zero.
+
+00:00:52.025 --> 00:00:56.004
+Watch the phase band slow down
+until it barely moves.
+
+00:00:56.955 --> 00:01:00.482
+As the sound fades,
+Held marks the last reading.
+
+00:01:00.965 --> 00:01:03.376
+Strike the key again to check your work.
+
+00:01:03.376 --> 00:01:06.450
+Tap Auto when you’re ready
+to follow the next note.
+
+00:01:08.305 --> 00:01:10.535
+The next tools are in TonalArc Pro.
+
+00:01:10.535 --> 00:01:14.393
+First, check whether
+your input needs calibration.
+
+00:01:14.772 --> 00:01:18.045
+If a trusted reference
+consistently reads high or low,
+
+00:01:18.045 --> 00:01:21.724
+open Settings and choose
+Frequency Calibration.
+
+00:01:21.779 --> 00:01:23.835
+Use an independent reference tone.
+
+00:01:23.835 --> 00:01:28.746
+Avoid using the piano
+or this iPad’s own tone generator.
+
+00:01:28.865 --> 00:01:31.835
+Match the reference frequency
+to your source.
+
+00:01:31.835 --> 00:01:33.785
+Here it’s 440 Hz.
+
+00:01:33.965 --> 00:01:36.029
+Tap Measure External Reference
+
+00:01:36.029 --> 00:01:39.125
+and hold the tone steady
+until the bar fills.
+
+00:01:40.055 --> 00:01:43.065
+Repeat the test.
+If you get the same correction,
+
+00:01:43.065 --> 00:01:45.790
+tap Save Calibration for This Input.
+
+00:01:45.965 --> 00:01:48.715
+It’s saved for this input
+and sample rate,
+
+00:01:48.715 --> 00:01:50.535
+across all your pianos.
+
+00:01:51.181 --> 00:01:53.545
+Now select the piano you’re working on.
+
+00:01:53.545 --> 00:01:55.825
+Tap its name at the top left.
+
+00:01:57.355 --> 00:01:58.725
+Choose a saved piano,
+
+00:01:58.725 --> 00:02:01.715
+or use Add Piano to start a new record.
+
+00:02:02.295 --> 00:02:04.881
+String stiffness pushes
+the upper partials
+
+00:02:04.881 --> 00:02:07.405
+above exact multiples
+of the fundamental.
+
+00:02:07.405 --> 00:02:09.133
+That’s inharmonicity.
+
+00:02:09.405 --> 00:02:13.175
+To measure it, tap A4,
+then Measure Inharmonicity.
+
+00:02:14.315 --> 00:02:17.015
+Leave just one string
+sounding for each note.
+
+00:02:17.015 --> 00:02:19.033
+Tap Measure Six Notes.
+
+00:02:19.955 --> 00:02:23.271
+Start with A0,
+the lowest key on the piano.
+
+00:02:24.315 --> 00:02:26.815
+Hold each note
+until the next one appears.
+
+00:02:26.815 --> 00:02:30.511
+Move up one octave at a time,
+through A5.
+
+00:02:32.555 --> 00:02:35.565
+If a note won’t register,
+damp nearby strings,
+
+00:02:35.565 --> 00:02:38.102
+move the mic a little, and try again.
+
+00:02:39.206 --> 00:02:41.145
+Tap a checked note to retake it.
+
+00:02:41.145 --> 00:02:42.982
+Here’s A5 again.
+
+00:02:45.055 --> 00:02:46.695
+Expand Inharmonicity.
+
+00:02:46.695 --> 00:02:50.142
+A higher B means
+the upper partials run sharper.
+
+00:02:51.305 --> 00:02:54.992
+Those six measurements give you
+a curve for all 88 keys.
+
+00:02:55.955 --> 00:02:57.405
+A4 stays at zero.
+
+00:02:57.405 --> 00:03:01.050
+The bass goes a little flat,
+and the treble goes sharp.
+
+00:03:02.805 --> 00:03:04.445
+Tap Apply Tuning Curve.
+
+00:03:04.445 --> 00:03:08.384
+Look for Six Notes to confirm
+the measured curve is active.
+
+00:03:09.605 --> 00:03:11.675
+Open 88-Key Targets.
+
+00:03:11.675 --> 00:03:15.723
+Touch the graph to check the frequency
+and stretch for any key.
+
+00:03:16.981 --> 00:03:19.345
+Play a few octaves across the keyboard.
+
+00:03:19.345 --> 00:03:22.688
+Listen for beats
+and check the stretch by ear.
+
+00:03:23.529 --> 00:03:26.135
+To shape the curve yourself,
+choose Manual.
+
+00:03:26.135 --> 00:03:29.875
+Adjust the bass at A0
+and the treble at C8.
+
+00:03:31.215 --> 00:03:34.665
+Switch back to Six Notes
+to use the measured curve again.
+
+00:03:34.665 --> 00:03:37.993
+You can return to your manual settings
+at any time.
+
+00:03:39.065 --> 00:03:40.826
+Now choose a temperament.
+
+00:03:40.826 --> 00:03:43.080
+Open Settings, then Temperament.
+
+00:03:44.415 --> 00:03:46.775
+Equal temperament divides the octave
+
+00:03:46.775 --> 00:03:50.357
+into twelve equal steps,
+before stretch is added.
+
+00:03:51.205 --> 00:03:54.105
+For a historical tuning,
+try Werckmeister III.
+
+00:03:54.105 --> 00:03:57.467
+Scroll down to see
+the offsets in cents.
+
+00:03:58.305 --> 00:04:00.625
+Each offset repeats in every octave.
+
+00:04:00.625 --> 00:04:03.250
+Your stretch curve stays in place.
+
+00:04:04.115 --> 00:04:07.615
+Select the temperament you want,
+then tap Apply at the top.
+
+00:04:07.615 --> 00:04:10.900
+For this piano,
+we’ll keep equal temperament.
+
+00:04:12.205 --> 00:04:15.255
+TonalArc saves
+the pitch, curve, temperament
+
+00:04:15.255 --> 00:04:18.575
+and last note for each piano
+on this device.
+
+00:04:19.155 --> 00:04:21.685
+Under Settings, open Tuning Files.
+
+00:04:21.685 --> 00:04:26.143
+Use Duplicate Piano before
+experimenting with a different setup.
+
+00:04:26.955 --> 00:04:29.135
+For a backup, choose Current Piano,
+
+00:04:29.135 --> 00:04:32.777
+or export all your pianos
+and temperaments together.
+
+00:04:34.555 --> 00:04:36.905
+Pick a folder in Files and tap Save.
+
+00:04:36.905 --> 00:04:41.379
+Use JSON for a backup,
+and CSV for a spreadsheet.
+
+00:04:42.705 --> 00:04:45.205
+To bring a piano back, tap Choose File.
+
+00:04:45.205 --> 00:04:48.195
+Open the JSON file, review the details,
+
+00:04:48.195 --> 00:04:50.602
+then tap Confirm &amp; Add.
+
+00:04:51.605 --> 00:04:54.009
+Matching names are added as copies.
+
+00:04:55.105 --> 00:04:58.763
+Next time, select your piano,
+check A4, and play.

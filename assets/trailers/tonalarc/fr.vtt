@@ -1,0 +1,321 @@
+WEBVTT
+
+00:00:00.855 --> 00:00:04.249
+En cinq minutes, nous allons
+accorder une corde avec TonalArc,
+
+00:00:04.249 --> 00:00:06.712
+créer une courbe
+et enregistrer les réglages.
+
+00:00:08.305 --> 00:00:11.275
+Au premier lancement, autorisez
+l’accès au micro.
+
+00:00:11.275 --> 00:00:14.090
+TonalArc commence aussitôt à mesurer.
+
+00:00:14.165 --> 00:00:17.135
+Pour un micro externe, touchez
+le nom de l’entrée.
+
+00:00:17.135 --> 00:00:20.650
+Choisissez le canal dont le niveau
+varie quand vous jouez.
+
+00:00:21.955 --> 00:00:24.195
+Touchez A4 pour régler le diapason.
+
+00:00:24.195 --> 00:00:26.662
+Ici, nous retenons 440 Hz.
+
+00:00:27.305 --> 00:00:30.864
+En mode Auto, la touche sélectionnée
+suit la note jouée.
+
+00:00:31.930 --> 00:00:34.415
+Touchez la touche A4
+pour la verrouiller.
+
+00:00:34.415 --> 00:00:36.839
+Étouffez les autres cordes de l’unisson.
+
+00:00:37.915 --> 00:00:39.348
+Regardez le nombre bleu.
+
+00:00:39.348 --> 00:00:42.871
+Le son est stable, mais la corde
+est trop basse de 3 cents.
+
+00:00:44.005 --> 00:00:45.845
+Montez la note peu à peu.
+
+00:00:45.845 --> 00:00:49.784
+Une valeur positive en orange
+indique que la note est trop haute.
+
+00:00:50.655 --> 00:00:52.025
+Revenez vers zéro.
+
+00:00:52.025 --> 00:00:56.004
+La bande de phase ralentit
+jusqu’à devenir presque immobile.
+
+00:00:56.955 --> 00:01:00.713
+Quand le son décroît, Held indique
+la dernière valeur mesurée.
+
+00:01:01.155 --> 00:01:03.255
+Rejouez la note pour vérifier.
+
+00:01:03.255 --> 00:01:06.450
+Touchez Auto pour passer
+à la note suivante.
+
+00:01:08.305 --> 00:01:10.535
+La suite nécessite TonalArc Pro.
+
+00:01:10.535 --> 00:01:14.393
+Vérifiez d’abord si l’entrée
+a besoin d’un étalonnage.
+
+00:01:14.765 --> 00:01:18.405
+Si un son étalon est toujours mesuré
+trop haut ou trop bas,
+
+00:01:18.405 --> 00:01:21.724
+ouvrez Settings, puis
+Frequency Calibration.
+
+00:01:21.835 --> 00:01:23.835
+Utilisez une source indépendante.
+
+00:01:23.835 --> 00:01:28.746
+Évitez le piano et le générateur
+de sons de cet iPad.
+
+00:01:29.055 --> 00:01:31.475
+Alignez la référence sur votre source.
+
+00:01:31.475 --> 00:01:33.785
+Ici, c’est 440 Hz.
+
+00:01:33.965 --> 00:01:35.861
+Touchez Measure External Reference
+
+00:01:35.861 --> 00:01:39.373
+et maintenez le son stable
+jusqu’à ce que la barre soit pleine.
+
+00:01:40.055 --> 00:01:43.065
+Refaites le test. Si la correction
+est identique,
+
+00:01:43.065 --> 00:01:45.790
+touchez Save Calibration for This Input.
+
+00:01:46.155 --> 00:01:47.995
+Le réglage est lié à l’entrée
+
+00:01:47.995 --> 00:01:51.055
+et au taux d’échantillonnage,
+pour tous les pianos.
+
+00:01:51.110 --> 00:01:53.804
+Sélectionnez maintenant
+le piano à accorder.
+
+00:01:53.804 --> 00:01:55.825
+Touchez son nom en haut à gauche.
+
+00:01:57.165 --> 00:01:59.085
+Choisissez un piano enregistré
+
+00:01:59.085 --> 00:02:01.715
+ou créez une fiche avec Add Piano.
+
+00:02:02.311 --> 00:02:04.826
+La raideur des cordes élève les partiels
+
+00:02:04.826 --> 00:02:07.405
+au-delà des multiples
+de la fondamentale.
+
+00:02:07.405 --> 00:02:09.133
+C’est l’inharmonicité.
+
+00:02:09.405 --> 00:02:13.175
+Pour la mesurer, touchez A4,
+puis Measure Inharmonicity.
+
+00:02:14.315 --> 00:02:17.375
+Pour chaque note, ne laissez
+sonner qu’une corde.
+
+00:02:17.375 --> 00:02:19.033
+Touchez Measure Six Notes.
+
+00:02:19.955 --> 00:02:23.271
+Commencez par A0, la touche
+la plus grave du piano.
+
+00:02:24.315 --> 00:02:27.175
+Tenez la note jusqu’à l’affichage
+de la suivante.
+
+00:02:27.175 --> 00:02:30.511
+Montez d’une octave à la fois
+jusqu’à A5.
+
+00:02:32.365 --> 00:02:35.900
+Si une note n’est pas détectée,
+étouffez les cordes voisines,
+
+00:02:35.900 --> 00:02:38.102
+déplacez un peu le micro et réessayez.
+
+00:02:39.115 --> 00:02:41.505
+Pour remesurer, touchez une note cochée.
+
+00:02:41.505 --> 00:02:42.982
+Reprenons A5.
+
+00:02:45.055 --> 00:02:46.367
+Dépliez Inharmonicity.
+
+00:02:46.367 --> 00:02:50.662
+Plus B est grand, plus les partiels
+supérieurs sont décalés vers l’aigu.
+
+00:02:51.305 --> 00:02:54.992
+Ces six mesures donnent une courbe
+pour les 88 touches.
+
+00:02:55.955 --> 00:02:57.405
+A4 reste à zéro.
+
+00:02:57.405 --> 00:03:01.050
+Les graves sont un peu abaissés
+et les aigus, relevés.
+
+00:03:02.805 --> 00:03:04.445
+Touchez Apply Tuning Curve.
+
+00:03:04.445 --> 00:03:08.384
+La mention Six Notes confirme
+que la courbe mesurée est active.
+
+00:03:09.605 --> 00:03:11.675
+Ouvrez 88-Key Targets.
+
+00:03:11.675 --> 00:03:16.099
+Touchez le graphe pour voir la fréquence
+et l’étirement de chaque touche.
+
+00:03:16.965 --> 00:03:19.476
+Jouez des octaves
+dans plusieurs registres.
+
+00:03:19.476 --> 00:03:22.921
+Écoutez les battements et vérifiez
+l’étirement à l’oreille.
+
+00:03:23.468 --> 00:03:26.135
+Pour tracer votre courbe,
+choisissez Manual.
+
+00:03:26.135 --> 00:03:29.875
+Réglez les graves sur A0
+et les aigus sur C8.
+
+00:03:31.405 --> 00:03:34.665
+Revenez à Six Notes pour retrouver
+la courbe mesurée.
+
+00:03:34.665 --> 00:03:37.998
+Vos réglages manuels restent
+accessibles à tout moment.
+
+00:03:39.065 --> 00:03:40.805
+Choisissez un tempérament.
+
+00:03:40.805 --> 00:03:43.080
+Ouvrez Settings, puis Temperament.
+
+00:03:44.415 --> 00:03:46.775
+Le tempérament égal divise l’octave
+
+00:03:46.775 --> 00:03:50.357
+en douze intervalles égaux,
+avant l’étirement.
+
+00:03:51.015 --> 00:03:54.168
+Pour un tempérament ancien,
+essayez Werckmeister III.
+
+00:03:54.168 --> 00:03:57.560
+Faites défiler vers le bas
+pour lire les écarts en cents.
+
+00:03:58.261 --> 00:04:00.625
+Ces écarts se répètent à chaque octave.
+
+00:04:00.625 --> 00:04:03.250
+La courbe d’étirement reste inchangée.
+
+00:04:04.305 --> 00:04:07.615
+Choisissez le tempérament,
+puis touchez Apply en haut.
+
+00:04:07.615 --> 00:04:10.900
+Pour ce piano, gardons
+le tempérament égal.
+
+00:04:12.015 --> 00:04:15.453
+TonalArc enregistre le diapason,
+la courbe et le tempérament
+
+00:04:15.453 --> 00:04:18.891
+ainsi que la dernière note de chaque piano
+sur cet appareil.
+
+00:04:19.155 --> 00:04:21.685
+Dans Settings, ouvrez Tuning Files.
+
+00:04:21.685 --> 00:04:26.143
+Avant de tester d’autres réglages,
+utilisez Duplicate Piano.
+
+00:04:26.765 --> 00:04:29.495
+Pour sauvegarder ce piano,
+choisissez Current Piano
+
+00:04:29.495 --> 00:04:32.777
+ou exportez ensemble tous vos pianos
+et tempéraments.
+
+00:04:34.365 --> 00:04:37.265
+Dans Fichiers, choisissez un dossier
+et touchez Save.
+
+00:04:37.265 --> 00:04:41.379
+Utilisez JSON pour la sauvegarde
+et CSV pour un tableur.
+
+00:04:42.515 --> 00:04:45.205
+Pour restaurer un piano,
+touchez Choose File.
+
+00:04:45.205 --> 00:04:48.195
+Ouvrez le fichier JSON,
+vérifiez les données,
+
+00:04:48.195 --> 00:04:50.602
+puis touchez Confirm &amp; Add.
+
+00:04:51.605 --> 00:04:54.009
+À nom égal, une copie est ajoutée.
+
+00:04:55.066 --> 00:04:58.763
+La prochaine fois, choisissez le piano,
+vérifiez A4 et jouez.

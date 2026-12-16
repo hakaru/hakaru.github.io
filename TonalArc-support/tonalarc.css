@@ -31,6 +31,7 @@ section{padding:24px 0 6px;border-top:1px solid var(--edge)}
 .video-guide nav a+a{border-top:1px solid var(--edge)}
 .video-guide nav a:hover{color:var(--mint)}
 .video-guide nav time{flex:none;color:var(--brass);font-size:.84rem;font-variant-numeric:tabular-nums}
+.film-viewer video{display:block;width:100%;aspect-ratio:16/9;background:black}
 @media(max-width:700px){.video-guide{grid-template-columns:1fr;gap:12px}.video-guide a.film-cover{width:100%}}
 details{border-top:1px solid var(--edge)}
 summary{cursor:pointer;padding:19px 0}

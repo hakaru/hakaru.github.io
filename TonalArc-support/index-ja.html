@@ -10,8 +10,8 @@
 <link rel="alternate" hreflang="en" href="https://hakaru.net/TonalArc-support/">
 <link rel="icon" href="mark.png">
 <link rel="stylesheet" href="/assets/trailers/trailers.css">
-<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
-<link rel="stylesheet" href="tonalarc.css?v=video">
+<script defer src="/assets/trailers/trailers.js?v=chapter-player"></script>
+<link rel="stylesheet" href="tonalarc.css?v=chapter-player">
 </head>
 <body>
 <header><div><a class="brand" href="index-ja"><img src="mark.png" width="40" height="40" alt="">TonalArc</a>
@@ -28,13 +28,28 @@
 <small>英語音声・日本語を含む11言語の字幕</small>
 </a>
 <nav aria-label="見たい手順から再生">
-<a href="https://youtu.be/mnuqphkA73k?t=8" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="00:08 · 弦の調律とメーターの読み方"><time datetime="PT8S">00:08</time>弦の調律とメーターの読み方</a>
-<a href="https://youtu.be/mnuqphkA73k?t=68" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="01:08 · 入力のキャリブレーション"><time datetime="PT68S">01:08</time>入力のキャリブレーション</a>
-<a href="https://youtu.be/mnuqphkA73k?t=111" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="01:51 · インハーモニシティの測定"><time datetime="PT111S">01:51</time>インハーモニシティの測定</a>
-<a href="https://youtu.be/mnuqphkA73k?t=171" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="02:51 · 調律曲線の設定"><time datetime="PT171S">02:51</time>調律曲線の設定</a>
-<a href="https://youtu.be/mnuqphkA73k?t=219" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="03:39 · 音律の選択"><time datetime="PT219S">03:39</time>音律の選択</a>
-<a href="https://youtu.be/mnuqphkA73k?t=252" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="04:12 · 設定の保存と復元"><time datetime="PT252S">04:12</time>設定の保存と復元</a>
+<a href="https://youtu.be/mnuqphkA73k?t=8" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="00:08 · 弦の調律とメーターの読み方"><time datetime="PT8S">00:08</time>弦の調律とメーターの読み方</a>
+<a href="https://youtu.be/mnuqphkA73k?t=68" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="01:08 · 入力のキャリブレーション"><time datetime="PT68S">01:08</time>入力のキャリブレーション</a>
+<a href="https://youtu.be/mnuqphkA73k?t=111" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="01:51 · インハーモニシティの測定"><time datetime="PT111S">01:51</time>インハーモニシティの測定</a>
+<a href="https://youtu.be/mnuqphkA73k?t=171" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="02:51 · 調律曲線の設定"><time datetime="PT171S">02:51</time>調律曲線の設定</a>
+<a href="https://youtu.be/mnuqphkA73k?t=219" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="03:39 · 音律の選択"><time datetime="PT219S">03:39</time>音律の選択</a>
+<a href="https://youtu.be/mnuqphkA73k?t=252" data-player="chapter-player" data-trailer="TonalArc" data-captions="ja" data-close="閉じる" aria-label="04:12 · 設定の保存と復元"><time datetime="PT252S">04:12</time>設定の保存と復元</a>
 </nav>
+<template id="chapter-player">
+<video controls playsinline preload="metadata" src="/assets/trailers/tonalarc/guide.mp4">
+<track kind="subtitles" srclang="en" label="English" src="/assets/trailers/tonalarc/en.vtt">
+<track kind="subtitles" srclang="ja" label="日本語" src="/assets/trailers/tonalarc/ja.vtt" default>
+<track kind="subtitles" srclang="de" label="Deutsch" src="/assets/trailers/tonalarc/de.vtt">
+<track kind="subtitles" srclang="es" label="Español" src="/assets/trailers/tonalarc/es.vtt">
+<track kind="subtitles" srclang="fr" label="Français" src="/assets/trailers/tonalarc/fr.vtt">
+<track kind="subtitles" srclang="it" label="Italiano" src="/assets/trailers/tonalarc/it.vtt">
+<track kind="subtitles" srclang="ko" label="한국어" src="/assets/trailers/tonalarc/ko.vtt">
+<track kind="subtitles" srclang="nl" label="Nederlands" src="/assets/trailers/tonalarc/nl.vtt">
+<track kind="subtitles" srclang="pt-BR" label="Português (Brasil)" src="/assets/trailers/tonalarc/pt-BR.vtt">
+<track kind="subtitles" srclang="sv" label="Svenska" src="/assets/trailers/tonalarc/sv.vtt">
+<track kind="subtitles" srclang="zh-Hant" label="繁體中文" src="/assets/trailers/tonalarc/zh-Hant.vtt">
+</video>
+</template>
 </section>
 <details open><summary>最初の音を測るには？</summary><p>マイクの使用を許可し、A4 を少し長めに弾きます。初期設定では音が消えた後も表示が3秒間残ります。数値が出ないときは、メーター上の入力レベルをご確認ください。</p><p><a href="manual#ja/start">最初の測定 →</a></p></details>
 <details><summary>検音中に選音を変えずに済みますか？</summary><p>Lock をタップするか、鍵盤で音を指定します。別の音を弾いてから元の鍵に戻っても選音は変わりません。自動選音に戻るときは Auto をタップします。</p><p><a href="manual#ja/display">表示・自動選音 →</a></p></details>

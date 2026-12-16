@@ -1,0 +1,318 @@
+WEBVTT
+
+00:00:00.855 --> 00:00:03.799
+In fünf Minuten stimmen wir
+mit TonalArc eine Saite,
+
+00:00:03.799 --> 00:00:07.082
+erstellen eine Stimmkurve
+und speichern die Einstellungen.
+
+00:00:08.123 --> 00:00:11.275
+Erlaube beim ersten Start
+den Zugriff aufs Mikrofon.
+
+00:00:11.275 --> 00:00:14.090
+TonalArc beginnt sofort zu messen.
+
+00:00:14.165 --> 00:00:17.296
+Für ein externes Mikrofon
+tippe auf den Eingangsnamen.
+
+00:00:17.296 --> 00:00:20.832
+Wähle den Kanal, dessen Pegelanzeige
+beim Spielen ausschlägt.
+
+00:00:21.953 --> 00:00:24.195
+Tippe auf A4 und wähle den Kammerton.
+
+00:00:24.195 --> 00:00:26.662
+Wir wählen 440 Hz.
+
+00:00:27.305 --> 00:00:30.864
+Im Modus Auto folgt die Auswahl
+dem gespielten Ton.
+
+00:00:31.765 --> 00:00:34.696
+Tippe auf die Taste A4,
+um den Ton zu fixieren.
+
+00:00:34.696 --> 00:00:36.754
+Dämpfe die anderen Chorsaiten ab.
+
+00:00:37.915 --> 00:00:39.471
+Sieh dir die blaue Zahl an.
+
+00:00:39.471 --> 00:00:42.871
+Der Ton ist stabil, die Saite liegt
+aber drei Cent zu tief.
+
+00:00:43.966 --> 00:00:45.845
+Stimme die Saite langsam höher.
+
+00:00:45.845 --> 00:00:49.750
+Ein positiver Wert in Orange bedeutet,
+dass der Ton zu hoch ist.
+
+00:00:50.655 --> 00:00:52.025
+Zurück Richtung null.
+
+00:00:52.025 --> 00:00:56.328
+Beobachte, wie das Phasenband
+immer langsamer wird und fast stillsteht.
+
+00:00:56.955 --> 00:01:00.482
+Beim Verklingen zeigt Held
+den letzten Messwert an.
+
+00:01:00.965 --> 00:01:03.336
+Schlage den Ton zur Kontrolle erneut an.
+
+00:01:03.336 --> 00:01:06.891
+Tippe auf Auto, um den nächsten Ton
+automatisch zu erkennen.
+
+00:01:08.305 --> 00:01:10.535
+Jetzt geht es um TonalArc Pro.
+
+00:01:10.535 --> 00:01:14.393
+Prüfe zunächst, ob du den Eingang
+kalibrieren musst.
+
+00:01:14.765 --> 00:01:18.405
+Liegt ein verlässlicher Referenzton
+stets zu hoch oder zu tief,
+
+00:01:18.405 --> 00:01:21.724
+öffne Settings und wähle
+Frequency Calibration.
+
+00:01:21.835 --> 00:01:23.835
+Nutze eine unabhängige Tonquelle.
+
+00:01:23.835 --> 00:01:28.746
+Verwende weder das Klavier noch
+den Tongenerator dieses iPads.
+
+00:01:28.865 --> 00:01:31.835
+Gleiche die Referenzfrequenz
+an die Quelle an.
+
+00:01:31.835 --> 00:01:33.785
+Hier sind es 440 Hz.
+
+00:01:33.965 --> 00:01:36.076
+Tippe auf Measure External Reference
+
+00:01:36.076 --> 00:01:39.125
+und halte den Ton konstant,
+bis der Balken voll ist.
+
+00:01:40.055 --> 00:01:43.065
+Wiederhole die Messung.
+Ist die Korrektur gleich,
+
+00:01:43.065 --> 00:01:45.790
+tippe auf
+Save Calibration for This Input.
+
+00:01:45.965 --> 00:01:48.715
+Sie gilt für diesen Eingang
+und diese Abtastrate
+
+00:01:48.715 --> 00:01:50.535
+bei allen deinen Klavieren.
+
+00:01:51.255 --> 00:01:53.545
+Wähle jetzt das zu stimmende Klavier.
+
+00:01:53.545 --> 00:01:55.825
+Tippe links oben auf seinen Namen.
+
+00:01:57.165 --> 00:01:59.085
+Wähle ein gespeichertes Klavier
+
+00:01:59.085 --> 00:02:01.715
+oder lege mit Add Piano ein neues an.
+
+00:02:02.485 --> 00:02:04.375
+Steife Saiten erzeugen Obertöne
+
+00:02:04.375 --> 00:02:07.293
+oberhalb der exakten Vielfachen
+des Grundtons.
+
+00:02:07.293 --> 00:02:09.133
+Das nennt man Inharmonizität.
+
+00:02:09.405 --> 00:02:13.175
+Tippe zum Messen auf A4 und dann
+auf Measure Inharmonicity.
+
+00:02:14.505 --> 00:02:17.015
+Lass pro Ton nur eine Saite klingen.
+
+00:02:17.015 --> 00:02:19.033
+Tippe auf Measure Six Notes.
+
+00:02:19.955 --> 00:02:23.271
+Beginne bei A0, der tiefsten Taste
+des Klaviers.
+
+00:02:24.330 --> 00:02:26.815
+Halte den Ton,
+bis der nächste erscheint.
+
+00:02:26.815 --> 00:02:30.511
+Gehe in Oktavschritten bis A5 nach oben.
+
+00:02:32.365 --> 00:02:35.667
+Wird ein Ton nicht erkannt,
+dämpfe benachbarte Saiten ab,
+
+00:02:35.667 --> 00:02:38.622
+versetze das Mikrofon etwas
+und versuche es erneut.
+
+00:02:39.115 --> 00:02:41.505
+Tippe zum Nachmessen
+auf den markierten Ton.
+
+00:02:41.505 --> 00:02:42.982
+Hier noch einmal A5.
+
+00:02:45.055 --> 00:02:46.695
+Klappe Inharmonicity auf.
+
+00:02:46.695 --> 00:02:50.574
+Je größer B ist, desto weiter
+weichen die Teiltöne nach oben ab.
+
+00:02:51.305 --> 00:02:55.184
+Aus sechs Messungen entsteht
+eine Stimmkurve für alle 88 Tasten.
+
+00:02:55.955 --> 00:02:57.405
+A4 bleibt bei null.
+
+00:02:57.405 --> 00:03:01.050
+Der Bass liegt etwas tiefer,
+der Diskant etwas höher.
+
+00:03:02.687 --> 00:03:04.445
+Tippe auf Apply Tuning Curve.
+
+00:03:04.445 --> 00:03:08.384
+An Six Notes erkennst du,
+dass die gemessene Kurve aktiv ist.
+
+00:03:09.605 --> 00:03:11.675
+Öffne 88-Key Targets.
+
+00:03:11.675 --> 00:03:16.039
+Tippe in die Grafik, um Frequenz und
+Spreizung für jede Taste abzulesen.
+
+00:03:17.155 --> 00:03:19.345
+Spiele Oktaven in mehreren Lagen.
+
+00:03:19.345 --> 00:03:22.800
+Achte auf Schwebungen und prüfe
+die Spreizung nach Gehör.
+
+00:03:23.555 --> 00:03:26.135
+Für eine eigene Kurve wähle Manual.
+
+00:03:26.135 --> 00:03:29.875
+Passe bei A0 den Bass und bei C8
+den Diskant an.
+
+00:03:31.405 --> 00:03:34.665
+Mit Six Notes kehrst du
+zur gemessenen Kurve zurück.
+
+00:03:34.665 --> 00:03:37.993
+Deine manuellen Einstellungen
+bleiben dabei erhalten.
+
+00:03:39.255 --> 00:03:40.445
+Wähle die Stimmung.
+
+00:03:40.445 --> 00:03:43.080
+Öffne Settings, dann Temperament.
+
+00:03:44.476 --> 00:03:46.415
+Die gleichstufige Stimmung teilt
+
+00:03:46.415 --> 00:03:50.357
+die Oktave vor der Spreizung
+in zwölf gleiche Tonschritte.
+
+00:03:51.015 --> 00:03:54.229
+Probiere als historische Stimmung
+Werckmeister III aus.
+
+00:03:54.229 --> 00:03:57.560
+Scrolle nach unten, um die Abweichungen
+in Cent zu sehen.
+
+00:03:58.305 --> 00:04:00.625
+Sie wiederholen sich in jeder Oktave.
+
+00:04:00.625 --> 00:04:03.250
+Deine Spreizung bleibt unverändert.
+
+00:04:04.305 --> 00:04:07.615
+Wähle eine Stimmung und tippe
+oben auf Apply.
+
+00:04:07.615 --> 00:04:10.900
+Hier behalten wir die gleichstufige
+Stimmung bei.
+
+00:04:12.015 --> 00:04:15.615
+TonalArc speichert Kammerton, Kurve,
+Stimmung und letzten Ton
+
+00:04:15.615 --> 00:04:18.575
+für jedes Klavier auf diesem Gerät.
+
+00:04:19.155 --> 00:04:21.685
+Öffne unter Settings die Tuning Files.
+
+00:04:21.685 --> 00:04:26.473
+Erstelle mit Duplicate Piano eine Kopie,
+bevor du andere Einstellungen testest.
+
+00:04:26.765 --> 00:04:29.495
+Sichere mit Current Piano
+das aktuelle Klavier
+
+00:04:29.495 --> 00:04:32.777
+oder exportiere alle Klaviere
+und Stimmungen zusammen.
+
+00:04:34.365 --> 00:04:37.265
+Wähle in „Dateien“ einen Ordner
+und tippe auf Save.
+
+00:04:37.265 --> 00:04:41.379
+Nimm JSON für die Sicherung
+und CSV für eine Tabelle.
+
+00:04:42.599 --> 00:04:45.205
+Zum Wiederherstellen
+tippe auf Choose File.
+
+00:04:45.205 --> 00:04:48.195
+Öffne die JSON-Datei, prüfe die Angaben
+
+00:04:48.195 --> 00:04:50.602
+und tippe auf Confirm &amp; Add.
+
+00:04:51.605 --> 00:04:54.009
+Bei gleichem Namen entsteht eine Kopie.
+
+00:04:54.915 --> 00:04:58.763
+Beim nächsten Mal wählst du das Klavier,
+prüfst A4 und spielst los.

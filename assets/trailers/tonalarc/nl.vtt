@@ -1,0 +1,320 @@
+WEBVTT
+
+00:00:00.855 --> 00:00:03.849
+In vijf minuten stemmen we
+een snaar met TonalArc,
+
+00:00:03.849 --> 00:00:07.082
+maken we een stemcurve
+en slaan we de instellingen op.
+
+00:00:08.115 --> 00:00:11.635
+Geef de app bij de eerste start
+toegang tot de microfoon.
+
+00:00:11.635 --> 00:00:14.090
+TonalArc begint meteen te meten.
+
+00:00:14.165 --> 00:00:17.358
+Tik voor een externe microfoon
+op de naam van de ingang.
+
+00:00:17.358 --> 00:00:20.893
+Kies het kanaal waarvan de niveaumeter
+uitslaat als je speelt.
+
+00:00:21.955 --> 00:00:24.195
+Tik op A4 en stel de stemtoon in.
+
+00:00:24.195 --> 00:00:26.662
+We gebruiken 440 Hz.
+
+00:00:27.305 --> 00:00:30.941
+In de stand Auto volgt de selectie
+de toets die je aanslaat.
+
+00:00:31.765 --> 00:00:34.747
+Tik op A4 op het klavier
+om de toets vast te zetten.
+
+00:00:34.747 --> 00:00:36.754
+Demp de andere snaren van het koor.
+
+00:00:37.915 --> 00:00:39.470
+Kijk naar het blauwe getal.
+
+00:00:39.470 --> 00:00:42.810
+De toon is stabiel, maar de snaar
+staat drie cent te laag.
+
+00:00:43.815 --> 00:00:45.845
+Verhoog de toon beetje bij beetje.
+
+00:00:45.845 --> 00:00:49.750
+Een positieve waarde in oranje betekent
+dat de toon te hoog is.
+
+00:00:50.655 --> 00:00:52.025
+Ga terug naar nul.
+
+00:00:52.025 --> 00:00:56.004
+Kijk hoe de faseband vertraagt
+tot hij vrijwel stilstaat.
+
+00:00:56.955 --> 00:01:00.591
+Als de toon wegsterft, geeft Held
+de laatste meetwaarde aan.
+
+00:01:00.965 --> 00:01:03.606
+Sla de toets nog eens aan ter controle.
+
+00:01:03.606 --> 00:01:06.450
+Tik op Auto
+om de volgende toon te volgen.
+
+00:01:08.305 --> 00:01:10.535
+Nu gaan we verder met TonalArc Pro.
+
+00:01:10.535 --> 00:01:14.393
+Controleer eerst of je de ingang
+moet kalibreren.
+
+00:01:14.765 --> 00:01:18.405
+Meet je bij een betrouwbare referentie
+steeds te hoog of te laag,
+
+00:01:18.405 --> 00:01:21.724
+open dan Settings en kies
+Frequency Calibration.
+
+00:01:21.779 --> 00:01:23.835
+Gebruik een aparte referentietoon.
+
+00:01:23.835 --> 00:01:28.746
+Gebruik niet de piano of de ingebouwde
+toongenerator van deze iPad.
+
+00:01:28.865 --> 00:01:31.835
+Stel de referentiefrequentie
+in op die van de bron.
+
+00:01:31.835 --> 00:01:33.785
+Hier is dat 440 Hz.
+
+00:01:33.965 --> 00:01:35.945
+Tik op Measure External Reference
+
+00:01:35.945 --> 00:01:39.125
+en houd de toon constant
+tot de balk helemaal vol is.
+
+00:01:40.055 --> 00:01:43.065
+Herhaal de meting.
+Krijg je dezelfde correctie?
+
+00:01:43.065 --> 00:01:45.790
+Tik dan op
+Save Calibration for This Input.
+
+00:01:46.155 --> 00:01:48.355
+Voor deze ingang en samplefrequentie
+
+00:01:48.355 --> 00:01:50.535
+geldt de correctie bij elke piano.
+
+00:01:51.255 --> 00:01:53.545
+Kies nu de piano die je gaat stemmen.
+
+00:01:53.545 --> 00:01:55.825
+Tik linksboven op de naam.
+
+00:01:57.210 --> 00:01:58.725
+Kies een opgeslagen piano
+
+00:01:58.725 --> 00:02:01.715
+of maak met Add Piano een nieuwe aan.
+
+00:02:02.485 --> 00:02:04.789
+Door snaarstijfheid liggen boventonen
+
+00:02:04.789 --> 00:02:07.405
+iets boven de veelvouden
+van de grondtoon.
+
+00:02:07.405 --> 00:02:09.133
+Dat heet inharmoniciteit.
+
+00:02:09.405 --> 00:02:13.175
+Tik op A4 en dan op
+Measure Inharmonicity om dit te meten.
+
+00:02:14.505 --> 00:02:17.015
+Laat per toon maar één snaar klinken.
+
+00:02:17.015 --> 00:02:19.033
+Tik op Measure Six Notes.
+
+00:02:19.955 --> 00:02:23.271
+Begin bij A0, de laagste toets
+van de piano.
+
+00:02:24.315 --> 00:02:27.175
+Houd de toets vast
+tot de volgende verschijnt.
+
+00:02:27.175 --> 00:02:30.511
+Ga steeds één octaaf omhoog, tot A5.
+
+00:02:32.365 --> 00:02:35.640
+Wordt een toon niet herkend?
+Demp dan de snaren ernaast,
+
+00:02:35.640 --> 00:02:38.622
+verplaats de microfoon iets
+en probeer het opnieuw.
+
+00:02:39.115 --> 00:02:41.505
+Meet een afgevinkte toon
+opnieuw met een tik.
+
+00:02:41.505 --> 00:02:42.982
+Hier meten we A5 opnieuw.
+
+00:02:45.055 --> 00:02:46.695
+Klap Inharmonicity open.
+
+00:02:46.695 --> 00:02:50.271
+Hoe groter B, hoe verder de boventonen
+naar boven afwijken.
+
+00:02:51.305 --> 00:02:55.002
+Uit de zes metingen volgt een stemcurve
+voor alle 88 toetsen.
+
+00:02:55.955 --> 00:02:57.405
+A4 blijft op nul.
+
+00:02:57.405 --> 00:03:01.050
+De bas wordt iets lager gestemd,
+de discant iets hoger.
+
+00:03:02.805 --> 00:03:04.445
+Tik op Apply Tuning Curve.
+
+00:03:04.445 --> 00:03:08.384
+Als je Six Notes ziet,
+is de gemeten curve actief.
+
+00:03:09.605 --> 00:03:11.675
+Open 88-Key Targets.
+
+00:03:11.675 --> 00:03:15.857
+Tik op de grafiek om per toets
+de frequentie en de spreiding te zien.
+
+00:03:16.965 --> 00:03:19.335
+Speel octaven
+in verschillende registers.
+
+00:03:19.335 --> 00:03:23.208
+Luister naar de zwevingen
+en controleer de spreiding op het gehoor.
+
+00:03:23.555 --> 00:03:26.135
+Kies Manual om zelf een curve te maken.
+
+00:03:26.135 --> 00:03:29.875
+Pas bij A0 de bas aan
+en bij C8 de discant.
+
+00:03:31.405 --> 00:03:34.665
+Kies weer Six Notes om de gemeten curve
+te gebruiken.
+
+00:03:34.665 --> 00:03:37.993
+Je kunt altijd terug
+naar je handmatige instellingen.
+
+00:03:39.233 --> 00:03:40.445
+Kies nu de stemming.
+
+00:03:40.445 --> 00:03:43.080
+Open Settings en dan Temperament.
+
+00:03:44.415 --> 00:03:46.490
+De gelijkzwevende stemming verdeelt
+
+00:03:46.490 --> 00:03:50.877
+het octaaf in twaalf gelijke stappen
+voordat de spreiding wordt toegepast.
+
+00:03:51.015 --> 00:03:54.465
+Probeer Werckmeister III
+voor een historische stemming.
+
+00:03:54.465 --> 00:03:57.467
+Scrol omlaag
+voor de afwijkingen in cent.
+
+00:03:58.305 --> 00:04:00.625
+Ze zijn in elk octaaf hetzelfde.
+
+00:04:00.625 --> 00:04:03.250
+De spreiding blijft ongewijzigd.
+
+00:04:04.305 --> 00:04:07.615
+Kies de gewenste stemming
+en tik bovenaan op Apply.
+
+00:04:07.615 --> 00:04:10.948
+Voor deze piano behouden we
+de gelijkzwevende stemming.
+
+00:04:12.015 --> 00:04:15.615
+TonalArc bewaart per piano de stemtoon,
+de curve, de stemming
+
+00:04:15.615 --> 00:04:18.575
+en de laatst gekozen toets
+op dit apparaat.
+
+00:04:19.155 --> 00:04:21.685
+Open Tuning Files in Settings.
+
+00:04:21.685 --> 00:04:26.655
+Maak eerst een kopie met Duplicate Piano
+als je andere instellingen wilt proberen.
+
+00:04:26.955 --> 00:04:29.135
+Kies Current Piano voor één back-up
+
+00:04:29.135 --> 00:04:32.777
+of exporteer alle piano’s
+en stemmingen tegelijk.
+
+00:04:34.420 --> 00:04:36.905
+Kies in Bestanden
+een map en tik op Save.
+
+00:04:36.905 --> 00:04:41.379
+Gebruik JSON voor een back-up
+en CSV voor een spreadsheet.
+
+00:04:42.515 --> 00:04:45.447
+Tik op Choose File om een piano
+terug te zetten.
+
+00:04:45.447 --> 00:04:48.195
+Open het JSON-bestand,
+controleer de gegevens
+
+00:04:48.195 --> 00:04:50.602
+en tik op Confirm &amp; Add.
+
+00:04:51.605 --> 00:04:54.150
+Bij dezelfde naam
+wordt een kopie gemaakt.
+
+00:04:55.105 --> 00:04:58.763
+Kies de volgende keer je piano,
+controleer A4 en speel.

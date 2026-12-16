@@ -10,8 +10,8 @@
 <link rel="alternate" hreflang="ja" href="https://hakaru.net/TonalArc-support/index-ja">
 <link rel="icon" href="mark.png">
 <link rel="stylesheet" href="/assets/trailers/trailers.css">
-<script defer src="/assets/trailers/trailers.js?v=chapters"></script>
-<link rel="stylesheet" href="tonalarc.css?v=video">
+<script defer src="/assets/trailers/trailers.js?v=chapter-player"></script>
+<link rel="stylesheet" href="tonalarc.css?v=chapter-player">
 </head>
 <body>
 <header><div><a class="brand" href="./"><img src="mark.png" width="40" height="40" alt="">TonalArc</a>
@@ -28,13 +28,28 @@
 <small>English audio · Subtitles in 11 languages</small>
 </a>
 <nav aria-label="Jump to a chapter">
-<a href="https://youtu.be/mnuqphkA73k?t=8" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="00:08 · Tuning a string"><time datetime="PT8S">00:08</time>Tuning a string</a>
-<a href="https://youtu.be/mnuqphkA73k?t=68" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="01:08 · Calibrating the input"><time datetime="PT68S">01:08</time>Calibrating the input</a>
-<a href="https://youtu.be/mnuqphkA73k?t=111" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="01:51 · Measuring inharmonicity"><time datetime="PT111S">01:51</time>Measuring inharmonicity</a>
-<a href="https://youtu.be/mnuqphkA73k?t=171" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="02:51 · Setting the tuning curve"><time datetime="PT171S">02:51</time>Setting the tuning curve</a>
-<a href="https://youtu.be/mnuqphkA73k?t=219" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="03:39 · Choosing a temperament"><time datetime="PT219S">03:39</time>Choosing a temperament</a>
-<a href="https://youtu.be/mnuqphkA73k?t=252" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="04:12 · Saving and restoring settings"><time datetime="PT252S">04:12</time>Saving and restoring settings</a>
+<a href="https://youtu.be/mnuqphkA73k?t=8" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="00:08 · Tuning a string"><time datetime="PT8S">00:08</time>Tuning a string</a>
+<a href="https://youtu.be/mnuqphkA73k?t=68" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="01:08 · Calibrating the input"><time datetime="PT68S">01:08</time>Calibrating the input</a>
+<a href="https://youtu.be/mnuqphkA73k?t=111" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="01:51 · Measuring inharmonicity"><time datetime="PT111S">01:51</time>Measuring inharmonicity</a>
+<a href="https://youtu.be/mnuqphkA73k?t=171" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="02:51 · Setting the tuning curve"><time datetime="PT171S">02:51</time>Setting the tuning curve</a>
+<a href="https://youtu.be/mnuqphkA73k?t=219" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="03:39 · Choosing a temperament"><time datetime="PT219S">03:39</time>Choosing a temperament</a>
+<a href="https://youtu.be/mnuqphkA73k?t=252" data-player="chapter-player" data-trailer="TonalArc" data-captions="en" data-close="Close" aria-label="04:12 · Saving and restoring settings"><time datetime="PT252S">04:12</time>Saving and restoring settings</a>
 </nav>
+<template id="chapter-player">
+<video controls playsinline preload="metadata" src="/assets/trailers/tonalarc/guide.mp4">
+<track kind="subtitles" srclang="en" label="English" src="/assets/trailers/tonalarc/en.vtt" default>
+<track kind="subtitles" srclang="ja" label="日本語" src="/assets/trailers/tonalarc/ja.vtt">
+<track kind="subtitles" srclang="de" label="Deutsch" src="/assets/trailers/tonalarc/de.vtt">
+<track kind="subtitles" srclang="es" label="Español" src="/assets/trailers/tonalarc/es.vtt">
+<track kind="subtitles" srclang="fr" label="Français" src="/assets/trailers/tonalarc/fr.vtt">
+<track kind="subtitles" srclang="it" label="Italiano" src="/assets/trailers/tonalarc/it.vtt">
+<track kind="subtitles" srclang="ko" label="한국어" src="/assets/trailers/tonalarc/ko.vtt">
+<track kind="subtitles" srclang="nl" label="Nederlands" src="/assets/trailers/tonalarc/nl.vtt">
+<track kind="subtitles" srclang="pt-BR" label="Português (Brasil)" src="/assets/trailers/tonalarc/pt-BR.vtt">
+<track kind="subtitles" srclang="sv" label="Svenska" src="/assets/trailers/tonalarc/sv.vtt">
+<track kind="subtitles" srclang="zh-Hant" label="繁體中文" src="/assets/trailers/tonalarc/zh-Hant.vtt">
+</video>
+</template>
 </section>
 <details open><summary>How do I take the first reading?</summary><p>Allow microphone access and play A4. Hold the note briefly, then let it fade. The meter holds the last reading for three seconds by default. Check the input level above the dial if no reading appears.</p><p><a href="manual#en/start">First Measurement →</a></p></details>
 <details><summary>How do I check a second note without losing my place?</summary><p>Tap Lock or select a key on the keyboard. Play the interval you want to check, then return to the selected key. Tap Auto to follow new notes again.</p><p><a href="manual#en/display">Display &amp; Auto Note →</a></p></details>
