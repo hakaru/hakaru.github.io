@@ -37,3 +37,5 @@
 /tonrad-support               /Tonrad-support/                   301
 /tonalarc-support/*           /TonalArc-support/:splat           301
 /tonalarc-support             /TonalArc-support/                 301
+/bebung-support/*             /Bebung-support/:splat             301
+/bebung-support               /Bebung-support/                   301
