@@ -26,45 +26,37 @@
 <h1>Bebung</h1>
 <p>クラヴィコードを物理モデルで再現した楽器アプリです。弦・タンジェント・駒・響板の振動をリアルタイムに計算して鳴らします。画面の鍵盤でも、MIDI 鍵盤でも演奏できます。</p>
 </div>
-<figure aria-label="ド・ミ・ソの和音からE4だけを押し込んだ状態">
-<div class="strings" aria-hidden="true">
-<div class="course"><b>G4</b><div class="wire"></div><span>0.0 ¢</span></div>
-<div class="course active"><b>E4</b><div class="wire"></div><span>+19.8 ¢</span></div>
-<div class="course"><b>C4</b><div class="wire"></div><span>0.0 ¢</span></div>
-</div>
-<figcaption><strong>金色は押し込み中の声部（ベーブング）</strong><span>薄緑は保持中の和音</span></figcaption>
-</figure>
 <section>
-<h2>はじめて弾くとき</h2>
-<p>クラヴィコードでは、真鍮のタンジェントが弦を打ったあと離鍵するまで弦に触れ続けます。鍵をさらに押し込むと弦の張力がわずかに上がり、指の揺れがそのまま音程の揺れ（ベーブング）になります。</p>
+<h2>はじめかた</h2>
+<p>Bebung は、クラヴィコードを物理モデルで再現した楽器アプリです。クラヴィコードは、真鍮のタンジェントが弦を打ち、鍵を押している間そのまま弦に触れ続ける静かな鍵盤楽器です。弦・タンジェント・駒・響板の振動から一音ずつ計算するので、録音したサンプルは使っていません。アプリの表示は英語です。</p>
 <ul>
-<li><strong>和音のミだけを揺らす：</strong><span class="ui">和音を鳴らす</span> を押し、表示された <span class="ui">E4</span> を上へドラッグします。ミの弦だけが金色になり、周波数・張力・音程が上がります。指を離すと元の音程に戻ります。</li>
-<li><strong>画面鍵盤で弾く：</strong>C2〜C6（全49鍵・最大8音）の白鍵・黒鍵を押したまま指を縦に動かすと、その音だけが上がります。横へ少しずれても隣の鍵には乗り換わりません。</li>
-<li><strong>15秒のお手本：</strong>鍵盤上の <span class="ui">お手本</span> を押すと、ドを弾き直してもミの揺れが途切れない演奏例を、現在の楽器の音で確認できます。</li>
-<li><strong>楽器の切り替えと試聴：</strong>左上の楽器名から無料の <strong>Original</strong> と <strong>Hubert</strong>（1782）を選べます。ほかの3台もその場で試聴できます。</li>
+<li><strong>弾く:</strong> 画面下の鍵盤をタップします。音域は C2〜C6 です。画面に収まらないときは、鍵盤の上の <span class="ui">−</span> と <span class="ui">+</span> でオクターブ単位に移動します。</li>
+<li><strong>タッチを調整する:</strong> 鍵盤の上に 3 つのダイヤルがあります。<span class="ui">Strike</span> は画面鍵盤の打鍵の強さ、<span class="ui">Sustain</span> は音の伸び、<span class="ui">Sensitivity</span> は指の押し込みで音程が変わる量です。ダイヤルをダブルタップすると初期値に戻ります。</li>
+<li><strong>指の押し込み:</strong> 実際のクラヴィコードと同じく、押さえている鍵をさらに押し込むと音程がわずかに上がります。画面では、押さえている鍵の上で指を上下に滑らせます。</li>
+<li><strong>楽器を選ぶ:</strong> 画面上部の楽器名をタップすると <span class="ui">Instruments</span> が開きます。<strong>Original</strong> と <strong>Hubert</strong>（アンスバッハ、1782 年）は無料で演奏できます。<span class="ui">▶</span> で 5 機種すべての短い試聴ができます。</li>
 </ul>
 </section>
 <section>
-<h2>外部 MIDI 鍵盤で弾く</h2>
-<p>USB または Bluetooth MIDI 鍵盤をつないでアプリを開くと、利用できる MIDI 入力を自動で開きます。発音範囲は C2〜C6（MIDI 36〜84）です。</p>
+<h2>外部 MIDI 鍵盤</h2>
+<p>USB または Bluetooth の MIDI 鍵盤をつないで Bebung を開くと、自動で接続されます。認識されない場合は、<span class="ui">Settings</span>（歯車アイコン）の <span class="ui">MIDI Input</span> で <span class="ui">Rescan devices</span> をタップしてください。</p>
 <ul>
-<li><strong>自動（AT）：</strong>初期設定です。チャンネルアフタータッチ対応の鍵盤で和音を押し込むと、現在押さえている最高音に自動で押し込みがかかります。内声を揺らしたいときは画面上の音名をタップして対象を選べます。</li>
-<li><strong>入力の確認と切り替え：</strong>右上の歯車（<span class="ui">演奏設定</span>）でポート名、受信チャンネル、打鍵の強さ、AT の受信値を確認できます。<span class="ui">鍵別 AT</span>、<span class="ui">ホイール（CC1）</span>、<span class="ui">画面の縦移動</span> も選べます。</li>
-<li><strong>USB 接続時に本体から音を出す：</strong>音声機能を持つ USB 鍵盤で <span class="ui">USB に出力中</span> と出たときは、隣の <span class="ui">本体で聴く</span>（または演奏設定の音声出力で <span class="ui">本体スピーカー</span>）を選ぶと iPhone・iPad 本体から音が出ます。</li>
+<li><strong>機器とチャンネル:</strong> <span class="ui">MIDI Input</span> の <span class="ui">Device</span> と <span class="ui">Channel</span> で選べます。初期設定は <span class="ui">All Inputs</span>・<span class="ui">All</span>（すべての入力とチャンネル）です。</li>
+<li><strong>押し込みの入力（Pressure）:</strong> <span class="ui">Auto (AT)</span>、<span class="ui">Channel AT</span>、<span class="ui">Poly AT</span>、<span class="ui">Wheel (CC1)</span>、<span class="ui">Touch</span>（画面上の光っている鍵を指で滑らせる）から選べます。チャンネルアフタータッチやホイールでは、押さえている中で一番高い音が反応します。画面で別の押さえている鍵をタップすると、その音に切り替わります。</li>
+<li><strong>USB 鍵盤をつなぐと音が出ない:</strong> オーディオインターフェースを兼ねる USB 鍵盤では、出力がそちらに切り替わることがあります。<span class="ui">Settings</span> → <span class="ui">Audio Output</span> で <span class="ui">Built-in Speaker</span> を選んでください。</li>
+<li><strong>音が止まらない:</strong> <span class="ui">Settings</span> の <span class="ui">All Notes Off</span> をタップしてください。</li>
 </ul>
 </section>
 <section>
-<h2>Bebung Pro の購入と復元</h2>
-<p>Original と Hubert の演奏、全49鍵の画面鍵盤、和音保持、お手本、A4＝415／440 Hz の切り替え、外部 MIDI 演奏は時間制限なく無料で使えます。</p>
-<p>買い切りのアプリ内購入 <strong>Bebung Pro</strong> で次の機能が加わります（定期購入はありません）。</p>
+<h2>Bebung Pro と購入の復元</h2>
+<p>Original と Hubert、画面鍵盤、外部 MIDI での演奏、A4 = 415 / 440 Hz の調律は、時間制限なしで無料で使えます。</p>
+<p><strong>Bebung Pro</strong> は任意の買い切り購入です。次の機能が使えるようになります。</p>
 <ul>
-<li><strong>Hass</strong>（1761）、<strong>Schiedmayer</strong>（1791）、<strong>Lindholm</strong>（1790年代）を含む全5台の演奏</li>
-<li>基準音 A4＝392〜466 Hz の 1 Hz 刻み調整</li>
-<li>弦長・弦径・押し込み・減衰・響板、胴の寸法と材質、タンジェント・駒・追加フレームの編集、A/B 比較試聴、弦表 CSV の書き出し（<span class="ui">音作り</span>）</li>
-<li>自作音色の端末内への保存・呼び出し・削除</li>
-<li>金属枠および木胴・響板を含む連成組立の <span class="ui">構造解析</span>（変形・応力・固有振動モード）と CSV 書き出し</li>
+<li>5 機種すべての演奏（<strong>Hass</strong>：ハンブルク 1761 年、<strong>Schiedmayer</strong>：エアランゲン 1791 年、<strong>Lindholm</strong>：ストックホルム 1790 年代 を追加）</li>
+<li>A4 = 392〜466 Hz を 1 Hz 単位で調律</li>
+<li><span class="ui">Edit</span>：<span class="ui">Voicing</span> で弦・タンジェント・減衰・響板を、<span class="ui">Case &amp; Parts</span> と <span class="ui">Dimensions</span> で筐体を調整。標準の筐体との聴き比べ、<span class="ui">Structural Analysis</span>（構造解析）の表示、弦と筐体のデータの CSV 書き出し</li>
+<li><span class="ui">Save Sound</span> で自分の楽器を <span class="ui">My Sounds</span> に保存（この端末内）</li>
 </ul>
-<p>購入済みの方が再インストールや別の端末で利用権を復元する場合は、同じ Apple Account でサインインした状態で歯車（<span class="ui">演奏設定</span>）→ <strong>Bebung Pro</strong> → <span class="ui">購入を復元</span> をタップしてください。自作音色は作成した端末内に保存されます。</p>
+<p>同じ Apple アカウントで購入済みの場合は、<span class="ui">Settings</span> → <span class="ui">Bebung Pro</span> で <span class="ui">Restore Purchases</span> をタップしてください。保存した音は、作成した端末にのみ保存されます。</p>
 </section>
 <section>
 <h2>お問い合わせ</h2>
