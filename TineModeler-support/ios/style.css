@@ -19,3 +19,6 @@ summary{cursor:pointer;padding:.52em 0;font-weight:580}
 summary::marker{color:var(--amber)}
 footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule)}
 small{color:var(--dim)}
+.demo{display:block;margin:1.4em 0;font-weight:600}
+.demo img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule);margin-bottom:.4em}
+.demo:hover img{border-color:var(--amber)}
