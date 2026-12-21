@@ -323,6 +323,7 @@
 </section>
 <section id="icloud-import" aria-labelledby="icloud-import-title">
 <h2 id="icloud-import-title">從 iPhone 的 LINE 匯入</h2>
+<p class="note" id="icloud-sync-note"><strong>備份可能不會同步到 Mac：</strong>在部分 Mac 上，即使 iPhone 與 iCloud 設定正確，macOS 也不會同步 LINE 的備份。此時 ChatArchive 無法從 iCloud 匯入。原因仍在調查中，目前沒有已確認的解決方法。購買前，請先在 LINE 完成備份，再於 Mac 的「終端機」執行 <code>ls ~/Library/Mobile\ Documents/iCloud~com~linecorp~line</code>。如果沒有列出以 <code>Data-</code> 開頭的資料夾，表示備份尚未傳到 Mac。</p>
 <h3>1. 在 iPhone 的 LINE 備份聊天記錄</h3>
 <p>在 LINE 中點選「主頁」→ 設定（齒輪）→「聊天備份」→「立即備份」。同時開啟「自動備份」，隨時都能匯入最新的記錄。需要在 iPhone 的「設定」→（你的名稱）→ iCloud → iCloud 雲碟 中開啟 LINE。手機端的最新步驟，也請參考 <a href="https://help.line.me/line/ios/?contentId=20023473&amp;lang=zh-Hant">LINE 官方的備份說明</a>。</p>
 <h3>2. 在 Mac 上開啟 iCloud 雲碟</h3>
@@ -430,6 +431,7 @@
 </section>
 <section id="troubleshooting" aria-labelledby="troubleshooting-title">
 <h2 id="troubleshooting-title">疑難排解與支援</h2>
+<p>找不到 iCloud 備份時，也請參閱<a href="#icloud-sync-note">備份未同步到 Mac 的說明</a>。</p>
 <div class="table-wrap" role="region" aria-labelledby="troubleshooting-table" tabindex="0"><table><caption id="troubleshooting-table">症狀與確認事項</caption><thead><tr><th scope="col">症狀</th><th scope="col">確認事項</th></tr></thead><tbody><tr><th scope="row">找不到 iCloud 備份</th><td>請確認 iPhone 的 LINE 已完成「立即備份」、iPhone 的 iCloud 雲碟中已開啟 LINE，且 Mac 已登入相同的 Apple ID 並開啟 iCloud 雲碟。只有整機備份是不夠的。</td></tr><tr><th scope="row">下載或解壓縮失敗</th><td>請確認網路連線與可用空間，稍候片刻後再次匯入。</td></tr><tr><th scope="row">出現「請選擇要使用的備份資料夾」</th><td>iCloud 中出現了另一個 <code>Data-*</code> 資料夾。請選擇你自己帳號的備份。在你選擇之前，自動匯入會維持暫停。</td></tr><tr><th scope="row">每日自動匯入沒有執行</th><td>請確認已在「自動化與 AI」中開啟、已在「登入項目」中允許，且授權已啟用。也請確認「上次同步」的結果與 iPhone 上的備份時間。開始時間最多可能比設定時間晚約一小時。</td></tr><tr><th scope="row">AI App 中沒有出現 chatarchive</th><td>請參閱〈<a href="#ai-mcp">AI 助理連動（MCP）設定方法</a>〉中的疑難排解。</td></tr><tr><th scope="row">較舊的訊息似乎不見了</th><td>請使用「載入更多訊息」，並確認備份涵蓋的期間。備份中沒有的記錄，再次匯入也無法復原。</td></tr><tr><th scope="row">搜尋不到任何結果</th><td>請按下 Return 並嘗試其他詞語。請注意結果上限為 100 筆，且搜尋是以完整單字與前綴比對。</td></tr><tr><th scope="row">匯出一直處於鎖定狀態</th><td>請確認授權是否已啟用。若只要匯出單一聊天，請明確選擇「選定的聊天」。</td></tr></tbody></table></div><p>請來信 <a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a>，並附上 ChatArchive 版本、macOS 版本、使用的 AI App、完整的錯誤訊息，以及簡短的重現步驟。</p><p>請勿傳送聊天資料庫、備份 ZIP 檔、授權碼或私人截圖。若需要提供範例，請移除名字、訊息內容、含個人資訊的路徑與憑證。</p>
 </section>
 <section id="mac-import" aria-labelledby="mac-import-title">
