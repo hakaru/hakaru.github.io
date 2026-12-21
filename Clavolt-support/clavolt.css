@@ -1,0 +1,61 @@
+:root {
+  color-scheme: dark;
+  --ink: #f7ecd0;
+  --paper: #151514;
+  --brass: #ff6f28;
+  --mint: #f2c48d;
+  --line: #3a3833;
+  --panel: #22211e;
+  font: 100%/1.72 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: 1.4rem }
+body { margin: 0; color: var(--ink); background: var(--paper) }
+a { color: var(--mint); text-underline-offset: .3em; text-decoration-thickness: 1px }
+a:hover, a:focus-visible { color: var(--brass) }
+header, main, footer { width: min(100% - 2.5rem, 50rem); margin: auto }
+header, nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.4rem }
+header, footer { justify-content: space-between; font-size: .93rem }
+header { padding-block: .85rem; border-bottom: 1px solid var(--line) }
+header a, footer a { display: inline-block; padding-block: .55rem }
+.brand { font: bold 1.95rem Georgia, serif; text-decoration: none; color: var(--brass); letter-spacing: -.01em }
+nav [aria-current] { text-decoration: none; color: var(--ink) }
+.lang { border-inline-start: 1px solid var(--line); padding-left: 1.2rem }
+.hero { display: flow-root; padding-block: clamp(2rem, 6vw, 4rem) 2.1rem }
+.mark { float: right; width: clamp(6rem, 16vw, 8rem); height: auto; margin: .25rem 0 1.25rem 1.25rem; border-radius: 22%; box-shadow: 0 1rem 1.6rem #0006 }
+h1, h2, h3, p, ul, ol, figure { margin: 0 }
+h1, h2 { font-family: Georgia, "Hiragino Mincho ProN", serif; line-height: 1.24; text-wrap: balance }
+h1 { font-size: clamp(2.15rem, 6.4vw, 3.45rem); letter-spacing: -.02em }
+h2 { font-size: clamp(1.38rem, 4vw, 1.82rem); margin-bottom: .95rem }
+h3 { font-size: 1.06rem; color: var(--ink); margin-top: 1.25rem; margin-bottom: .4rem }
+p, ol, ul { color: #e4ddcc; max-width: 72ch; text-wrap: pretty }
+p + p, p + ul, p + ol, ul + p, ol + p { margin-top: .85rem }
+ul, ol { padding-inline-start: 1.35rem }
+li { margin-block: .44rem; padding-inline-start: .25rem }
+li::marker, strong { color: var(--brass) }
+.eyebrow { color: var(--brass); font-size: .8rem; font-weight: 700; letter-spacing: .13em; margin-bottom: .75rem; text-transform: uppercase }
+.hero p:last-child { margin-top: 1.05rem; font-size: 1.1rem; max-width: 62ch }
+section, footer { border-top: 1px solid var(--line); padding-block: 1.9rem }
+figure { margin-block: .15rem 2.2rem; background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: 1.35rem clamp(.9rem, 4.5vw, 2.2rem) 1.15rem }
+.strings { display: grid; gap: .62rem; font-variant-numeric: tabular-nums }
+.course { display: grid; grid-template-columns: 3.2rem 1fr 4.4rem; align-items: center; gap: .8rem; font-size: .92rem }
+.course b { font-weight: 600; color: var(--mint) }
+.course.active b, .course.active span { color: var(--brass) }
+.wire { height: 2px; background: linear-gradient(90deg, #b38a5c, var(--mint)); border-radius: 2px }
+.course.active .wire { height: 3px; background: linear-gradient(90deg, #c24a12, var(--brass)); box-shadow: 0 0 .65rem #ff6f2870 }
+.course span { text-align: right; color: var(--mint) }
+figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; margin-top: 1.1rem; gap: .25rem 1rem; font-size: .9rem; color: #c4bba6 }
+code, .ui { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; color: var(--ink); background: #2c2a26; padding: .12em .42em; border-radius: .32rem }
+footer { color: #ada593; padding-bottom: 2.2rem }
+:lang(ja) { line-break: strict }
+@media (max-width: 43rem) {
+  .mark { display: block; float: none; margin: 0 0 1.2rem; width: 5.25rem }
+}
+@media (max-width: 36rem) {
+  header { gap: .2rem .7rem }
+  nav { gap: .25rem .85rem; font-size: .85rem }
+  .lang { padding-left: .85rem }
+  .hero p:last-child { font-size: 1rem }
+  figcaption { font-size: .84rem }
+  h1 { overflow-wrap: anywhere }
+}

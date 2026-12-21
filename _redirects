@@ -39,3 +39,5 @@
 /tonalarc-support             /TonalArc-support/                 301
 /bebung-support/*             /Bebung-support/:splat             301
 /bebung-support               /Bebung-support/                   301
+/clavolt-support/*            /Clavolt-support/:splat            301
+/clavolt-support              /Clavolt-support/                  301
