@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klavelt サポート | hakaru</title>
+<meta name="description" content="iPhone・iPad で MIDI 鍵盤を接続して演奏する方法と、音が出ないときの確認手順。">
+<link rel="canonical" href="https://hakaru.net/Klavelt-support/index-ja">
+<link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/index-ja">
+<link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/">
+<link rel="alternate" hreflang="x-default" href="https://hakaru.net/Klavelt-support/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="メイン">
+<a class="brand" href="index-ja"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>KLAVELT</a>
+<div class="links"><a href="index-ja" aria-current="page">サポート</a><a href="privacy-ja">プライバシー</a><a href="./" lang="en" hreflang="en">English</a></div>
+</nav>
+<main>
+<header>
+<svg aria-hidden="true" viewBox="0 0 280 140" fill="none" stroke="#56efda" stroke-width=".8"><path d="M0 58 C90 -55 128 210 280 30"/><path d="M0 59 C90 -50 128 204 280 32"/><path d="M0 60 C90 -45 128 198 280 34"/><path d="M0 61 C90 -40 128 192 280 36"/><path d="M0 62 C90 -35 128 186 280 38"/><path d="M0 63 C90 -30 128 180 280 40"/><path d="M0 64 C90 -25 128 174 280 42"/><path d="M0 65 C90 -20 128 168 280 44"/><path d="M0 66 C90 -15 128 162 280 46"/><path d="M0 67 C90 -10 128 156 280 48"/><path d="M0 68 C90 -5 128 150 280 50"/><path d="M0 69 C90 0 128 144 280 52"/><path d="M0 70 C90 5 128 138 280 54"/><path d="M0 71 C90 10 128 132 280 56"/><path d="M0 72 C90 15 128 126 280 58"/><path d="M0 73 C90 20 128 120 280 60"/><path d="M0 74 C90 25 128 114 280 62"/><path d="M0 75 C90 30 128 108 280 64"/><path d="M0 76 C90 35 128 102 280 66"/><path d="M0 77 C90 40 128 96 280 68"/><path d="M0 78 C90 45 128 90 280 70"/><path d="M0 79 C90 50 128 84 280 72"/></svg>
+<small>KLAVELT / SUPPORT</small>
+<h1>Klavelt サポート</h1>
+<p>iPhone・iPad 用のステージピアノ</p>
+</header>
+<aside><h2>最初の音を出す</h2>
+<ol><li>端末を横向きにし、Klavelt を開きます。音量を下げてから、画面下の鍵盤を弾いて音量を調整します。</li>
+<li>MIDI 鍵盤を接続し、画面上部の <strong>MIDI</strong> をタップします。</li>
+<li><strong>All keyboards (Auto)</strong> と <strong>Omni</strong> を選びます。外部鍵盤を弾いて、画面の VEL が変化するか確認してください。</li></ol></aside>
+<h2>よくある質問</h2>
+<details><summary>音が出ないときは？</summary>
+<p>まず画面鍵盤を弾いてください。音が出たら、MIDI メニューで鍵盤名と送信チャンネルを確認します。画面鍵盤でも鳴らない場合は、表示中の出力先、端末の音量、LEVEL を確認してください。出力機器を外した後に Resume が表示されたら、出力先を確認してからタップします。</p></details>
+<details><summary>鍵盤を1台だけ使うには？</summary>
+<p>MIDI Input で鍵盤名を選び、Channel で送信側と同じ番号を選びます。Omni は全チャンネルを受け取ります。ほかのアプリやネットワークからの入力は自動選択の対象外なので、使う場合は一覧で選んでください。</p></details>
+<details><summary>弱く弾くと音が出ないときは？</summary>
+<p>Touch を開き、普段の弱い音と強い音を弾きます。鍵盤の測定欄で Use this range をタップし、Output range の下限を 2 以上にして試してください。弾き心地は Velocity Curve で調整できます。</p></details>
+<details><summary>ハーフペダルを調整するには？</summary>
+<p>Touch のペダル測定欄でペダルを奥まで踏んでから離し、Use this range をタップします。SUS の値が途中でも変化するか確認してください。オンとオフの2値しか送らないペダルでは、踏み込みの深さを判別できません。</p></details>
+<details><summary>Original、Dry、Model の違いは？</summary>
+<p>Original は音源のペダル共鳴を使います。Dry はその共鳴を切り、Model は押鍵とペダルに応じて88鍵の弦共鳴を加えます。Model で RESONANCE を上下にドラッグすると共鳴量が、HALF PEDAL では踏み込み途中の響き方が変わります。切り替えると発音中の音が止まるので、フレーズの合間に試してください。</p></details>
+<details><summary>音が途切れるときは？</summary>
+<p>DSP をタップして Reset peak and misses を押し、音が途切れた箇所をもう一度弾きます。Missed deadlines が増えたら、演奏を止めて Dry に切り替えたり、Reverb をオフにしたりして、同じ箇所を比べてください。</p></details>
+<aside class="contact"><h2>お問い合わせ</h2>
+<p>端末の機種、OS と Klavelt のバージョン、鍵盤の機種、接続方法、症状が出る手順をお知らせください。画面写真を添付する場合は個人情報を隠してください。</p>
+<a href="mailto:hakaruapps-contact@hakaru.net?subject=Klavelt">hakaruapps-contact@hakaru.net</a></aside>
+</main>
+<footer><a href="/index-ja">© 2026 hakaru Apps</a><a href="privacy-ja">プライバシーポリシー</a><a href="/tokushoho">特定商取引法に基づく表記</a></footer>
+</body>
+</html>

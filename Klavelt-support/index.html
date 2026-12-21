@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klavelt Support | hakaru</title>
+<meta name="description" content="Connect a MIDI keyboard, adjust pedal response and troubleshoot audio on iPhone and iPad.">
+<link rel="canonical" href="https://hakaru.net/Klavelt-support/">
+<link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/index-ja">
+<link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/">
+<link rel="alternate" hreflang="x-default" href="https://hakaru.net/Klavelt-support/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main">
+<a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>KLAVELT</a>
+<div class="links"><a href="./" aria-current="page">Support</a><a href="privacy">Privacy</a><a href="index-ja" lang="ja" hreflang="ja">日本語</a></div>
+</nav>
+<main>
+<header>
+<svg aria-hidden="true" viewBox="0 0 280 140" fill="none" stroke="#56efda" stroke-width=".8"><path d="M0 58 C90 -55 128 210 280 30"/><path d="M0 59 C90 -50 128 204 280 32"/><path d="M0 60 C90 -45 128 198 280 34"/><path d="M0 61 C90 -40 128 192 280 36"/><path d="M0 62 C90 -35 128 186 280 38"/><path d="M0 63 C90 -30 128 180 280 40"/><path d="M0 64 C90 -25 128 174 280 42"/><path d="M0 65 C90 -20 128 168 280 44"/><path d="M0 66 C90 -15 128 162 280 46"/><path d="M0 67 C90 -10 128 156 280 48"/><path d="M0 68 C90 -5 128 150 280 50"/><path d="M0 69 C90 0 128 144 280 52"/><path d="M0 70 C90 5 128 138 280 54"/><path d="M0 71 C90 10 128 132 280 56"/><path d="M0 72 C90 15 128 126 280 58"/><path d="M0 73 C90 20 128 120 280 60"/><path d="M0 74 C90 25 128 114 280 62"/><path d="M0 75 C90 30 128 108 280 64"/><path d="M0 76 C90 35 128 102 280 66"/><path d="M0 77 C90 40 128 96 280 68"/><path d="M0 78 C90 45 128 90 280 70"/><path d="M0 79 C90 50 128 84 280 72"/></svg>
+<small>KLAVELT / SUPPORT</small>
+<h1>Klavelt Support</h1>
+<p>Stage piano for iPhone and iPad</p>
+</header>
+<aside><h2>Play your first note</h2>
+<ol><li>Open Klavelt in landscape. Start at low volume and adjust it while playing the on-screen keys.</li>
+<li>Connect your MIDI keyboard and tap <strong>MIDI</strong> at the top of the screen.</li>
+<li>Select <strong>All keyboards (Auto)</strong> and <strong>Omni</strong>. Play the external keyboard and check that VEL changes on screen.</li></ol></aside>
+<h2>Frequently asked questions</h2>
+<details><summary>Why can’t I hear the piano?</summary>
+<p>Try the on-screen keys first. If they work, check your keyboard and its transmit channel in the MIDI menu. If they’re silent too, check the displayed audio output, device volume and LEVEL. If Resume appears after you disconnect an audio device, check the new output before tapping it.</p></details>
+<details><summary>How do I listen to just one keyboard?</summary>
+<p>Select its name under MIDI Input. In Channel, choose the channel the keyboard transmits on. Omni listens on every channel. To receive MIDI from another app or a network session, select that input explicitly. Auto skips these sources.</p></details>
+<details><summary>Why do soft notes disappear?</summary>
+<p>Open Touch and play your usual soft and loud notes. Tap Use this range in the keyboard measurement section. Try setting the minimum Output range to 2 or higher. Adjust Velocity Curve to change how the piano responds.</p></details>
+<details><summary>How do I set up half-pedaling?</summary>
+<p>In the pedal measurement section of Touch, press the pedal fully and release it, then tap Use this range. Watch SUS while pressing slowly. A switch pedal that sends only on and off cannot report intermediate positions.</p></details>
+<details><summary>What changes between Original, Dry and Model?</summary>
+<p>Original uses the instrument’s pedal resonance. Dry turns it off. Model adds string resonance across 88 keys in response to held notes and pedal position. In Model, drag RESONANCE up or down to change the amount. HALF PEDAL changes how the strings respond between pedal positions. Switch modes between phrases because switching stops sounding notes.</p></details>
+<details><summary>What should I check if the sound breaks up?</summary>
+<p>Tap DSP, then Reset peak and misses. Play the same passage again. If Missed deadlines increases, stop playing, switch to Dry and try again. You can also turn off Reverb to check its effect on the audio load.</p></details>
+<aside class="contact"><h2>Contact support</h2>
+<p>Please include your device model, OS and Klavelt versions, keyboard model, connection method and steps to reproduce the issue. Hide personal information in any screenshots.</p>
+<a href="mailto:hakaruapps-contact@hakaru.net?subject=Klavelt">hakaruapps-contact@hakaru.net</a></aside>
+</main>
+<footer><a href="/">© 2026 hakaru Apps</a><a href="privacy">Privacy Policy</a><a href="/tokushoho">Legal information</a></footer>
+</body>
+</html>

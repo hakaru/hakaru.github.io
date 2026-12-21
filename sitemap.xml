@@ -4814,4 +4814,28 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://hakaru.net/ChatArchive-support/manual/th/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hakaru.net/ChatArchive-support/manual/en/" />
   </url>
+  <url>
+    <loc>https://hakaru.net/Klavelt-support/index-ja</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/index-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Klavelt-support/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/index-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Klavelt-support/privacy-ja</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/privacy-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/privacy"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Klavelt-support/privacy</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Klavelt-support/privacy-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Klavelt-support/privacy"/>
+  </url>
 </urlset>
