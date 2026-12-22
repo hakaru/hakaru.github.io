@@ -332,6 +332,11 @@
 <p>サイドバーの<strong>「LINE から読み込む」</strong>を開き、<strong>「読み込み開始」</strong>を押すと、iCloud のバックアップを自動で見つけて読み込みます。初回は数分かかることがあります。2 回目からは新しいメッセージだけを追加します。完了すると、トークとメッセージの件数が表示されます。</p>
 <p>読み込むのは iPhone 全体のバックアップではなく、LINE 専用の <code>archive.zip</code>（<code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/</code>）です。ChatArchive は最初に使ったバックアップフォルダ（<code>Data-*</code>）を記憶し、別アカウントの履歴が混ざらないようにします。記憶したフォルダが見つからない場合や、新しい <code>Data-*</code> フォルダが現れた場合は、自動取り込みを止めて、読み込み画面で<strong>「使用するバックアップフォルダを選んでください」</strong>と確認します。</p>
 <p>読み込み自体はライセンスなしで使えます。この経路では Mac 版 LINE は不要で、特別な権限も求めません。</p>
+
+<h3>取り込めないときは「診断」で確認する</h3>
+<p><strong>「iCloud バックアップを診断」</strong>を押すと、ダウンロードや取り込みを始めずに、この Mac から LINE のバックアップが見えるかを確認できます。「フォルダはあるが <code>Data-*</code> が無い（まだ一度も同期されていない）」「まだダウンロードされていない」「アクセスが拒否されている」などを切り分けられます。2.3.0 から利用できます。</p>
+<h3>バックアップ ZIP を直接読み込む</h3>
+<p>同期を待たずに取り込みたいときは、<strong>「バックアップZIPを選択…」</strong>から LINE の標準バックアップ（<code>archive.zip</code>）を直接選べます。既存の履歴に未登録のメッセージだけを<strong>「履歴に追加」</strong>し、新しいトークは AI 連携から除外、自動同期の設定は変えません。別の Mac で同期できている場合は、その <code>…/Data-*/Backup/archive.zip</code> をコピーして読み込めます。2.3.0 から利用できます。</p>
 </section>
 <section id="refresh" aria-labelledby="refresh-title">
 <h2 id="refresh-title">2 回目以降の読み込み：履歴は消えません</h2>

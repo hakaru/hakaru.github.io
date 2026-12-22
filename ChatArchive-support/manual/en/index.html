@@ -332,6 +332,11 @@
 <p>Open <strong>Import from LINE</strong> in the sidebar and press <strong>Start Import</strong>. ChatArchive finds your iCloud backup automatically. The first import can take a few minutes; later imports add only new messages. When it finishes, the number of chats and messages is shown.</p>
 <p>ChatArchive reads the LINE-specific <code>archive.zip</code> (<code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/</code>), not a whole-device iCloud backup. It remembers the backup folder (<code>Data-*</code>) it used first so that another account's history is never mixed in. If that folder disappears, or a new <code>Data-*</code> folder appears, the automatic import stops and the import screen asks you to <strong>Choose the backup folder to use</strong>.</p>
 <p>Importing does not require a license. This route does not need LINE for Mac and asks for no special permissions.</p>
+
+<h3>If import fails, check first</h3>
+<p>Press <strong>Check iCloud Backup</strong> to see whether this Mac can see LINE's backup, without starting any download or import. It tells apart cases such as “the folder exists but there is no <code>Data-*</code> yet (never synced),” “not downloaded yet,” and “access denied.” Available from 2.3.0.</p>
+<h3>Import a backup ZIP directly</h3>
+<p>When you don't want to wait for sync, use <strong>Choose Backup ZIP…</strong> to pick LINE's standard backup (<code>archive.zip</code>) yourself. It only <strong>adds to history</strong> the messages not already stored, keeps new chats out of the AI integration, and leaves auto-sync settings unchanged. If another Mac does sync the folder, copy its <code>…/Data-*/Backup/archive.zip</code> and load that. Available from 2.3.0.</p>
 </section>
 <section id="refresh" aria-labelledby="refresh-title">
 <h2 id="refresh-title">Importing again: your history is never deleted</h2>

@@ -332,6 +332,11 @@
 <p>開啟側邊欄的<strong>「從 LINE 匯入」</strong>，按下<strong>「開始匯入」</strong>，ChatArchive 會自動找到 iCloud 備份並匯入。第一次可能需要幾分鐘，之後只會加入新的訊息。完成後會顯示聊天數與訊息數。</p>
 <p>ChatArchive 讀取的是 LINE 專用的 <code>archive.zip</code>（<code>~/Library/Mobile Documents/iCloud~com~linecorp~line/Data-*/Backup/</code>），而不是整機的 iCloud 備份。為了避免混入其他帳號的記錄，它會記住第一次使用的備份資料夾（<code>Data-*</code>）。若該資料夾消失，或出現新的 <code>Data-*</code> 資料夾，自動匯入會暫停，匯入畫面會顯示<strong>「請選擇要使用的備份資料夾」</strong>。</p>
 <p>匯入不需要授權。這個方式不需要 Mac 版 LINE，也不會要求任何特殊權限。</p>
+
+<h3>匯入失敗時先「檢查」</h3>
+<p>按<strong>「檢查 iCloud 備份」</strong>可在不開始下載或匯入的情況下，確認這台 Mac 是否看得到 LINE 的備份。能區分「資料夾存在但沒有 <code>Data-*</code>（從未同步）」「尚未下載」「存取被拒」等情況。2.3.0 起提供。</p>
+<h3>直接讀取備份 ZIP</h3>
+<p>若不想等待同步，可用<strong>「選擇備份 ZIP…」</strong>自行選擇 LINE 的標準備份（<code>archive.zip</code>）。只會把尚未儲存的訊息<strong>「加入記錄」</strong>，新對話不納入 AI 整合，且不更動自動同步設定。若另一台 Mac 能正常同步該資料夾，可複製其 <code>…/Data-*/Backup/archive.zip</code> 再讀取。2.3.0 起提供。</p>
 </section>
 <section id="refresh" aria-labelledby="refresh-title">
 <h2 id="refresh-title">再次匯入：聊天記錄絕不刪除</h2>
