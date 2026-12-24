@@ -41,3 +41,5 @@
 /bebung-support               /Bebung-support/                   301
 /clavolt-support/*            /Clavolt-support/:splat            301
 /clavolt-support              /Clavolt-support/                  301
+/basslabpizzicato-support/*   /BassLabPizzicato-support/:splat    301
+/basslabpizzicato-support     /BassLabPizzicato-support/          301

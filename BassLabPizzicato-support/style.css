@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  --amber: #ffb569;
+  --ink: #fff4df;
+  --paper: #191613;
+  --muted: #d3c7b8;
+  --rule: #483b31;
+  font: 106.25%/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body { margin: 0 auto; width: min(100% - 40px, 810px); overflow-wrap: anywhere }
+a { color: var(--amber); text-underline-offset: .22em }
+a:hover, strong { color: var(--ink) }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 4px }
+nav, footer, .brand, .links, header { display: flex; align-items: center; gap: 0 1.2rem }
+nav, footer { justify-content: space-between; flex-wrap: wrap; padding: .9rem 0; font-size: .9rem }
+nav { border-bottom: 1px solid var(--rule) }
+nav a, footer a { padding: .55rem 0 }
+nav a { color: var(--muted); text-decoration: none }
+nav a[aria-current] { text-decoration: underline; color: var(--amber) }
+.brand { font: bold 1.2rem/1.2 Georgia, serif; color: var(--ink); gap: .65rem; letter-spacing: -.03em }
+.mark { display: flex; align-items: center; gap: 3px; transform: skew(-10deg); margin-left: 3px }
+.mark i { width: 4px; background: var(--amber); height: 18px; border-radius: 3px }
+.mark i:nth-child(2) { height: 28px }
+.mark i:nth-child(3) { height: 23px }
+.mark i:last-child { height: 13px }
+header { gap: clamp(1rem, 4vw, 2rem); padding: clamp(2rem, 6vw, 3.6rem) 0 }
+header img { width: clamp(74px, 18vw, 142px); height: auto; border-radius: 22%; box-shadow: 0 8px 26px #0005 }
+small { font: bold .72rem/1.5 ui-monospace, monospace; letter-spacing: .08em; color: var(--amber); text-transform: uppercase }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.035em; text-wrap: balance }
+h1 { font-size: clamp(1.85rem, 6vw, 3.7rem); line-height: 1.08; margin: .15em 0 }
+h2 { font-size: 1.55rem; line-height: 1.24; margin: 1.55em 0 .55em }
+p, li { margin: .55em 0; color: var(--muted) }
+header p { margin: .4rem 0 0 }
+.lead { font-size: 1.13rem; color: var(--ink); padding: 1.3rem 0; margin: 0; border-block: 1px solid var(--rule) }
+aside { padding: clamp(1rem, 4vw, 1.8rem); background: #29221c; border-radius: .7rem; border: 1px solid var(--rule) }
+aside h2 { margin-top: 0 }
+ol { padding-left: 1.45rem; margin: 0 }
+li { padding-left: .35rem }
+li:last-child { margin-bottom: 0 }
+li::marker { color: var(--amber); font-weight: bold }
+details { border-top: 1px solid var(--rule) }
+summary { cursor: pointer; padding: 1rem 1.8rem 1rem 0; font-weight: 650; position: relative; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary::after { position: absolute; right: 4px; content: "+"; color: var(--amber); font-size: 1.25em; line-height: 1.25 }
+details[open] summary::after { content: "−" }
+details[open] summary { color: var(--amber) }
+details p { margin: 0 0 1.3rem }
+.contact { margin-top: 2rem }
+.contact a { font-weight: 600 }
+footer { margin: 2.5rem 0 1.2rem; border-top: 1px solid var(--rule) }
+footer a { color: var(--muted) }
+@media (max-width: 540px) {
+  nav { padding: .7rem 0 .3rem; flex-direction: column; align-items: start }
+  header { padding-block: 1.6rem }
+  header p { font-size: .9rem }
+  small { font-size: .67rem }
+  .contact a { font-size: .9rem }
+}
+@media print {
+  :root { color-scheme: light; --paper: white; --muted: black; --ink: black; --amber: black }
+  aside { background: white }
+}
