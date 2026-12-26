@@ -4846,4 +4846,28 @@
     <loc>https://hakaru.net/BassLabPizzicato-support/privacy</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
+  <url>
+    <loc>https://hakaru.net/Clavolt-support/index-ja</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Clavolt-support/index-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Clavolt-support/"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Clavolt-support/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Clavolt-support/index-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Clavolt-support/"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Clavolt-support/privacy-ja</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Clavolt-support/privacy-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Clavolt-support/privacy"/>
+  </url>
+  <url>
+    <loc>https://hakaru.net/Clavolt-support/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hakaru.net/Clavolt-support/privacy-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hakaru.net/Clavolt-support/privacy"/>
+  </url>
 </urlset>
