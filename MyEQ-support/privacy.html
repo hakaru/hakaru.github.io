@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>MyEQ Privacy Policy | hakaru</title>
-    <meta name="description" content="MyEQ privacy policy. No data collection; audio is processed entirely on your Mac and is never stored or transmitted.">
+    <meta name="description" content="MyEQ processes audio entirely on your Mac. Sharing usage statistics is optional.">
     <meta property="og:type" content="website">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N0830V28FD"></script>
     <script>
@@ -669,56 +669,32 @@ body {
         
         <div class="content">
             <h2>Privacy Policy</h2>
-            <p class="last-updated">Last updated: August 17, 2026</p>
-
-            <p>MyEQ (the "App") is designed with your privacy as the first priority. This privacy policy explains how the App handles data.</p>
-
-            <h3>1. Information We Collect</h3>
-            <p>MyEQ collects no personal information.</p>
-            <ul>
-                <li>It does not collect user identifiers, contact details, or location data</li>
-                <li>It performs no analytics collection</li>
-                <li>It sends no automatic crash reports</li>
-                <li>It uses no advertising identifiers and performs no user tracking</li>
-            </ul>
-
-            <h3>2. How Audio Is Handled</h3>
+            <p class="last-updated">Last updated December 31, 2026</p>
+            <h3>Usage statistics</h3>
+            <p>MyEQ uses Google Analytics for Firebase to count active users and understand how often people use the app. In version 0.4.0 and later, MyEQ asks before starting collection. If you choose Allow, sharing stays on until you turn it off. Choosing Don’t Allow keeps it off without limiting any features. Versions through 0.3.1 do not include Analytics. To stop collecting new usage statistics, click the waveform icon in the menu bar, open <strong>Settings…</strong> and switch off <strong>Share usage statistics</strong>. This takes effect immediately and stays off across launches until you switch it back on. Turning it off does not delete data already sent. You can use the equalizer with sharing off.</p>
+            <p>When sharing is on, the Firebase SDK sends Google an app instance identifier, app launch and engagement events, session information, and technical details such as app version, device model, language and operating system. Google may derive an approximate region from the network connection. MyEQ does not send audio, output device names or identifiers, EQ settings or preset names to Analytics. MyEQ does not set an account ID for Analytics or enable advertising features.</p>
+            <h3>How Audio Is Handled</h3>
             <p>MyEQ applies an equalizer to system audio. To do this it captures the system's audio output using the Core Audio Taps API provided by macOS.</p>
             <ul>
-                <li>Captured audio is processed <strong>in real time, entirely on your Mac</strong></li>
-                <li>Audio is <strong>never stored</strong>. MyEQ writes no audio files and keeps no recordings, temporary or otherwise</li>
-                <li>Audio is <strong>never transmitted</strong>. Nothing is sent to any server, and nothing is shared with third parties</li>
-                <li>Processing happens only while the app is running, and stops when you quit it</li>
+            <li>Captured audio is processed <strong>in real time, entirely on your Mac</strong></li>
+            <li>Audio is <strong>never stored</strong>. MyEQ writes no audio files and keeps no recordings, temporary or otherwise</li>
+            <li>Audio is <strong>never transmitted</strong> to a server or third party</li>
+            <li>Processing happens only while the app is running, and stops when you quit it</li>
             </ul>
-
-            <h3>3. Network Communication</h3>
-            <p>MyEQ performs no network communication. All processing is completed locally on your Mac.</p>
-
-            <h3>4. Settings We Store</h3>
-            <p>MyEQ stores only the presets you assign to output devices, inside the application container on your Mac. The stored fields are:</p>
-            <ul>
-                <li>The output device identifier (device UID)</li>
-                <li>The output device name</li>
-                <li>The identifier of the assigned preset</li>
-                <li>The time the assignment was last updated</li>
-            </ul>
-            <p>These remain on your Mac and are never transmitted. Application settings such as whether audio processing is enabled are not persisted; MyEQ starts from its defaults each time it launches.</p>
-
-            <h3>5. Permissions</h3>
+            <h3>Data on your Mac</h3>
+            <p>MyEQ stores your usage statistics preference, custom EQ presets and output assignments locally. An assignment includes the device identifier, device name, assigned preset identifier and date of the last update. When enabled, Firebase also stores identifiers and queued events on your Mac. The audio processing switch resets to its default each time MyEQ launches.</p>
+            <h3>Permissions</h3>
             <p>MyEQ requires permission to record system audio. This is required in order to apply an equalizer to the system's audio, and it is used for no other purpose.</p>
             <p>You can revoke this permission at any time. Open System Settings, then go to Privacy &amp; Security → Screen &amp; System Audio Recording, and turn off the entry for MyEQ. When the permission is revoked, MyEQ stops processing audio.</p>
-
-            <h3>6. Third Parties</h3>
-            <p>MyEQ shares no information with third parties. It embeds no analytics services, advertising networks, or crash reporting services.</p>
-
-            <h3>7. Children's Privacy</h3>
-            <p>MyEQ can be used by people of any age, and it collects no information from users of any age.</p>
-
-            <h3>8. Changes to This Policy</h3>
-            <p>This policy may be updated as needed. When it changes, the "Last updated" date above is revised.</p>
-
-            <h3>9. Contact</h3>
-            <p>If you have questions about privacy, please contact <a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a>.</p>
+            <h3>Analytics provider</h3>
+            <p>Google processes usage statistics through Firebase. See <a href="https://support.google.com/firebase/answer/6318039?hl=en">Google’s description of the data collected</a> and <a href="https://policies.google.com/privacy?hl=en">Google’s privacy policy</a>.</p>
+            <h3>Retention and deletion</h3>
+            <p>Google Analytics is configured to keep event data for two months and user-level data for 14 months after the last activity. New activity resets the user-level retention period. Aggregate reports may remain available longer. Firebase also processes technical diagnostics about the operation of its services. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+            <p>You can stop sharing at any time in Settings. To ask for deletion of previously sent data, contact us below. We do not associate usage statistics with an account or email address, so we may be unable to locate your data by name or email alone. Please do not send audio or passwords.</p>
+            <h3>Changes to This Policy</h3>
+            <p>This policy may be updated as needed. When it changes, the "Last updated" date above is revised. The revision history is available in the project's commit log.</p>
+            <h3>Contact</h3>
+            <p><a href="mailto:hakaruapps-contact@hakaru.net">hakaruapps-contact@hakaru.net</a></p>
         </div>
         <footer>
             <p>&copy; 2026 hakaru. All rights reserved.</p>
