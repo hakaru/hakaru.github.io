@@ -446,29 +446,72 @@ body {
         </div>
         
         <div class="content">
-            <p class="meta-info">最終更新日 / Last updated: 2026-12-31 &nbsp;|&nbsp; 連絡先 / Contact: <a href="mailto:support@hakaru.net">support@hakaru.net</a></p>
+            <p class="meta-info">最終更新日 / Last updated: 2027-01-01 &nbsp;|&nbsp; 連絡先 / Contact: <a href="mailto:support@hakaru.net">support@hakaru.net</a></p>
 
             <h2>日本語</h2>
 
             <h3>1. 収集する情報</h3>
-            <p>1.1.0 以降のアプリ本体では、初回に許可した場合のみ利用統計を送信します。利用者数と利用頻度の把握のため、Google Analytics for Firebase が起動、セッション、インストール識別子、端末・アプリ情報、おおよその地域、技術的な診断情報を処理します。広告やトラッキングには使いません。1.0.1 以前と AUv3 拡張には利用統計の機能はありません。</p>
 
-            <h3>2. 端末内での通信（Bluetooth MIDI）</h3>
-            <p>本アプリは、MIDIコントローラ機能を提供するため、Bluetooth MIDI デバイスの <strong>検出・接続</strong>に Bluetooth を使用します。<br>
-            Bluetooth通信は <strong>ユーザー端末と接続先デバイス間で完結</strong>し、開発者が当該データを受領・保存・解析することはありません。</p>
-            <p>※Bluetooth MIDI 等を利用する場合、iOS/iPadOS の仕様により Bluetooth へのアクセス許可を求めることがあります。これは <strong>機器接続のため</strong>であり、ユーザー情報の収集や追跡を目的としません。</p>
+            <p><strong>simpleMIDIController</strong> の利用にアカウントは必要なく、氏名・連絡先・位置情報の入力も求めません。設定やMIDIデータを開発者に送信することはありません。利用統計は、許可した場合だけ送信します（「4. 利用統計」）。<br>
+            広告SDKは使用しません。他社のアプリやWebサイトをまたいだ追跡や、データの販売も行いません。</p>
+
+            <p>MyApps または PRO を含むバージョンでは、利用者の操作に応じて Google や Apple のサービスに接続します。詳しくは「5. MyApps と外部サービス」「6. PRO の購入」をご覧ください。</p>
+
+            <h3>2. MIDI通信とBluetooth</h3>
+
+            <p>本アプリは、仮想MIDI、Bluetooth MIDI、USB MIDI で接続したアプリや機器とMIDIメッセージを送受信します。MIDI 2.0 Property Exchange に対応した機器とは、パラメータ名や音色名などの情報もやり取りします。開発者がこれらのデータを受け取ることはありません。</p>
+
+            <p>Bluetooth は MIDI 機器の検出と接続にだけ使用します。そのため、iOS/iPadOS が Bluetooth へのアクセス許可を求めることがあります。</p>
+
+            <p>MIDI Learn を含むバージョンでは、割り当て先を選ぶと、有効なCCを受信するか、キャンセルまたは画面を閉じるまで、選択したMIDI入力を受信します。割り当てたCC番号は端末内の設定に保存します。</p>
 
             <h3>3. 端末内のデータ保存</h3>
-            <p>コントローラーの設定とプリセットは端末に保存します。MIDI メッセージ、接続機器名、プリセットは利用統計に含めません。許可時には Firebase も識別子やイベントを端末に保存します。</p>
 
-            <h3>4. 第三者提供</h3>
-            <p>「設定」→「プライバシー」で「利用統計を送信する」をオフにすると、新たな収集が止まります。すべての機能を引き続き使えます。送信済みデータは自動で削除されません。Google アナリティクスの保存期間はイベントが2か月、利用者単位のデータが最後の利用から14か月です。集計済みのレポートはさらに長く残る場合があります。削除のご相談は上記メールで承ります。メールアドレスだけでは該当するインストールを特定できない場合があります。 <a href="https://policies.google.com/privacy?hl=ja">Google</a> · <a href="https://firebase.google.com/support/privacy?hl=ja">Firebase</a></p>
+            <p>次の情報を端末内に保存します。これらの内容を開発者に送信することはありません。</p>
 
-            <h3>5. お問い合わせ（ユーザーが送信する情報）</h3>
+            <ul>
+                <li>CC番号、名前、MIDIチャンネルなどの設定</li>
+                <li>プリセット、XYパッドの割り当て、プログラムボタン、出力先の設定</li>
+                <li>MIDIの接続とメッセージに関する診断ログ</li>
+            </ul>
+
+            <p>利用統計を許可した場合や MyApps の一覧を更新した場合は、Firebase も識別子などを端末内に保存します。</p>
+
+            <h3>4. 利用統計（任意）</h3>
+
+            <p>1.1.0 以降のアプリ本体では、初回起動時に許可した場合だけ利用統計を送信します。利用者数と利用頻度の把握のため、Google Analytics for Firebase が起動、セッション、インストール識別子、端末・アプリ情報、おおよその地域、技術的な診断情報を処理します。広告やトラッキングには使いません。MIDIメッセージ、接続機器名、プリセットは含めません。1.0.1 以前と AUv3 拡張には利用統計の機能はありません。</p>
+
+            <p>「設定」→「プライバシー」で「利用統計を送信する」をオフにすると、新たな収集が止まります。すべての機能を引き続き使えます。送信済みのデータは自動で削除されません。Google アナリティクスの保存期間は、イベントが2か月、利用者単位のデータが最後の利用から14か月です。集計済みのレポートはさらに長く残る場合があります。</p>
+
+            <h3>5. MyApps と外部サービス</h3>
+
+            <p>MyApps は、設定画面の下部から開発者のアプリの紹介動画を見られる機能です。MyApps を開くと、アプリに同梱された一覧を表示します。次の操作をしたときは他社のサービスに接続し、接続先は通信に伴ってIPアドレスを受け取ります。</p>
+
+            <ul>
+                <li><strong>動画の一覧を更新したとき</strong>: 確認画面で同意すると、Google の Firebase Remote Config に接続します。利用統計を許可している場合は、MyApps を開いたときに確認なしで更新します。利用統計をオフにした場合も、アプリを終了するまでは同じ動作が続くことがあります。Firebase は本アプリ用に作成したインストールIDを使用し、国、言語、タイムゾーン、OSのバージョン、アプリの識別子などの情報を受け取ります。その後アプリを終了するまでは、MyApps を開いたときに再び更新を確認することがあります。インストールIDは開発者が削除を依頼するまで Firebase に保持され、依頼後180日以内に Firebase のシステムから削除されます。</li>
+                <li><strong>動画を再生したとき</strong>: YouTube のプライバシー強化モードで動画を読み込みます。YouTube は再生のリクエストとアプリの識別子を受け取ります。プレーヤーを閉じた後に、Cookie やWebサイトのデータは残りません。</li>
+                <li><strong>App Store のリンクを開いたとき</strong>: リンクにはキャンペーン名が含まれ、開発者は Apple から集計済みの統計を受け取ります。利用者を特定する情報は含みません。</li>
+            </ul>
+
+            <p>これらのサービスに、アプリの設定やMIDIデータを送信することはありません。MyApps を使わなくても、MIDIの機能はすべて利用できます。</p>
+
+            <p>各サービスでの取り扱いは、<a href="https://firebase.google.com/support/privacy">Firebase のプライバシー情報</a>、<a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a>(YouTube を含む)、<a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>をご覧ください。</p>
+
+            <h3>6. PRO の購入</h3>
+
+            <p>PRO の購入は Apple が処理します。本アプリは Apple の StoreKit を使い、購入の確認と復元、および有料版アプリの購入履歴の確認を行います。購入履歴を開発者に送信することはなく、支払い情報を受け取ることもありません。</p>
+
+            <h3>7. お子様のプライバシー</h3>
+
+            <p>13歳未満のお子様を含め、個人情報の入力を求めることはありません。利用統計と MyApps は、すべての利用者で同じように動作します。</p>
+
+            <h3>8. お問い合わせ（ユーザーが送信する情報）</h3>
+
             <p>ユーザーがメール等でお問い合わせを行った場合、当該お問い合わせに含まれる情報（メール本文等）を受領します。<br>
-            受領した情報は <strong>サポート対応の目的に限り</strong>使用します。</p>
+            受領した情報は <strong>サポート対応の目的に限り</strong>使用します。データに関するご質問や削除のご相談も、上記の連絡先で受け付けます。メールアドレスだけでは、該当するインストールを特定できない場合があります。</p>
 
-            <h3>6. 改定</h3>
+            <h3>9. 改定</h3>
+
             <p>本ポリシーは必要に応じて改定されます。改定後は本ページにて公表します。</p>
 
             <hr>
@@ -476,23 +519,66 @@ body {
             <h2>English</h2>
 
             <h3>1. Information We Collect</h3>
-            <p>From 1.1.0, the standalone app asks before sharing usage statistics. Google Analytics for Firebase processes launches, sessions, installation identifiers, device and app details, approximate region and technical diagnostics to measure active use. No advertising or tracking. Versions through 1.0.1 and the AUv3 extension do not use Analytics.</p>
 
-            <h3>2. On-Device Communication (Bluetooth MIDI)</h3>
-            <p>To function as a MIDI controller, the app uses Bluetooth to discover and connect to Bluetooth MIDI devices.<br>
-            All Bluetooth MIDI communication occurs <strong>only between your iOS/iPadOS device and the connected MIDI device</strong>. The developer does not receive, store, or analyze this data.</p>
-            <p>If Bluetooth MIDI is used, iOS/iPadOS may request Bluetooth permission. This permission is required <strong>solely for device connectivity</strong> and is not used for tracking or data collection.</p>
+            <p><strong>simpleMIDIController</strong> does not require an account or ask for your name, contact details or location. It does not send your settings or MIDI data to the developer. Usage statistics are shared only if you allow it (see "4. Usage Statistics").<br>
+            The app does not use advertising SDKs. We do not track you across other companies' apps and websites, and we do not sell your data.</p>
+
+            <p>Versions that include MyApps or PRO connect to Google or Apple services when you use certain features. See "5. MyApps and Third-Party Services" and "6. PRO Purchases".</p>
+
+            <h3>2. MIDI Communication and Bluetooth</h3>
+
+            <p>The app exchanges MIDI messages with the apps and devices you connect through virtual MIDI, Bluetooth MIDI or USB MIDI. Devices that support MIDI 2.0 Property Exchange can also exchange information such as parameter and program names. The developer does not receive this data.</p>
+
+            <p>Bluetooth is used only to discover and connect to MIDI devices. iOS/iPadOS may request Bluetooth permission for this purpose.</p>
+
+            <p>In versions that include MIDI Learn, selecting a control makes the app listen to the selected MIDI input until it receives a valid CC, you cancel, or you leave the screen. The assigned CC number is saved in your settings on the device.</p>
 
             <h3>3. Data Stored on Your Device</h3>
-            <p>Controller settings and presets are stored locally. MIDI messages, names of connected devices and presets are excluded from analytics. When enabled, Firebase also stores identifiers and events on the device.</p>
 
-            <h3>4. Sharing with Third Parties</h3>
-            <p>Turn off Share usage statistics under Settings → Privacy to stop new collection without losing any features. This does not erase past data. Google Analytics retains event data for 2 months and user-level data for 14 months from the last activity. Aggregate reports may persist longer. For deletion requests, email the contact above. We may be unable to locate a specific installation by email alone. <a href="https://policies.google.com/privacy?hl=en">Google</a> · <a href="https://firebase.google.com/support/privacy?hl=en">Firebase</a></p>
+            <p>The app stores the following on your device and does not send its contents to the developer:</p>
 
-            <h3>5. Contact (Information You Send)</h3>
-            <p>If you choose to contact us (e.g., via email), we will receive the information you send, and we will use it <strong>only for support purposes</strong>.</p>
+            <ul>
+                <li>Settings such as CC numbers, names and the MIDI channel</li>
+                <li>Presets, XY pad assignments, program buttons and output preferences</li>
+                <li>Diagnostic logs about MIDI connections and messages</li>
+            </ul>
 
-            <h3>6. Changes to This Policy</h3>
+            <p>If you allow usage statistics or update the MyApps list, Firebase also stores identifiers and related data on your device.</p>
+
+            <h3>4. Usage Statistics (Optional)</h3>
+
+            <p>From version 1.1.0, the standalone app asks on first launch before sharing usage statistics. If you allow it, Google Analytics for Firebase processes launches, sessions, installation identifiers, device and app details, approximate region and technical diagnostics to measure active use. We do not use this data for advertising or tracking. MIDI messages, names of connected devices and presets are not included. Versions through 1.0.1 and the AUv3 extension do not use Analytics.</p>
+
+            <p>Turn off Share usage statistics under Settings → Privacy to stop new collection without losing any features. This does not erase past data. Google Analytics retains event data for 2 months and user-level data for 14 months from the last activity. Aggregate reports may persist longer.</p>
+
+            <h3>5. MyApps and Third-Party Services</h3>
+
+            <p>MyApps, at the bottom of Settings, shows videos about the developer's apps. Opening it displays a list included with the app. The following actions connect to other companies' services, which receive your IP address as part of the connection:</p>
+
+            <ul>
+                <li><strong>Updating the video list</strong>: After you confirm, the app contacts Google's Firebase Remote Config. If you allow usage statistics, opening MyApps updates the list without asking again. After you turn them off, this may continue until you quit the app. Firebase uses an installation ID created for this app and receives information such as your country, language, time zone, OS version and app identifier. Until you quit the app, opening MyApps again may check for another update. Firebase keeps the installation ID until we request its deletion, and then removes it from its systems within 180 days.</li>
+                <li><strong>Playing a video</strong>: The video loads from YouTube in its privacy-enhanced mode. YouTube receives the request and the app's identifier. The player does not keep cookies or website data after it closes.</li>
+                <li><strong>Opening an App Store link</strong>: The link includes a campaign name so that Apple can give us combined statistics. It does not include anything that identifies you.</li>
+            </ul>
+
+            <p>The app does not send your settings or MIDI data to these services. You can use all MIDI features without using MyApps.</p>
+
+            <p>For how each service handles data, see the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, which also covers YouTube, and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+            <h3>6. PRO Purchases</h3>
+
+            <p>Apple processes purchases of PRO. The app uses Apple's StoreKit to verify and restore purchases, and to check whether you purchased the paid version of the app. It does not send your purchase history to the developer or receive your payment details.</p>
+
+            <h3>7. Children's Privacy</h3>
+
+            <p>The app does not ask anyone, including children under 13, for personal information. Usage statistics and MyApps work the same way for all users.</p>
+
+            <h3>8. Contact (Information You Send)</h3>
+
+            <p>If you choose to contact us (e.g., via email), we will receive the information you send, and we will use it <strong>only for support purposes</strong>. You can also use the contact address above to ask about or request deletion of data. We may be unable to locate a specific installation from an email address alone.</p>
+
+            <h3>9. Changes to This Policy</h3>
+
             <p>We may update this policy from time to time. The latest version will be posted on this page.</p>
         </div>
         <footer>
