@@ -694,22 +694,24 @@ body {
 
         <div class="content">
             <h2>Privacybeleid</h2>
-            <p><strong>Laatst bijgewerkt: 24 januari 2026</strong></p>
+            <p><strong>Laatst bijgewerkt: 2 januari 2027</strong></p>
 
             <h2>Inleiding</h2>
             <p>1Take ("wij", "ons" of "de app") zet zich in voor de bescherming van uw privacy. Dit privacybeleid legt uit hoe we informatie verwerken wanneer u onze iOS-applicatie gebruikt.</p>
 
             <h2>Samenvatting</h2>
-            <p>1Take verzamelt anonieme diagnostische gegevens om de stabiliteit van de app en de gebruikerservaring te verbeteren. Al uw audio-opnames blijven alleen lokaal op uw apparaat opgeslagen en worden nooit naar een server geüpload.</p>
+            <p>1Take verzamelt anonieme diagnostische en gebruiksgegevens om de stabiliteit van de app en de gebruikerservaring te verbeteren. Uw opnames en video's worden op uw apparaat opgeslagen. Ze worden alleen naar uw eigen cloudopslag verzonden als u cloudsynchronisatie instelt. Ze worden nooit naar onze servers verzonden.</p>
 
-            <h2>Audio-opnames</h2>
-            <p>Alle audio-opnames die u maakt met 1Take zijn:</p>
+            <h2>Opnames en Video's</h2>
+            <p>Opnames en video's die u met 1Take maakt, worden:</p>
             <ul>
-                <li>Opgeslagen <strong>alleen lokaal op uw apparaat</strong></li>
-                <li><strong>Nooit geüpload</strong> naar een server</li>
-                <li>Alleen toegankelijk voor u</li>
+                <li><strong>Op uw apparaat</strong> opgeslagen</li>
+                <li><strong>Nooit naar onze servers verzonden</strong></li>
                 <li>Exporteerbaar via de Bestanden-app of het deelmenu</li>
             </ul>
+
+            <h3>Cloudsynchronisatie (optioneel)</h3>
+            <p>U kunt opnames synchroniseren met uw eigen cloudopslag, zoals iCloud Drive, Google Drive of Dropbox. Dit staat standaard uit. Gesynchroniseerde opnames gaan rechtstreeks van uw apparaat naar die dienst. Als u automatische synchronisatie inschakelt, worden nieuwe opnames automatisch verzonden. Op de daar opgeslagen gegevens is het privacybeleid van de betreffende dienst van toepassing.</p>
 
             <h2>Gegevens die we Verzamelen</h2>
             <p>1Take gebruikt Firebase, een dienst van Google, om anonieme diagnostische gegevens te verzamelen. Dit helpt ons de stabiliteit van de app te verbeteren en te begrijpen hoe de app wordt gebruikt.</p>
@@ -767,9 +769,9 @@ body {
 
             <h2>Wat We NIET Verzamelen</h2>
             <ul>
-                <li>Uw audio-opnames of andere inhoud die u maakt</li>
+                <li>Uw opnames, video's of andere inhoud die u maakt</li>
                 <li>Persoonlijke informatie (naam, e-mail, enz.)</li>
-                <li>Locatiegegevens</li>
+                <li>Locatiegegevens: deze worden niet naar onze servers of Firebase verzonden (zie "Locatie")</li>
                 <li>Contacten of agendagegevens</li>
                 <li>Gegevens voor reclamedoeleinden</li>
             </ul>
@@ -786,9 +788,26 @@ body {
             <h2>Microfoongebruik</h2>
             <p>1Take vereist toegang tot de microfoon om audio op te nemen. Deze toestemming is:</p>
             <ul>
-                <li>Uitsluitend gebruikt voor de audio-opnamefunctie</li>
-                <li>Alleen actief wanneer u expliciet een opname start</li>
+                <li>Gebruikt voor opnames, geluid bij video, weergave van het ingangsniveau, pre-roll en automatische opname</li>
+                <li>Soms ook actief wanneer u niet opneemt, om het ingangsniveau te tonen of te wachten op het begin van een opname. Dat geluid wordt niet in een bestand opgeslagen, tenzij een opname begint</li>
                 <li>Op elk moment bedienbaar via iOS-instellingen</li>
+            </ul>
+
+            <h2>Cameratoegang</h2>
+            <p>De camera wordt gebruikt om video op te nemen en om de QR-code te scannen die meerdere apparaten verbindt. Beelden die voor het scannen worden gebruikt, worden niet bewaard.</p>
+
+            <h2>Lokaal Netwerk</h2>
+            <p>Opnemen met meerdere apparaten zoekt naar apparaten op hetzelfde netwerk en wisselt rechtstreeks start- en stopopdrachten en tijdsynchronisatie met ze uit. Deze functie verzendt geen opnames of video's.</p>
+
+            <h2>Locatie</h2>
+            <p>Als u toegang tot uw locatie toestaat, slaat 1Take op uw apparaat op waar een opname is gemaakt. Om een plaatsnaam te tonen, worden de coördinaten naar de locatiedienst van Apple verzonden. U kunt de toestemming op elk moment intrekken in de iOS-instellingen.</p>
+
+            <h2>MyApps (onze andere apps)</h2>
+            <p>"MyApps" in de instellingen toont video's over onze apps en links naar de App Store.</p>
+            <ul>
+                <li>Bij het openen van MyApps wordt verbinding gemaakt met Firebase Remote Config om de lijst bij te werken. Hierbij wordt een ID gebruikt dat Firebase aan elke installatie van de app toewijst</li>
+                <li>Als u een video kiest, wordt verbinding gemaakt met YouTube en worden uw IP-adres en apparaatgegevens naar Google verzonden. Voordat u een video kiest, wordt geen verbinding met YouTube gemaakt</li>
+                <li>App Store-links bevatten een campagnenaam, zodat we kunnen tellen vanuit welke video ze zijn geopend. Ze bevatten niets dat u identificeert</li>
             </ul>
 
             <h2>Diensten van Derden</h2>
@@ -796,14 +815,16 @@ body {
             <ul>
                 <li><strong>Firebase Crashlytics</strong> - Crashrapportage en diagnostiek</li>
                 <li><strong>Firebase Analytics</strong> - Anonieme gebruiksstatistieken</li>
+                <li><strong>Firebase Remote Config</strong> - Bijwerken van de MyApps-lijst</li>
+                <li><strong>YouTube</strong> - Video afspelen in MyApps</li>
             </ul>
-            <p>Deze diensten worden geleverd door Google. Zie voor meer informatie het <a href="https://firebase.google.com/support/privacy">Firebase Privacybeleid</a>.</p>
+            <p>Deze diensten worden geleverd door Google. Zie voor meer informatie het <a href="https://firebase.google.com/support/privacy">Firebase Privacybeleid</a>. Op YouTube is het <a href="https://policies.google.com/privacy">Privacybeleid van Google</a> van toepassing.</p>
 
             <h2>Gegevensbewaring</h2>
             <p>Crash- en analysegegevens worden bewaard door Firebase volgens hun standaard bewaarbeleid. Deze gegevens zijn anoniem en kunnen niet worden gebruikt om u te identificeren.</p>
 
             <h2>Gegevensverwijdering</h2>
-            <p>U kunt uw opnames op elk moment verwijderen via het tabblad Opnames in de app. Het verwijderen van de app verwijdert alle lokale gegevens van uw apparaat.</p>
+            <p>U kunt uw opnames op elk moment verwijderen via het tabblad Opnames in de app. Het verwijderen van de app verwijdert alle lokale gegevens van uw apparaat. Bestanden die met cloudopslag zijn gesynchroniseerd, moeten daar worden verwijderd.</p>
 
             <h2>Privacy van Kinderen</h2>
             <p>1Take verzamelt niet bewust persoonlijke informatie van kinderen onder de 13 jaar. De anonieme diagnostische gegevens die we verzamelen zijn niet gekoppeld aan een individuele gebruiker.</p>

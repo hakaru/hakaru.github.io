@@ -694,22 +694,24 @@ body {
 
         <div class="content">
             <h2>Política de Privacidad</h2>
-            <p><strong>Última actualización: 24 de enero de 2026</strong></p>
+            <p><strong>Última actualización: 2 de enero de 2027</strong></p>
 
             <h2>Introducción</h2>
             <p>1Take ("nosotros", "nuestro" o "la aplicación") se compromete a proteger su privacidad. Esta política de privacidad explica cómo manejamos la información cuando usted utiliza nuestra aplicación iOS.</p>
 
             <h2>Resumen</h2>
-            <p>1Take recopila datos de diagnóstico anónimos para mejorar la estabilidad de la aplicación y la experiencia del usuario. Todas sus grabaciones de audio permanecen almacenadas localmente solo en su dispositivo y nunca se cargan en ningún servidor.</p>
+            <p>1Take recopila datos anónimos de diagnóstico y de uso para mejorar la estabilidad de la aplicación y la experiencia del usuario. Sus grabaciones y vídeos se almacenan en su dispositivo. Solo se envían a su propio almacenamiento en la nube si usted configura la sincronización. Nunca se envían a nuestros servidores.</p>
 
-            <h2>Grabaciones de Audio</h2>
-            <p>Todas las grabaciones de audio que crea con 1Take están:</p>
+            <h2>Grabaciones y Vídeos</h2>
+            <p>Las grabaciones y los vídeos que crea con 1Take:</p>
             <ul>
-                <li>Almacenadas <strong>localmente solo en su dispositivo</strong></li>
-                <li><strong>Nunca cargadas</strong> en ningún servidor</li>
-                <li>Accesibles únicamente por usted</li>
+                <li>Se almacenan <strong>en su dispositivo</strong></li>
+                <li><strong>Nunca se envían a nuestros servidores</strong></li>
                 <li>Exportables a través de la aplicación Archivos o el menú Compartir</li>
             </ul>
+
+            <h3>Sincronización en la nube (opcional)</h3>
+            <p>Puede sincronizar las grabaciones con su propio almacenamiento en la nube, como iCloud Drive, Google Drive o Dropbox. Esta función está desactivada de forma predeterminada. Las grabaciones sincronizadas se envían directamente desde su dispositivo a ese servicio. Si activa la sincronización automática, las grabaciones nuevas se envían automáticamente. A los datos almacenados allí se les aplica la política de privacidad de cada servicio.</p>
 
             <h2>Datos que Recopilamos</h2>
             <p>1Take utiliza Firebase, un servicio proporcionado por Google, para recopilar datos de diagnóstico anónimos. Esto nos ayuda a mejorar la estabilidad de la aplicación y a entender cómo se utiliza.</p>
@@ -767,9 +769,9 @@ body {
 
             <h2>Lo que NO Recopilamos</h2>
             <ul>
-                <li>Sus grabaciones de audio ni ningún contenido que cree</li>
+                <li>Sus grabaciones, vídeos ni ningún otro contenido que cree</li>
                 <li>Información personal (nombre, correo electrónico, etc.)</li>
-                <li>Datos de ubicación</li>
+                <li>Datos de ubicación: no se envían a nuestros servidores ni a Firebase (consulte «Ubicación»)</li>
                 <li>Datos de contactos o calendario</li>
                 <li>Datos con fines publicitarios</li>
             </ul>
@@ -786,9 +788,26 @@ body {
             <h2>Acceso al Micrófono</h2>
             <p>1Take requiere acceso al micrófono para grabar audio. Este permiso:</p>
             <ul>
-                <li>Se utiliza únicamente para la funcionalidad de grabación de audio</li>
-                <li>Solo está activo cuando usted inicia explícitamente una grabación</li>
+                <li>Se utiliza para la grabación, el sonido de los vídeos, los medidores de nivel de entrada, la pregrabación y la grabación automática</li>
+                <li>Puede estar activo aunque no esté grabando, para mostrar el nivel de entrada o esperar el inicio de una grabación. Ese sonido no se guarda en un archivo a menos que comience una grabación</li>
                 <li>Es controlable a través de los Ajustes de iOS en cualquier momento</li>
+            </ul>
+
+            <h2>Acceso a la Cámara</h2>
+            <p>La cámara se utiliza para grabar vídeo y para escanear el código QR que conecta varios dispositivos. Las imágenes utilizadas para escanear no se guardan.</p>
+
+            <h2>Red Local</h2>
+            <p>La grabación con varios dispositivos busca dispositivos en la misma red e intercambia directamente con ellos las órdenes de inicio y parada y la información de sincronización horaria. Esta función no envía grabaciones ni vídeos.</p>
+
+            <h2>Ubicación</h2>
+            <p>Si permite el acceso a la ubicación, 1Take guarda en su dispositivo el lugar donde se hizo la grabación. Para mostrar el nombre del lugar, las coordenadas se envían al servicio de localización de Apple. Puede retirar el permiso en cualquier momento en los Ajustes de iOS.</p>
+
+            <h2>MyApps (nuestras otras aplicaciones)</h2>
+            <p>«MyApps», en los ajustes de la aplicación, muestra vídeos sobre nuestras aplicaciones y enlaces a la App Store.</p>
+            <ul>
+                <li>Al abrir MyApps, la aplicación se conecta a Firebase Remote Config para actualizar la lista. Para ello se utiliza un identificador que Firebase asigna a cada instalación de la aplicación</li>
+                <li>Al elegir un vídeo, la aplicación se conecta a YouTube y envía a Google su dirección IP e información del dispositivo. No se conecta a YouTube hasta que usted elige un vídeo</li>
+                <li>Los enlaces a la App Store incluyen un nombre de campaña para contar desde qué vídeo se abrieron. No contienen nada que le identifique</li>
             </ul>
 
             <h2>Servicios de Terceros</h2>
@@ -796,14 +815,16 @@ body {
             <ul>
                 <li><strong>Firebase Crashlytics</strong> - Informes de fallos y diagnósticos</li>
                 <li><strong>Firebase Analytics</strong> - Estadísticas de uso anónimas</li>
+                <li><strong>Firebase Remote Config</strong> - Actualización de la lista de MyApps</li>
+                <li><strong>YouTube</strong> - Reproducción de vídeos en MyApps</li>
             </ul>
-            <p>Estos servicios son proporcionados por Google. Para más información, consulte la <a href="https://firebase.google.com/support/privacy">Política de Privacidad de Firebase</a>.</p>
+            <p>Estos servicios son proporcionados por Google. Para más información, consulte la <a href="https://firebase.google.com/support/privacy">Política de Privacidad de Firebase</a>. A YouTube se le aplica la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</p>
 
             <h2>Retención de Datos</h2>
             <p>Los datos de fallos y análisis son retenidos por Firebase según sus políticas de retención estándar. Estos datos son anónimos y no pueden utilizarse para identificarle.</p>
 
             <h2>Eliminación de Datos</h2>
-            <p>Puede eliminar sus grabaciones en cualquier momento a través de la pestaña Grabaciones de la aplicación. Desinstalar la aplicación eliminará todos los datos locales de su dispositivo.</p>
+            <p>Puede eliminar sus grabaciones en cualquier momento a través de la pestaña Grabaciones de la aplicación. Desinstalar la aplicación eliminará todos los datos locales de su dispositivo. Los archivos sincronizados con la nube deben eliminarse allí.</p>
 
             <h2>Privacidad de los Menores</h2>
             <p>1Take no recopila conscientemente información personal de menores de 13 años. Los datos de diagnóstico anónimos que recopilamos no están vinculados a ningún usuario individual.</p>

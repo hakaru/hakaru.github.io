@@ -694,22 +694,24 @@ body {
 
         <div class="content">
             <h2>Integritetspolicy</h2>
-            <p><strong>Senast uppdaterad: 24 januari 2026</strong></p>
+            <p><strong>Senast uppdaterad: 2 januari 2027</strong></p>
 
             <h2>Introduktion</h2>
             <p>1Take ("vi", "vår" eller "appen") är engagerade i att skydda din integritet. Denna integritetspolicy förklarar hur vi hanterar information när du använder vår iOS-applikation.</p>
 
             <h2>Sammanfattning</h2>
-            <p>1Take samlar in anonyma diagnostikdata för att förbättra appens stabilitet och användarupplevelsen. Alla dina ljudinspelningar förblir lagrade lokalt enbart på din enhet och laddas aldrig upp till någon server.</p>
+            <p>1Take samlar in anonyma diagnostik- och användningsdata för att förbättra appens stabilitet och användarupplevelsen. Dina inspelningar och videor lagras på din enhet. De skickas till din egen molnlagring endast om du ställer in molnsynkronisering. De skickas aldrig till våra servrar.</p>
 
-            <h2>Ljudinspelningar</h2>
-            <p>Alla ljudinspelningar du skapar med 1Take är:</p>
+            <h2>Inspelningar och Videor</h2>
+            <p>Inspelningar och videor som du skapar med 1Take:</p>
             <ul>
-                <li>Lagrade <strong>lokalt enbart på din enhet</strong></li>
-                <li><strong>Aldrig uppladdade</strong> till någon server</li>
-                <li>Tillgängliga endast för dig</li>
+                <li>Lagras <strong>på din enhet</strong></li>
+                <li><strong>Skickas aldrig till våra servrar</strong></li>
                 <li>Exporterbara via Filer-appen eller delningsmenyn</li>
             </ul>
+
+            <h3>Molnsynkronisering (valfritt)</h3>
+            <p>Du kan synkronisera inspelningar med din egen molnlagring, till exempel iCloud Drive, Google Drive eller Dropbox. Funktionen är avstängd som standard. Synkroniserade inspelningar skickas direkt från din enhet till den tjänsten. Om du slår på automatisk synkronisering skickas nya inspelningar automatiskt. För data som lagras där gäller respektive tjänsts integritetspolicy.</p>
 
             <h2>Data vi Samlar In</h2>
             <p>1Take använder Firebase, en tjänst från Google, för att samla in anonyma diagnostikdata. Detta hjälper oss att förbättra appens stabilitet och förstå hur appen används.</p>
@@ -767,9 +769,9 @@ body {
 
             <h2>Vad vi INTE Samlar In</h2>
             <ul>
-                <li>Dina ljudinspelningar eller annat innehåll du skapar</li>
+                <li>Dina inspelningar, videor eller annat innehåll du skapar</li>
                 <li>Personlig information (namn, e-post, etc.)</li>
-                <li>Platsdata</li>
+                <li>Platsdata: de skickas inte till våra servrar eller Firebase (se "Plats")</li>
                 <li>Kontakt- eller kalenderdata</li>
                 <li>Data för reklamändamål</li>
             </ul>
@@ -786,9 +788,26 @@ body {
             <h2>Mikrofonåtkomst</h2>
             <p>1Take kräver mikrofonåtkomst för att spela in ljud. Detta tillstånd är:</p>
             <ul>
-                <li>Används enbart för ljudinspelningsfunktionen</li>
-                <li>Aktivt endast när du uttryckligen startar en inspelning</li>
+                <li>Används för inspelning, videoljud, visning av ingångsnivå, pre-roll och automatisk inspelning</li>
+                <li>Kan vara aktivt även när du inte spelar in, för att visa ingångsnivån eller vänta på att en inspelning ska börja. Det ljudet sparas inte i en fil om inte en inspelning startar</li>
                 <li>Kontrollerbart via iOS-inställningar när som helst</li>
+            </ul>
+
+            <h2>Kameraåtkomst</h2>
+            <p>Kameran används för att spela in video och för att skanna QR-koden som kopplar ihop flera enheter. Bilder som används vid skanningen sparas inte.</p>
+
+            <h2>Lokalt Nätverk</h2>
+            <p>Inspelning med flera enheter söker efter enheter i samma nätverk och utbyter start- och stoppkommandon samt tidssynkronisering direkt med dem. Funktionen skickar inga inspelningar eller videor.</p>
+
+            <h2>Plats</h2>
+            <p>Om du tillåter platsåtkomst sparar 1Take på din enhet var en inspelning gjordes. För att visa ett platsnamn skickas koordinaterna till Apples platstjänst. Du kan när som helst återkalla tillåtelsen i iOS-inställningarna.</p>
+
+            <h2>MyApps (våra andra appar)</h2>
+            <p>"MyApps" i inställningarna visar videor om våra appar och länkar till App Store.</p>
+            <ul>
+                <li>När du öppnar MyApps ansluter appen till Firebase Remote Config för att uppdatera listan. Då används ett ID som Firebase tilldelar varje installation av appen</li>
+                <li>När du väljer en video ansluter appen till YouTube och skickar din IP-adress och enhetsinformation till Google. Ingen anslutning till YouTube sker innan du väljer en video</li>
+                <li>App Store-länkar innehåller ett kampanjnamn så att vi kan räkna från vilken video de öppnades. De innehåller inget som identifierar dig</li>
             </ul>
 
             <h2>Tredjepartstjänster</h2>
@@ -796,14 +815,16 @@ body {
             <ul>
                 <li><strong>Firebase Crashlytics</strong> - Kraschrapportering och diagnostik</li>
                 <li><strong>Firebase Analytics</strong> - Anonym användningsstatistik</li>
+                <li><strong>Firebase Remote Config</strong> - Uppdatering av MyApps-listan</li>
+                <li><strong>YouTube</strong> - Videouppspelning i MyApps</li>
             </ul>
-            <p>Dessa tjänster tillhandahålls av Google. För mer information, se <a href="https://firebase.google.com/support/privacy">Firebases integritetspolicy</a>.</p>
+            <p>Dessa tjänster tillhandahålls av Google. För mer information, se <a href="https://firebase.google.com/support/privacy">Firebases integritetspolicy</a>. För YouTube gäller <a href="https://policies.google.com/privacy">Googles integritetspolicy</a>.</p>
 
             <h2>Datalagring</h2>
             <p>Krasch- och analysdata lagras av Firebase enligt deras standardlagringsregler. Dessa data är anonyma och kan inte användas för att identifiera dig.</p>
 
             <h2>Radering av Data</h2>
-            <p>Du kan radera dina inspelningar när som helst via appens fliken Inspelningar. Avinstallation av appen tar bort alla lokala data från din enhet.</p>
+            <p>Du kan radera dina inspelningar när som helst via appens fliken Inspelningar. Avinstallation av appen tar bort alla lokala data från din enhet. Filer som har synkroniserats med molnlagring måste raderas där.</p>
 
             <h2>Barns Integritet</h2>
             <p>1Take samlar inte medvetet in personlig information från barn under 13 år. De anonyma diagnostikdata vi samlar in är inte kopplade till någon enskild användare.</p>

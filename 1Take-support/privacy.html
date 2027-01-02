@@ -694,22 +694,24 @@ body {
         
         <div class="content">
             <h2>Privacy Policy</h2>
-            <p><strong>Last updated: January 24, 2026</strong></p>
+            <p><strong>Last updated: January 2, 2027</strong></p>
 
             <h2>Introduction</h2>
             <p>1Take ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our iOS application.</p>
 
             <h2>Summary</h2>
-            <p>1Take collects anonymous diagnostic data to improve app stability and user experience. All your audio recordings remain stored locally on your device only and are never uploaded to any server.</p>
+            <p>1Take collects anonymous diagnostic and usage data to improve app stability and user experience. Your recordings and videos are stored on your device. They are sent to your own cloud storage only if you set up cloud sync. They are never sent to our servers.</p>
 
-            <h2>Audio Recordings</h2>
-            <p>All audio recordings you create with 1Take are:</p>
+            <h2>Recordings and Videos</h2>
+            <p>Recordings and videos you create with 1Take are:</p>
             <ul>
-                <li>Stored <strong>locally on your device only</strong></li>
-                <li><strong>Never uploaded</strong> to any server</li>
-                <li>Accessible only to you</li>
+                <li>Stored <strong>on your device</strong></li>
+                <li><strong>Never sent to our servers</strong></li>
                 <li>Exportable via the Files app or Share Sheet</li>
             </ul>
+
+            <h3>Cloud Sync (optional)</h3>
+            <p>You can sync recordings to your own cloud storage, such as iCloud Drive, Google Drive or Dropbox. This is off by default. Synced recordings go directly from your device to that service. If you turn on automatic sync, new recordings are sent automatically. The privacy policy of each service applies to the data stored there.</p>
 
             <h2>Data We Collect</h2>
             <p>1Take uses Firebase, a service provided by Google, to collect anonymous diagnostic data. This helps us improve app stability and understand how the app is used.</p>
@@ -767,9 +769,9 @@ body {
 
             <h2>What We Do NOT Collect</h2>
             <ul>
-                <li>Your audio recordings or any content you create</li>
+                <li>Your recordings, videos or any other content you create</li>
                 <li>Personal information (name, email, etc.)</li>
-                <li>Location data</li>
+                <li>Location data: it is not sent to our servers or Firebase (see "Location")</li>
                 <li>Contacts or calendar data</li>
                 <li>Data for advertising purposes</li>
             </ul>
@@ -786,9 +788,26 @@ body {
             <h2>Microphone Access</h2>
             <p>1Take requires microphone access to record audio. This permission is:</p>
             <ul>
-                <li>Used solely for audio recording functionality</li>
-                <li>Only active when you explicitly start a recording</li>
+                <li>Used for recording, video sound, input level meters, pre-roll and automatic recording</li>
+                <li>Sometimes active while you are not recording, to show input levels or wait for a recording to start. That sound is not saved to a file unless a recording starts</li>
                 <li>Controllable via iOS Settings at any time</li>
+            </ul>
+
+            <h2>Camera Access</h2>
+            <p>The camera is used to record video and to scan the QR code that connects several devices. Images used for scanning are not saved.</p>
+
+            <h2>Local Network</h2>
+            <p>Multi-device recording looks for devices on the same network and exchanges start/stop commands and clock timing directly with them. This feature does not send recordings or videos.</p>
+
+            <h2>Location</h2>
+            <p>If you allow location access, 1Take stores where a recording was made on your device. To show a place name, the coordinates are sent to Apple's location service. You can withdraw permission at any time in iOS Settings.</p>
+
+            <h2>MyApps (our other apps)</h2>
+            <p>"MyApps" in Settings shows videos about our apps and links to the App Store.</p>
+            <ul>
+                <li>Opening MyApps connects to Firebase Remote Config to update the list. This uses an ID that Firebase assigns to each installation of the app</li>
+                <li>Choosing a video connects to YouTube and sends your IP address and device information to Google. Nothing is requested from YouTube until you choose a video</li>
+                <li>App Store links contain a campaign name so that we can count which video they were opened from. They contain nothing that identifies you</li>
             </ul>
 
             <h2>Third-Party Services</h2>
@@ -796,14 +815,16 @@ body {
             <ul>
                 <li><strong>Firebase Crashlytics</strong> - Crash reporting and diagnostics</li>
                 <li><strong>Firebase Analytics</strong> - Anonymous usage analytics</li>
+                <li><strong>Firebase Remote Config</strong> - Updating the MyApps list</li>
+                <li><strong>YouTube</strong> - Video playback in MyApps</li>
             </ul>
-            <p>These services are provided by Google. For more information, see <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a>.</p>
+            <p>These services are provided by Google. For more information, see <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a>. YouTube is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
             <h2>Data Retention</h2>
             <p>Crash and analytics data is retained by Firebase according to their standard retention policies. This data is anonymous and cannot be used to identify you.</p>
 
             <h2>Data Deletion</h2>
-            <p>You can delete your recordings at any time through the app's Recordings tab. Uninstalling the app will remove all local data from your device.</p>
+            <p>You can delete your recordings at any time through the app's Recordings tab. Uninstalling the app will remove all local data from your device. Files synced to cloud storage must be deleted there.</p>
 
             <h2>Children's Privacy</h2>
             <p>1Take does not knowingly collect personal information from children under 13. The anonymous diagnostic data we collect is not linked to any individual user.</p>
